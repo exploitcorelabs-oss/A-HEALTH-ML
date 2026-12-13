@@ -86,7 +86,10 @@ def red_flags(p: dict) -> list[str]:
 
 
 def predict(payload: dict, top_k: int = 3, model_path: str | Path = DEFAULT_MODEL) -> dict:
-    bundle = load_model(str(model_path))
+    return predict_with_bundle(load_model(str(model_path)), payload, top_k)
+
+
+def predict_with_bundle(bundle: dict, payload: dict, top_k: int = 3) -> dict:
     X, unknown = payload_to_frame(payload, bundle)
     proba = bundle["pipeline"].predict_proba(X)[0]
     classes = bundle["pipeline"].classes_

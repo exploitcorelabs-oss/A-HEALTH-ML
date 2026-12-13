@@ -1,0 +1,17 @@
+# Local / single-server deployment. Put a TLS-terminating reverse proxy (nginx, Caddy, a cloud
+# load balancer) in front: the API must only be reachable over HTTPS.
+services:
+  api:
+    build: .
+    image: a-health-ml:latest
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      AHEALTH_SECRET_KEY: ${AHEALTH_SECRET_KEY:?set a random 32+ character secret}
+      AHEALTH_ADMIN_USER: ${AHEALTH_ADMIN_USER:-admin}
+      AHEALTH_ADMIN_PASSWORD: ${AHEALTH_ADMIN_PASSWORD:?set the first admin password}
+    volumes:
+      - ahealth-data:/data
+    restart: unless-stopped
+volumes:
+  ahealth-data:

@@ -13,7 +13,7 @@ doctor prescribed, answered only from the doctor's own record.
 ## Quick start
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-dev.txt
 python generate_dataset.py          # -> data/clinical_cases.csv (+ data/condition_catalogue.json)
 python train_model.py               # -> clinical_triage_model.pkl + reports/
 python predict.py examples/patient_jaundice.json
@@ -34,6 +34,10 @@ python -m pytest -q tests
 | `clinical_triage_model.pkl` | Exported pipeline + metadata (joblib) |
 | `reports/` | CV comparison, held-out metrics, classification report, confusion matrix (CSV + PNG) |
 | `examples/` | Sample model payload and a sample doctor-authored patient record |
+| `service/` | Production web API (FastAPI): auth, roles, validation, records, audit, monitoring |
+| `monitoring.py` | Training reference profile and PSI drift report |
+| `clinical_triage_model.card.json` | Model card: hash, version, data hash, metrics, intended use |
+| `Dockerfile`, `docker-compose.yml`, `.github/workflows/ci.yml` | Container and CI |
 
 ## Stage 1: feature schema
 
@@ -196,6 +200,70 @@ instructions, side effects, missed-dose advice).
 
 The example record uses the PUD triple therapy given in the Surgery guide (omeprazole 20 mg bd,
 amoxicillin 1 g bd, metronidazole 400 mg bd for 14 days).
+
+## Running the API (production service)
+
+`service/` is a FastAPI web service around the model and the patient assistant.
+
+```bash
+pip install -r requirements-dev.txt
+export AHEALTH_SECRET_KEY=$(python -c "import secrets; print(secrets.token_urlsafe(48))")
+export AHEALTH_ADMIN_USER=admin AHEALTH_ADMIN_PASSWORD='ChooseAStrong1Password'
+uvicorn service.main:app --port 8000          # interactive docs at http://localhost:8000/docs
+# or, containerised:
+docker compose up -d --build
+```
+
+| Endpoint | Who | What |
+|---|---|---|
+| `POST /auth/login` | everyone | username + password -> bearer token (8 h); 5 failures lock the account for 15 min |
+| `POST /admin/users`, `/admin/users/{u}/deactivate` | admin | create doctor / patient accounts (a patient account is tied to one `patient_id`) |
+| `POST /v1/predict` | doctor | ranked differentials, probabilities, pathways, red flags |
+| `PUT /v1/patients/{id}` | doctor | create/update the record: clinical findings, confirmed diagnosis, prescriptions. Versioned; pass `expected_version` to avoid overwriting a colleague's edit |
+| `GET /v1/patients/{id}` | doctor, own patient | doctors see everything; patients see only their medicines, instructions and confirmed diagnosis |
+| `POST /v1/patients/{id}/differentials` | doctor | runs the model on the stored record |
+| `POST /v1/patients/{id}/ask` | own patient, doctor | patient medication Q&A, answered only from the doctor's record; flags emergencies |
+| `GET /v1/model` | doctor, admin | model card: version, hash, metrics, intended use |
+| `GET /admin/audit` | admin | who did what to which patient, when, from where |
+| `GET /admin/monitoring/drift` | admin | PSI drift of live inputs vs training data, confidence and prediction mix |
+| `GET /health`, `/ready` | ops | liveness / readiness |
+
+What makes it production-grade:
+
+* **Access control:** three roles, PBKDF2 password hashing, signed expiring tokens, lockout, strong
+  password rule. Patients cannot see other patients (404, not 403, so ids are not revealed) or model output.
+* **Input validation:** every clinical field is range-checked (e.g. SpO2 50-100, BP diastolic < systolic),
+  unknown fields are rejected, and inconsistent records (pregnant male) fail with a clear error.
+* **Audit trail:** logins, record reads/writes, predictions and patient questions go to `audit_log`;
+  every record change is kept in `patient_history`.
+* **Model governance:** `train_model.py` writes `clinical_triage_model.card.json` (SHA-256, data hash,
+  metrics, intended use). The service refuses to start if the model file does not match its card, and CI
+  fails if someone swaps the model without retraining. Each prediction is logged with model version + hash.
+* **Monitoring:** live inputs are compared with a training reference profile (PSI per feature); a
+  shift > 0.25 is flagged "significant", meaning the model needs re-checking or retraining.
+* **Ops:** structured JSON logs with request IDs, security headers (HSTS, no-sniff, no-frame), request
+  size limit, docs hidden in production, non-root Docker image with health check, SQLite on a volume.
+* **CI:** GitHub Actions runs the test suite (pipeline, model, API, security cases), checks the model
+  hash, builds the Docker image and checks that it starts.
+
+## Before real clinical use (your steps)
+
+The software side is ready to deploy for a pilot. These are the steps that only you (with clinical
+partners) can take before it is used on real patients:
+
+1. **Real data:** collect de-identified clerking records in this schema, under ethics/IRB approval, and
+   retrain (`train_model.py --data real.csv`). The synthetic-data metrics do not carry over.
+2. **Clinical validation:** a prospective or retrospective study comparing the model's differentials
+   with confirmed diagnoses, reviewed by clinicians, including per-age-group and per-sex performance.
+3. **Regulatory:** decision-support software that suggests diagnoses is usually regulated as a medical
+   device (in Tanzania via TMDA; elsewhere FDA / EU MDR / MHRA). Confirm the classification before launch.
+4. **Data protection:** health data is sensitive personal data (e.g. Tanzania's Personal Data Protection
+   Act 2022). Host on approved infrastructure, encrypt the disk/backups, define retention, get consent.
+5. **Clinical safety review:** have a clinician approve the patient-assistant wording, warning signs
+   and red-flag thresholds, and assign someone to review the drift report regularly.
+6. **Hosting:** run behind HTTPS (reverse proxy or cloud load balancer), set strong secrets, back up
+   the `/data` volume, and for multiple servers move from SQLite to PostgreSQL (`service/db.py` is the
+   only storage module).
 
 ## Limitations and next steps
 

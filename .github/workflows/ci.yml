@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      - name: Model card matches the committed model
+        run: |
+          python - <<'PY'
+          import hashlib, json
+          card = json.load(open("clinical_triage_model.card.json"))
+          sha = hashlib.sha256(open("clinical_triage_model.pkl", "rb").read()).hexdigest()
+          assert card["model_sha256"] == sha, "clinical_triage_model.pkl changed without retraining/updating its card"
+          print("model", card["model_version"], sha[:12], "OK")
+          PY
+      - run: python -m pytest -q tests
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: test
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t a-health-ml:ci .
+      - name: Container starts and is healthy
+        run: |
+          docker run -d --name api -p 8000:8000 \
+            -e AHEALTH_SECRET_KEY="$(python3 -c 'import secrets;print(secrets.token_urlsafe(48))')" \
+            -e AHEALTH_ADMIN_USER=admin -e AHEALTH_ADMIN_PASSWORD=CiAdminPass123 a-health-ml:ci
+          for i in $(seq 1 30); do curl -fsS localhost:8000/ready && exit 0; sleep 2; done
+          docker logs api; exit 1
