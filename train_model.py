@@ -29,11 +29,12 @@ from pathlib import Path
 import joblib
 import numpy as np
 import pandas as pd
+from sklearn.calibration import CalibratedClassifierCV
 from sklearn.compose import ColumnTransformer
 from sklearn.ensemble import HistGradientBoostingClassifier, RandomForestClassifier
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import (accuracy_score, make_scorer, classification_report, confusion_matrix,
+from sklearn.metrics import (accuracy_score, brier_score_loss, log_loss, make_scorer, classification_report, confusion_matrix,
                              precision_recall_fscore_support, top_k_accuracy_score)
 from sklearn.model_selection import StratifiedKFold, cross_validate, train_test_split
 from sklearn.pipeline import Pipeline
@@ -42,7 +43,7 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from generate_dataset import (BINARY_FEATURES, CATEGORICAL_FEATURES, CONDITIONS,
                               NUMERIC_FEATURES, TARGET)
 
-MODEL_VERSION = "0.1.0"
+MODEL_VERSION = "0.2.0"
 RANGES = {  # plausible physiological bounds used for validation
     "age_years": (0, 110), "temperature_c": (33, 43), "pulse_rate": (30, 220),
     "respiratory_rate": (5, 90), "sbp": (50, 250), "dbp": (25, 150), "bmi": (8, 60),
@@ -142,6 +143,56 @@ def compare_models(X, y, cv: int, seed: int) -> pd.DataFrame:
         print(f"  {name:<24} recall_macro={row['recall_macro']:.3f}±{row['recall_macro_sd']:.3f} "
               f"f1_macro={row['f1_macro']:.3f} top3={row['top3']:.3f} ({row['seconds']:.0f}s)")
     return pd.DataFrame(rows).sort_values(["recall_macro", "f1_macro"], ascending=False)
+
+
+# ------------------------------------------------------------------ 3b. calibrate
+def expected_calibration_error(y_true, proba, classes, n_bins: int = 10) -> float:
+    """ECE of the top-1 prediction: |confidence - accuracy| averaged over confidence bins."""
+    conf = proba.max(axis=1)
+    correct = (np.asarray(classes)[proba.argmax(axis=1)] == np.asarray(y_true)).astype(float)
+    bins = np.minimum((conf * n_bins).astype(int), n_bins - 1)
+    return float(sum(abs(conf[bins == b].mean() - correct[bins == b].mean()) * (bins == b).mean()
+                     for b in range(n_bins) if (bins == b).any()))
+
+
+def multiclass_brier(y_true, proba, classes) -> float:
+    onehot = (np.asarray(y_true)[:, None] == np.asarray(classes)[None, :]).astype(float)
+    return float(((proba - onehot) ** 2).sum(axis=1).mean())
+
+
+def prob_metrics(model, X, y) -> dict:
+    proba = model.predict_proba(X)
+    classes = list(model.classes_)
+    return {"log_loss": log_loss(y, proba, labels=classes),
+            "brier": multiclass_brier(y, proba, classes),
+            "ece": expected_calibration_error(y, proba, classes),
+            "mean_top1_confidence": float(proba.max(axis=1).mean()),
+            "top1_accuracy": float(accuracy_score(y, np.asarray(classes)[proba.argmax(axis=1)]))}
+
+
+def build_model(name: str, seed: int, calibration: str):
+    """Whole pipeline (preprocessing + model), optionally wrapped in CalibratedClassifierCV.
+    Wrapping the full pipeline keeps calibration folds leak-free too."""
+    pipe = make_pipeline(candidate_models(seed)[name])
+    if calibration == "none":
+        return pipe
+    return CalibratedClassifierCV(pipe, method=calibration,
+                                  cv=StratifiedKFold(3, shuffle=True, random_state=seed))
+
+
+def choose_calibration(name: str, X, y, seed: int) -> tuple[str, pd.DataFrame]:
+    """Pick none / sigmoid / isotonic by log loss on a validation split of the TRAINING data."""
+    print("\n=== Probability calibration (validation split of training data) ===")
+    X_fit, X_val, y_fit, y_val = train_test_split(X, y, test_size=0.25, stratify=y, random_state=seed)
+    rows = []
+    for method in ("none", "sigmoid", "isotonic"):
+        m = build_model(name, seed, method).fit(X_fit, y_fit)
+        r = {"calibration": method, **prob_metrics(m, X_val, y_val)}
+        rows.append(r)
+        print(f"  {method:<9} log_loss={r['log_loss']:.3f} brier={r['brier']:.3f} ece={r['ece']:.3f} "
+              f"mean_conf={r['mean_top1_confidence']:.3f} acc={r['top1_accuracy']:.3f}")
+    table = pd.DataFrame(rows).sort_values("log_loss")
+    return table.iloc[0]["calibration"], table
 
 
 # ------------------------------------------------------------------ 4. evaluate
@@ -245,6 +296,8 @@ def main() -> None:
     ap.add_argument("--test-size", type=float, default=0.2)
     ap.add_argument("--cv", type=int, default=5)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--calibration", choices=["auto", "none", "sigmoid", "isotonic"], default="auto",
+                    help="probability calibration; auto picks by validation log loss")
     args = ap.parse_args()
 
     out_dir = Path(args.reports)
@@ -262,20 +315,36 @@ def main() -> None:
     best_name = comparison.iloc[0]["model"]
     print(f"\nBest model by CV macro recall: {best_name}")
 
-    best = make_pipeline(candidate_models(args.seed)[best_name]).fit(X_train, y_train)
-    results = evaluate(best, X_test, y_test, df.loc[X_train.index], out_dir)
+    if args.calibration == "auto":
+        calibration, calib_table = choose_calibration(best_name, X_train, y_train, args.seed)
+        calib_table.to_csv(out_dir / "calibration_comparison.csv", index=False)
+    else:
+        calibration = args.calibration
+    print(f"\nCalibration: {calibration}")
 
-    importances = feature_importance(best)
+    uncalibrated = make_pipeline(candidate_models(args.seed)[best_name]).fit(X_train, y_train)
+    best = build_model(best_name, args.seed, calibration).fit(X_train, y_train)
+    results = evaluate(best, X_test, y_test, df.loc[X_train.index], out_dir)
+    results["probability_quality_test"] = {"uncalibrated": prob_metrics(uncalibrated, X_test, y_test)}
+    if calibration != "none":
+        results["probability_quality_test"][calibration] = prob_metrics(best, X_test, y_test)
+    print("=== Probability quality on test set ===")
+    for k, v in results["probability_quality_test"].items():
+        print(f"  {k:<12} log_loss={v['log_loss']:.3f} brier={v['brier']:.3f} ece={v['ece']:.3f} "
+              f"mean_conf={v['mean_top1_confidence']:.3f}")
+
+    importances = feature_importance(uncalibrated)
     if importances:
         print("=== Top features ===")
         for n, v in importances[:15]:
             print(f"  {n:<32} {v:.4f}")
 
-    # Refit on all data for the exported artefact (hyper-parameters fixed by CV above)
-    final = make_pipeline(candidate_models(args.seed)[best_name]).fit(X, y)
+    # Refit on all data for the exported artefact (settings fixed above)
+    final = build_model(best_name, args.seed, calibration).fit(X, y)
     bundle = {
         "pipeline": final,
         "model_name": best_name,
+        "calibration": calibration,
         "model_version": MODEL_VERSION,
         "features": {"numeric": NUMERIC_FEATURES, "categorical": CATEGORICAL_FEATURES,
                      "binary": BINARY_FEATURES},

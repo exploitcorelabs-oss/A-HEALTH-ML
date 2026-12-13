@@ -143,6 +143,24 @@ These mirror the differentials the Surgery guide itself discusses:
 
 See `reports/confusion_matrix.png` and `reports/classification_report.txt` for every class.
 
+### Are the probabilities trustworthy?
+
+`train_model.py` checks this every run. On a validation split of the training data it compares the raw
+model with sigmoid and isotonic calibration (`CalibratedClassifierCV` wrapped around the whole
+pipeline) and keeps whichever has the lowest log loss. Force a choice with `--calibration`.
+
+| Method | Log loss | Brier | ECE (top-1) | Mean confidence | Accuracy |
+|---|---|---|---|---|---|
+| none (raw) | 0.347 | 0.162 | 0.022 | 0.897 | 0.888 |
+| sigmoid | 0.401 | 0.176 | 0.087 | 0.806 | 0.893 |
+| isotonic | 0.386 | 0.169 | 0.027 | 0.861 | 0.888 |
+
+The raw gradient-boosting probabilities are already well calibrated (when it says ~90% it is right
+~89% of the time; test-set ECE 0.027), so **no calibration is applied** on this data. Very high
+probabilities (e.g. 0.99) on textbook-typical cases are genuine, not overconfidence. Re-run on real
+data: the check will switch calibration on automatically if it helps there.
+Results are in `reports/calibration_comparison.csv` and `reports/metrics.json`.
+
 ### Leakage safeguards
 
 Imputation, scaling and one-hot encoding live inside the `Pipeline`, so they are fitted only on the
@@ -183,8 +201,6 @@ amoxicillin 1 g bd, metronidazole 400 mg bd for 14 days).
 
 * Synthetic data: prevalences are textbook assumptions. Retrain on de-identified real clerkship
   records (same schema) as soon as they are available; `train_model.py --data your.csv` works unchanged.
-* Gradient-boosting probabilities are over-confident; add `CalibratedClassifierCV` before showing
-  probabilities to clinicians.
 * Medicine, Obs & Gyn and Paediatric classes rely on standard presentations because those documents
   contain no worked cases; adding case write-ups for those rotations would ground them better.
 * The patient Q&A is rule-based and English-only; a Swahili phrasebook or an LLM constrained to the
