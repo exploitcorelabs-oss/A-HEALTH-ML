@@ -1,0 +1,550 @@
+Patient Name,MRN,Phone,Date of Birth,Visit Date,Gender,Temp,Pulse,RR,BP,SpO2,BMI,MUAC,Duration (days),Chief complaints,Pale stools,Itching,Pallor,Oedema,Mass palpable,Murphy sign,Alcohol,Smoker,Pregnant,Wasting,Neck stiffness,Enlarged prostate,ICD10,Final Diagnosis
+Patient 0373,MNH-100373,0700-000-373,06/10/1997,02/10/2026,Female,38.8,79.0,14.0,93/78,95.0,19.1,,2.0,"homa, yellowish eyes, headache",No,No,Yes,No,No,No,No,No,Hapana,No,No,No,B54,
+Patient 0279,MNH-100279,0700-000-279,08/02/1976,04/06/2026,Female,36.3,100.0,17.0,82/67,,28.9,,1.0,"vomiting, neck swelling",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,K56.6,
+Patient 0224,MNH-100224,0700-000-224,16/07/2009,26/10/2026,Female,38.1,70.0,9.0,101/60,,,,8.0,abdominal pain,No,No,No,No,No,No,No,No,Hapana,No,No,No,N73.9,
+Patient 0118,MNH-100118,0700-000-118,27/02/1956,08/06/2026,Female,37.3,95.0,10.0,118/70,96.0,20.1,,220.0,"abdominal pain, weight loss",No,No,No,No,No,No,No,No,Hapana,Yes,No,No,C67.9,
+Patient 0135,MNH-100135,0700-000-135,02/10/2007,05/10/2026,Male,36.6,126.0,16.0,136/68,,23.6,,3.0,"abdominal pain, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,K56.6,
+Patient 0017,MNH-100017,0700-000-017,26/09/1964,01/06/2026,Male,36.7,96.0,18.0,168/75,99.0,15.6,,188.0,abdominal pain,No,No,Yes,No,Yes,No,Yes,No,Hapana,Yes,No,No,C16.9,
+Patient 0033,MNH-100033,0700-000-033,17/02/1972,03/08/2026,Male,36.5,82.0,18.0,136/63,98.0,25.2,,311.0,,No,No,No,No,No,No,No,No,Hapana,No,No,Yes,,BPH
+Patient 0007,MNH-100007,0700-000-007,19/03/1979,17/07/2026,Female,,93.0,,,,21.5,,2.0,"abdominal pain, blood in urine",No,No,Yes,No,No,No,Yes,No,Hapana,No,No,No,N20.0,
+Patient 0076,MNH-100076,0700-000-076,08/02/2026,25/10/2026,Female,36.6,134.0,41.0,89/46,100.0,,10.7,40.0,weight loss,No,No,No,No,No,No,No,No,Hapana,No,No,No,E43,
+Patient 0357,MNH-100357,0700-000-357,07/09/2012,07/09/2026,Female,35.8,95.0,15.0,148/59,99.0,22.0,18.8,45.0,breast lump,No,No,Yes,No,Yes,No,No,No,Hapana,No,No,No,,fibroadenoma
+Patient 0285,MNH-100285,0700-000-285,10/01/1961,25/10/2026,Female,37.6,103.0,18.0,131/76,96.0,21.8,,244.0,"kuharisha, neck swelling, weight loss",No,No,Yes,No,No,No,No,No,Hapana,No,No,No,E05.0,
+Patient 0400,MNH-100400,0700-000-400,10/10/1968,02/08/2026,Female,36.5,56.0,15.0,113/57,96.0,13.6,,40.0,"yellowish eyes, weight loss",No,No,No,No,No,No,Yes,Yes,Hapana,No,No,No,C25.0,
+Patient 0221,MNH-100221,0700-000-221,21/07/1959,15/08/2026,Male,36.4,69.0,11.0,104/78,,24.6,,242.0,"abdominal pain, weight loss",No,No,No,No,No,,No,Yes,Hapana,Yes,No,No,,prostate cancer
+Patient 0266,MNH-100266,0700-000-266,27/08/1995,15/08/2026,Male,36.6,123.0,17.0,,97.0,26.9,,4.0,"abdominal pain, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,K56.6,
+Patient 0426,MNH-100426,0700-000-426,07/07/1960,22/09/2026,Female,36.5,87.0,20.0,117/85,98.0,,,84.0,weight loss,Yes,Yes,No,No,No,No,No,No,Hapana,Yes,No,No,,Obstructive jaundice ?Ca head of pancreas
+Patient 0320,MNH-100320,0700-000-320,15/02/2001,16/08/2026,Female,39.5,86.0,15.0,90/75,98.0,22.4,,7.0,"abdominal pain, cough, neck swelling",No,No,No,No,No,No,No,No,Hapana,No,No,No,,PID
+Patient 0277,MNH-100277,0700-000-277,12/10/1972,16/10/2026,Female,98.1F,115.0,25.0,129/76,90.0,17.4,,13.0,vomiting,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,I50.0,
+Patient 0238,MNH-100238,0700-000-238,28/04/2004,29/06/2026,Female,38.4,88.0,14.0,93/65,,24.8,,0.0,"homa, abdominal pain",No,No,No,No,No,No,No,No,Hapana,No,No,No,K35.8,
+Patient 0245,MNH-100245,0700-000-245,13/04/1975,11/08/2026,Female,36.1,73.0,12.0,104/89,97.0,23.4,,157.0,breast lump,No,No,Yes,No,No,No,Yes,No,Hapana,No,No,No,C50.9,
+Patient 0410,MNH-100410,0700-000-410,03/01/2026,08/07/2026,Female,38.5,178.0,63.0,94/49,92.0,,14.4,4.0,"homa, cough",No,No,No,No,No,No,No,No,Hapana,No,No,No,J18.9,
+Patient 0121,MNH-100121,0700-000-121,07/11/1999,08/10/2026,Female,99.3F,76.0,8.0,106/77,96.0,27.8,,1.0,abdominal pain,No,No,No,No,No,No,No,No,Hapana,No,No,No,K56.6,
+Patient 0358,MNH-100358,0700-000-358,02/07/1998,21/06/2026,Female,36.7,65.0,12.0,155/91,98.0,36.3,,11.0,"cough, headache",No,No,No,No,No,No,No,No,Ndiyo,No,No,No,,pre eclampsia
+Patient 0294,MNH-100294,0700-000-294,21/10/1981,14/09/2026,Male,37.2,75.0,14.0,134/76,96.0,28.1,,23.0,weight loss,No,No,No,No,No,No,No,No,Hapana,No,No,No,N35.9,
+Patient 0001,MNH-100001,0700-000-001,26/10/1989,15/10/2026,Male,36.5,98.0,14.0,125/67,96.0,24.4,,5.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,N20.0,
+Patient 0173,MNH-100173,0700-000-173,23/12/1983,15/07/2026,Male,37.1,82.0,18.0,130/95,98.0,13.3,,74.0,abdominal pain,No,No,No,No,No,No,No,No,Hapana,No,No,No,K27.9,
+Patient 0376,MNH-100376,0700-000-376,16/12/2021,12/07/2026,Female,36.2,120.0,20.0,72/51,,14.8,10.6,55.0,"headache, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,,Kwashiorkor
+Patient 0243,MNH-100243,0700-000-243,10/02/1974,24/09/2026,Male,36.8,71.0,24.0,151/85,96.0,,,,vomiting,No,No,Yes,No,Yes,No,Yes,Yes,Hapana,Yes,No,No,,gastric malignancy
+Patient 0014,MNH-100014,0700-000-014,28/11/1997,28/08/2026,Female,37.1,,19.0,110/77,97.0,27.8,,4.0,abdominal pain,No,No,No,No,No,No,No,No,Ndiyo,No,No,No,,ectopic pregnancy
+Patient 0335,MNH-100335,0700-000-335,22/08/1985,25/08/2026,Male,37.0,136.0,14.0,126/77,97.0,14.9,,78.0,"homa, abdominal pain, kuharisha, weight loss",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,colorectal carcinoma
+Patient 0320,MNH-100320,0700-000-320,21/03/2023,11/10/2026,Female,38.1,128.0,50.0,71/56,78.0,15.3,14.5,2.0,"cough, headache, difficulty swallowing",No,No,No,No,No,No,No,No,Hapana,No,Yes,No,J18.9,Unspecified illness
+Patient 0371,MNH-100371,0700-000-371,31/08/1962,15/06/2026,Male,37.5,80.0,16.0,146/73,,30.4,,101.0,vomiting,No,No,No,No,No,No,No,No,Hapana,No,No,Yes,N40,
+Patient 0077,MNH-100077,0700-000-077,14/08/2019,11/07/2026,Female,37.0,84.0,33.0,,96.0,15.6,16.4,4.0,"homa, abdominal pain, vomiting, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,,Unspecified illness
+Patient 0039,MNH-100039,0700-000-039,04/09/2008,29/07/2026,Female,37.5,84.0,24.0,100/71,98.0,13.9,,1.0,abdominal pain,No,No,No,No,No,No,No,No,Hapana,No,No,No,N73.9,
+Patient 0378,MNH-100378,0700-000-378,24/05/2007,16/10/2026,Female,102.9F,89.0,15.0,94/76,96.0,19.9,,4.0,"abdominal pain, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,,malaria
+Patient 0009,MNH-100009,0700-000-009,16/03/1964,12/06/2026,Female,36.8,72.0,14.0,106/91,97.0,21.3,,330.0,breast lump,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,breast cancer
+Patient 0237,MNH-100237,0700-000-237,30/10/2000,07/08/2026,Female,36.5,68.0,15.0,177/108,98.0,26.3,,7.0,"homa, abdominal pain",No,No,No,Yes,No,No,Yes,Yes,Ndiyo,No,No,No,,pre eclampsia
+Patient 0035,MNH-100035,0700-000-035,22/11/2007,11/08/2026,Male,39.4,80.0,16.0,99/74,97.0,,,1.0,"vomiting, headache",No,No,No,No,No,No,No,No,Hapana,No,No,No,,Unspecified illness
+Patient 0131,MNH-100131,0700-000-131,13/10/1958,03/06/2026,Male,,95.0,11.0,118/72,,30.4,,40.0,yellowish eyes,No,No,No,No,No,No,No,No,Hapana,,No,No,C18.9,
+Patient 0211,MNH-100211,0700-000-211,30/01/2018,04/08/2026,Female,38.9,125.0,26.0,87/62,97.0,15.2,16.8,0.0,abdominal pain,Yes,No,No,No,No,No,No,No,Hapana,No,No,No,,acute appendicitis
+Patient 0185,MNH-100185,0700-000-185,21/12/1981,06/09/2026,Female,100.4F,82.0,15.0,108/71,100.0,21.3,,1.0,abdominal pain,No,No,No,No,No,No,Yes,No,Hapana,Yes,No,No,K35.8,
+Patient 0177,MNH-100177,0700-000-177,28/06/2026,03/08/2026,Male,36.9,133.0,53.0,84/33,97.0,14.4,,50.0,"homa, yellowish eyes",No,No,Yes,Yes,No,No,No,No,Hapana,No,No,No,,biliary atresia
+Patient 0012,MNH-100012,0700-000-012,22/05/1972,16/07/2026,Female,36.2,97.0,17.0,158/83,97.0,22.0,,41.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,,PUD
+Patient 0002,MNH-100002,0700-000-002,09/03/1967,27/08/2026,Male,36.9,80.0,15.0,140/71,97.0,24.3,,111.0,"abdominal pain, vomiting",No,No,No,No,No,No,No,Yes,Hapana,No,No,No,K27.9,
+Patient 0054,MNH-100054,0700-000-054,07/03/1955,26/10/2026,Male,36.4,73.0,16.0,140/81,97.0,28.1,,30.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,K76.6,
+Patient 0003,MNH-100003,0700-000-003,09/11/1954,19/06/2026,Male,,94.0,16.0,132/74,98.0,,,515.0,"abdominal pain, vomiting, neck swelling",No,No,No,No,No,Yes,No,No,Hapana,Yes,No,Yes,,prostate cancer
+Patient 0294,MNH-100294,0700-000-294,12/08/1979,13/07/2026,Male,36.5,80.0,15.0,113/71,98.0,,,10.0,abdominal pain,No,No,No,No,No,No,Yes,Yes,Hapana,No,No,No,,PUD
+Patient 0230,MNH-100230,0700-000-230,27/07/2026,19/10/2026,Male,37.0,110.0,42.0,85/54,97.0,14.2,,15.0,yellowish eyes,Yes,Yes,No,No,No,No,No,No,Hapana,No,No,No,,biliary atresia
+Patient 0284,MNH-100284,0700-000-284,06/08/1960,15/07/2026,Male,,91.0,16.0,101/83,98.0,28.0,,150.0,,No,No,No,No,No,No,No,Yes,Hapana,Yes,No,No,,PUD
+Patient 0112,MNH-100112,0700-000-112,22/07/2026,11/09/2026,Male,36.8,128.0,36.0,70/44,96.0,15.8,,65.0,"homa, yellowish eyes",Yes,No,No,No,No,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0270,MNH-100270,0700-000-270,22/01/1969,23/07/2026,Female,36.9,77.0,,118/96,98.0,18.0,,55.0,,No,No,No,No,No,No,No,Yes,Hapana,No,No,No,C67.9,
+Patient 0335,MNH-100335,0700-000-335,31/08/1999,02/10/2026,Female,36.6,86.0,18.0,131/69,97.0,,,,"kuharisha, breast lump",No,No,No,No,Yes,No,No,No,Hapana,No,No,No,D24,
+Patient 0168,MNH-100168,0700-000-168,23/06/1982,27/08/2026,Male,99.5F,118.0,17.0,175/92,98.0,23.1,,,"neck swelling, weight loss",No,No,No,No,No,No,No,No,Hapana,Yes,No,No,,toxic goitre
+Patient 0202,MNH-100202,0700-000-202,20/05/1958,13/10/2026,Male,36.3,87.0,21.0,145/82,98.0,25.9,,76.0,weight loss,No,No,Yes,No,Yes,No,Yes,No,Hapana,Yes,No,No,C16.9,
+Patient 0437,MNH-100437,0700-000-437,17/11/1978,04/09/2026,Male,37.4,68.0,14.0,144/72,97.0,17.7,,49.0,"homa, abdominal pain, weight loss",No,No,No,No,Yes,Yes,Yes,Yes,Hapana,No,No,No,C16.9,
+Patient 0353,MNH-100353,0700-000-353,15/09/1993,27/08/2026,Male,36.4,84.0,15.0,135/70,96.0,28.0,,235.0,"vomiting, neck swelling, weight loss",No,No,No,No,No,No,No,No,Hapana,Yes,No,No,C73,
+Patient 0430,MNH-100430,0700-000-430,23/06/2026,13/08/2026,Male,36.4,139.0,30.0,73/51,95.0,15.8,,72.0,yellowish eyes,Yes,No,No,No,,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0166,MNH-100166,0700-000-166,10/04/2025,07/06/2026,Female,36.9,149.0,26.0,102/52,94.0,16.5,10.4,52.0,yellowish eyes,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,,Kwashiorkor
+Patient 0300,MNH-100300,0700-000-300,20/08/2021,19/06/2026,Female,36.7,107.0,26.0,96/58,99.0,14.6,10.3,85.0,"abdominal pain, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,No,No,E43,
+Patient 0417,MNH-100417,0700-000-417,05/06/1969,15/09/2026,Female,36.8,94.0,20.0,99/73,97.0,,,4.0,,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,K56.6,
+Patient 0285,MNH-100285,0700-000-285,12/04/1987,04/09/2026,Female,100.8F,87.0,12.0,118/91,98.0,28.1,,,"homa, vomiting, headache",No,No,No,No,No,No,No,No,Hapana,No,No,No,B54,Unspecified illness
+Patient 0368,MNH-100368,0700-000-368,07/03/2006,25/08/2026,Female,37.0,85.0,17.0,137/69,97.0,24.4,,14.0,,No,No,No,Yes,Yes,No,No,Yes,Hapana,No,No,No,,fibroadenoma
+Patient 0302,MNH-100302,0700-000-302,01/08/1977,18/06/2026,Female,38.5,113.0,17.0,106/77,96.0,36.7,,6.0,"homa, abdominal pain, yellowish eyes",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,K80.5,
+Patient 0309,MNH-100309,0700-000-309,24/05/1989,02/10/2026,Male,36.6,90.0,16.0,93/65,99.0,20.5,,35.0,,Yes,No,Yes,No,No,No,No,No,Hapana,No,No,No,,urethral stricture
+Patient 0170,MNH-100170,0700-000-170,03/02/1995,28/09/2026,Female,37.0,124.0,,,97.0,23.8,,2.0,abdominal pain,No,No,No,No,No,No,No,No,Ndiyo,No,No,No,,ectopic pregnancy
+Patient 0384,MNH-100384,0700-000-384,24/05/2026,19/08/2026,Female,36.8,169.0,46.0,78/48,97.0,15.4,,51.0,"yellowish eyes, weight loss",Yes,No,Yes,No,Yes,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0059,MNH-100059,0700-000-059,24/07/2011,09/07/2026,Female,38.7,97.0,,114/68,91.0,21.5,20.1,10.0,cough,No,No,No,No,No,No,No,No,Hapana,No,No,No,J18.9,
+Patient 0254,MNH-100254,0700-000-254,17/06/2026,30/09/2026,Female,36.5,129.0,29.0,78/39,94.0,17.1,,33.0,"homa, yellowish eyes",Yes,Yes,No,No,No,No,No,No,Hapana,No,No,No,,biliary atresia
+Patient 0316,MNH-100316,0700-000-316,18/03/1975,18/08/2026,Female,36.6,68.0,17.0,128/89,96.0,22.1,,230.0,abdominal pain,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,PUD
+Patient 0371,MNH-100371,0700-000-371,04/12/1974,28/10/2026,Male,37.4,93.0,13.0,107/75,96.0,17.6,,277.0,"yellowish eyes, weight loss",No,No,No,No,Yes,No,Yes,Yes,Hapana,No,No,Yes,C18.9,
+Patient 0230,MNH-100230,0700-000-230,25/06/1971,13/07/2026,Male,36.9,57.0,,133/83,97.0,18.1,,91.0,"abdominal pain, yellowish eyes, vomiting, weight loss",Yes,Yes,Yes,No,No,No,Yes,No,Hapana,Yes,No,No,,Obstructive jaundice ?Ca head of pancreas
+Patient 0164,MNH-100164,0700-000-164,05/07/2002,23/07/2026,Female,37.1,90.0,17.0,142/93,98.0,28.9,,45.0,neck swelling,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,E05.0,
+Patient 0136,MNH-100136,0700-000-136,10/10/2022,29/09/2026,Male,37.8,136.0,23.0,97/56,95.0,16.0,13.6,1.0,"homa, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,No,No,,acute gastroenteritis dehydration
+Patient 0185,MNH-100185,0700-000-185,04/12/1995,26/06/2026,Male,,67.0,15.0,133/67,99.0,22.3,,103.0,,No,No,Yes,No,No,No,Yes,Yes,Hapana,Yes,No,No,C15.9,
+Patient 0213,MNH-100213,0700-000-213,08/04/1995,19/07/2026,Female,,78.0,22.0,163/99,97.0,22.2,,6.0,"homa, abdominal pain, headache",No,No,No,No,No,No,No,No,Ndiyo,No,No,No,,pre eclampsia
+Patient 0315,MNH-100315,0700-000-315,08/06/2026,29/07/2026,Male,36.6,110.0,48.0,81/56,96.0,18.8,,81.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,,biliary atresia
+Patient 0390,MNH-100390,0700-000-390,21/07/1955,17/09/2026,Female,36.4,113.0,37.0,137/81,89.0,23.8,,38.0,,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,,CCF
+Patient 0032,MNH-100032,0700-000-032,04/11/1970,21/09/2026,Female,38.5,102.0,15.0,130/85,95.0,23.0,,4.0,"homa, abdominal pain, weight loss",No,No,Yes,No,No,No,Yes,No,Hapana,No,No,No,,acute cholecystitis
+Patient 0410,MNH-100410,0700-000-410,01/10/1979,27/09/2026,Female,37.0,77.0,16.0,135/71,97.0,22.6,,35.0,"abdominal pain, weight loss",No,No,No,Yes,No,No,No,Yes,Hapana,No,No,No,K76.6,
+Patient 0233,MNH-100233,0700-000-233,14/09/1981,05/08/2026,Male,38.3,120.0,29.0,144/95,96.0,27.3,,7.0,"homa, cough",No,No,No,No,No,No,No,No,Hapana,No,No,No,,pneumonia
+Patient 0157,MNH-100157,0700-000-157,20/02/1999,01/09/2026,Female,36.7,70.0,27.0,150/63,91.0,26.0,,51.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,I50.0,
+Patient 0295,MNH-100295,0700-000-295,19/07/2005,28/08/2026,Female,36.9,68.0,17.0,134/74,99.0,21.0,,27.0,,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,D24,
+Patient 0250,MNH-100250,0700-000-250,06/09/1987,24/09/2026,Female,37.3,71.0,18.0,145/63,96.0,19.4,,81.0,,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,,breast cancer
+Patient 0111,MNH-100111,0700-000-111,29/03/2007,20/06/2026,Male,38.2,108.0,20.0,110/68,95.0,23.8,,3.0,"abdominal pain, vomiting",No,No,No,No,No,No,No,No,Hapana,No,Yes,No,,acute appendicitis
+Patient 0141,MNH-100141,0700-000-141,12/03/1965,18/07/2026,Female,97.9F,72.0,16.0,157/74,96.0,21.7,,66.0,"abdominal pain, yellowish eyes, weight loss",Yes,No,Yes,No,No,No,Yes,Yes,Hapana,Yes,No,No,C25.0,
+Patient 0315,MNH-100315,0700-000-315,30/11/2023,17/09/2026,Female,36.9,102.0,26.0,102/55,99.0,15.7,11.2,44.0,homa,No,No,No,No,No,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0260,MNH-100260,0700-000-260,11/05/1972,01/07/2026,Female,35.9,107.0,28.0,134/55,91.0,25.7,,18.0,"abdominal pain, cough, difficulty swallowing, weight loss",Yes,Yes,No,No,No,No,Yes,No,Hapana,No,No,No,I50.0,
+Patient 0221,MNH-100221,0700-000-221,26/01/1974,13/07/2026,Male,36.7,80.0,17.0,132/81,96.0,25.0,,3.0,"abdominal pain, cough",No,No,No,No,No,No,No,No,Hapana,No,No,No,,urolithiasis
+Patient 0148,MNH-100148,0700-000-148,24/03/2000,25/10/2026,Female,37.5,57.0,10.0,124/84,99.0,15.5,,1.0,"abdominal pain, neck swelling",No,No,Yes,No,No,No,No,Yes,Hapana,No,No,No,N73.9,
+Patient 0333,MNH-100333,0700-000-333,06/10/1984,29/06/2026,Female,38.3,112.0,16.0,148/73,98.0,28.6,,241.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,,toxic goitre
+Patient 0171,MNH-100171,0700-000-171,17/01/2026,28/10/2026,Male,,110.0,26.0,83/47,98.0,15.1,11.1,47.0,cough,No,No,No,No,No,No,No,No,Hapana,No,No,No,E43,
+Patient 0144,MNH-100144,0700-000-144,06/02/1960,08/10/2026,Female,37.3,89.0,14.0,110/70,97.0,24.8,,52.0,"blood in urine, weight loss",No,No,No,No,No,No,No,No,Hapana,Yes,No,No,,bladder cancer
+Patient 0390,MNH-100390,0700-000-390,01/07/1968,24/06/2026,Male,36.3,82.0,,131/88,96.0,32.8,,92.0,,No,No,Yes,Yes,No,No,No,No,Hapana,No,No,No,,portal hypertension cirrhosis
+Patient 0115,MNH-100115,0700-000-115,17/11/1967,24/08/2026,Female,36.1,109.0,15.0,162/72,95.0,21.1,,41.0,weight loss,Yes,No,Yes,No,No,No,Yes,No,Hapana,Yes,No,No,C25.0,
+Patient 0099,MNH-100099,0700-000-099,23/10/1955,19/07/2026,Male,36.9,82.0,13.0,128/89,97.0,25.1,,62.0,"blood in urine, weight loss",No,No,Yes,No,No,No,No,No,Hapana,Yes,No,Yes,C67.9,
+Patient 0313,MNH-100313,0700-000-313,10/04/1980,12/08/2026,Male,37.2,75.0,14.0,109/72,,21.5,,309.0,"abdominal pain, weight loss",No,No,No,Yes,No,No,No,No,Hapana,Yes,No,No,K76.6,
+Patient 0273,MNH-100273,0700-000-273,26/10/2023,31/08/2026,Male,38.0,125.0,34.0,88/53,99.0,,12.6,4.0,"abdominal pain, vomiting, headache, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,Yes,No,,acute gastroenteritis dehydration
+Patient 0021,MNH-100021,0700-000-021,25/09/1998,13/10/2026,Female,36.9,84.0,12.0,163/110,96.0,,,3.0,"abdominal pain, headache",No,No,No,No,No,No,Yes,No,Ndiyo,No,No,No,,pre eclampsia
+Patient 0036,MNH-100036,0700-000-036,15/09/1953,18/10/2026,Male,,99.0,14.0,135/86,97.0,21.1,,271.0,,No,No,No,No,No,No,No,No,Hapana,No,No,Yes,C61,
+Patient 0165,MNH-100165,0700-000-165,05/04/1962,13/06/2026,Male,36.3,85.0,16.0,111/88,97.0,33.3,,325.0,,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,BPH
+Patient 0365,MNH-100365,0700-000-365,25/01/1973,27/06/2026,Male,36.0,109.0,22.0,140/65,97.0,35.8,,1.0,homa,No,No,No,No,No,No,No,No,Hapana,No,No,No,N20.0,
+Patient 0175,MNH-100175,0700-000-175,18/02/1999,13/09/2026,Female,37.0,86.0,17.0,118/81,100.0,26.6,,103.0,vomiting,No,No,No,No,No,No,Yes,No,Hapana,Yes,No,No,K76.6,
+Patient 0345,MNH-100345,0700-000-345,02/12/1978,01/07/2026,Male,38.9,107.0,19.0,141/76,96.0,35.2,,15.0,"abdominal pain, vomiting, difficulty swallowing",No,No,No,No,No,Yes,Yes,No,Hapana,Yes,No,No,K81.0,
+Patient 0138,MNH-100138,0700-000-138,21/02/1975,20/07/2026,Female,37.4,71.0,25.0,133/68,89.0,22.1,,,,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,I50.0,
+Patient 0105,MNH-100105,0700-000-105,04/09/1986,27/08/2026,Female,36.5,100.0,19.0,109/84,95.0,24.1,,1.0,abdominal pain,No,No,No,No,No,No,No,No,Hapana,No,No,No,N20.0,
+Patient 0347,MNH-100347,0700-000-347,16/12/1993,27/06/2026,Male,36.8,94.0,16.0,122/90,97.0,17.9,,49.0,abdominal pain,No,No,Yes,No,No,No,No,Yes,Hapana,Yes,No,No,,colorectal carcinoma
+Patient 0384,MNH-100384,0700-000-384,15/02/1996,28/10/2026,Female,36.3,114.0,19.0,139/72,,19.8,,16.0,blood in urine,No,No,Yes,No,No,No,No,Yes,Hapana,No,No,No,N20.0,
+Patient 0034,MNH-100034,0700-000-034,07/12/1974,10/09/2026,Female,39.7,87.0,13.0,122/91,96.0,27.3,,41.0,"abdominal pain, yellowish eyes, vomiting",Yes,No,No,No,No,No,No,No,Hapana,No,No,No,K80.5,
+Patient 0025,MNH-100025,0700-000-025,25/08/2024,05/07/2026,Male,100.0F,130.0,29.0,86/51,94.0,14.4,10.2,57.0,kuharisha,No,No,No,No,No,No,No,No,Hapana,No,No,No,,Kwashiorkor
+Patient 0294,MNH-100294,0700-000-294,02/01/1978,25/07/2026,Female,99.1F,121.0,16.0,132/65,98.0,28.6,,14.0,"homa, abdominal pain, vomiting",No,No,No,No,No,No,No,No,Hapana,No,No,No,,choledocholithiasis
+Patient 0147,MNH-100147,0700-000-147,25/12/1991,06/09/2026,Female,36.0,81.0,12.0,128/113,97.0,14.3,,10.0,headache,No,No,No,No,No,No,No,Yes,Ndiyo,No,No,No,O14.1,
+Patient 0251,MNH-100251,0700-000-251,21/07/2011,20/07/2026,Male,37.2,67.0,13.0,113/79,100.0,18.8,,195.0,,No,Yes,Yes,No,No,No,No,Yes,Hapana,No,No,No,N35.9,
+Patient 0065,MNH-100065,0700-000-065,14/06/2023,02/09/2026,Female,36.9,100.0,29.0,91/53,,14.6,10.5,16.0,"homa, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,No,No,E43,
+Patient 0377,MNH-100377,0700-000-377,20/01/1954,20/10/2026,Male,97.7F,56.0,17.0,119/70,99.0,,,29.0,"blood in urine, weight loss",No,No,No,No,No,No,No,Yes,Hapana,No,No,No,C67.9,
+Patient 0197,MNH-100197,0700-000-197,19/12/1987,25/07/2026,Male,38.2,103.0,29.0,154/80,87.0,,,3.0,"homa, vomiting, cough",No,No,No,No,No,No,No,No,Hapana,No,No,No,,pneumonia
+Patient 0392,MNH-100392,0700-000-392,08/06/1961,30/06/2026,Female,36.4,79.0,17.0,151/68,98.0,29.8,,68.0,homa,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,,breast cancer
+Patient 0349,MNH-100349,0700-000-349,08/11/1971,13/07/2026,Male,36.6,102.0,15.0,145/72,97.0,24.9,,106.0,"abdominal pain, yellowish eyes, weight loss",Yes,No,No,No,No,No,Yes,No,Hapana,Yes,No,No,,Obstructive jaundice ?Ca head of pancreas
+Patient 0309,MNH-100309,0700-000-309,04/06/2026,16/08/2026,Female,37.0,104.0,39.0,96/49,96.0,13.1,,28.0,"abdominal pain, weight loss",No,No,Yes,No,No,No,No,No,Hapana,Yes,No,No,Q44.2,
+Patient 0101,MNH-100101,0700-000-101,08/03/2024,23/08/2026,Female,36.4,120.0,27.0,106/67,,13.9,11.5,22.0,headache,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,E43,
+Patient 0336,MNH-100336,0700-000-336,03/10/1996,04/06/2026,Female,36.6,144.0,14.0,133/30,97.0,29.7,,0.0,vomiting,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,O00.1,
+Patient 0022,MNH-100022,0700-000-022,21/03/1961,05/09/2026,Female,36.5,101.0,,115/66,96.0,30.2,,52.0,"abdominal pain, blood in urine",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,C67.9,
+Patient 0250,MNH-100250,0700-000-250,19/08/1974,25/06/2026,Female,36.9,78.0,19.0,116/92,,28.5,,290.0,"breast lump, weight loss",No,No,No,No,Yes,,Yes,No,Hapana,No,No,No,,breast cancer
+Patient 0177,MNH-100177,0700-000-177,08/06/1967,03/09/2026,Male,37.2,69.0,17.0,,,17.2,,102.0,"abdominal pain, blood in urine",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,C67.9,
+Patient 0437,MNH-100437,0700-000-437,12/04/1979,11/10/2026,Male,37.7,109.0,14.0,121/83,97.0,24.7,,48.0,weight loss,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,C18.9,
+Patient 0087,MNH-100087,0700-000-087,30/06/2021,30/06/2026,Male,40.0,130.0,,101/63,96.0,14.4,16.8,1.0,headache,No,No,No,No,No,No,No,No,Hapana,No,No,No,B54,
+Patient 0415,MNH-100415,0700-000-415,24/06/1985,27/09/2026,Male,97.5F,99.0,12.0,117/68,,26.8,,76.0,,No,No,Yes,No,No,No,Yes,No,Hapana,No,No,No,,portal hypertension cirrhosis
+Patient 0039,MNH-100039,0700-000-039,18/01/1997,06/06/2026,Female,97.7F,79.0,16.0,129/86,99.0,21.8,,3.0,blood in urine,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,N20.0,Unspecified illness
+Patient 0273,MNH-100273,0700-000-273,29/09/1963,23/08/2026,Male,98.4F,81.0,20.0,151/68,98.0,14.9,,62.0,"abdominal pain, yellowish eyes, weight loss",Yes,No,No,No,Yes,No,No,Yes,Hapana,No,No,No,,Obstructive jaundice ?Ca head of pancreas
+Patient 0254,MNH-100254,0700-000-254,15/01/2026,09/09/2026,Female,38.2,181.0,39.0,80/54,98.0,15.3,12.6,3.0,"homa, headache",No,No,Yes,No,No,No,No,No,Hapana,No,No,No,,malaria
+Patient 0394,MNH-100394,0700-000-394,23/07/1994,04/07/2026,Male,38.0,112.0,17.0,101/84,97.0,21.2,,0.0,"homa, abdominal pain, cough",No,No,No,No,No,No,No,No,Hapana,No,No,No,K35.8,
+Patient 0131,MNH-100131,0700-000-131,18/01/2007,26/09/2026,Male,39.0,108.0,15.0,113/77,96.0,27.8,,3.0,"vomiting, weight loss",No,Yes,No,No,No,No,No,No,Hapana,Yes,No,No,,Unspecified illness
+Patient 0396,MNH-100396,0700-000-396,02/10/1968,23/08/2026,Female,36.6,81.0,17.0,133/94,95.0,21.1,,50.0,kuharisha,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,C16.9,
+Patient 0295,MNH-100295,0700-000-295,16/11/2021,02/08/2026,Female,37.4,83.0,29.0,77/50,99.0,17.3,11.7,46.0,homa,No,No,No,No,No,No,No,No,Hapana,Yes,No,No,,Kwashiorkor
+Patient 0390,MNH-100390,0700-000-390,03/06/1967,02/06/2026,Female,,68.0,15.0,119/75,94.0,22.4,,248.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,C50.9,
+Patient 0087,MNH-100087,0700-000-087,01/01/1962,21/06/2026,Female,36.7,78.0,15.0,137/63,97.0,16.0,,32.0,"cough, difficulty swallowing, weight loss",No,No,Yes,No,No,No,Yes,Yes,Hapana,Yes,No,No,C15.9,
+Patient 0332,MNH-100332,0700-000-332,16/06/1973,15/09/2026,Female,36.6,82.0,18.0,138/63,99.0,22.2,,66.0,breast lump,No,No,No,No,Yes,No,Yes,No,Hapana,No,No,No,C50.9,
+Patient 0413,MNH-100413,0700-000-413,11/02/1970,01/08/2026,Male,36.9,79.0,12.0,135/65,97.0,16.0,,92.0,"homa, vomiting, weight loss",No,No,No,No,No,No,Yes,Yes,Hapana,No,No,No,C16.9,
+Patient 0021,MNH-100021,0700-000-021,24/07/2022,16/09/2026,Female,97.7F,108.0,26.0,88/50,96.0,17.5,11.3,61.0,kuharisha,No,No,No,Yes,No,No,No,No,Hapana,Yes,No,No,,Kwashiorkor
+Patient 0160,MNH-100160,0700-000-160,24/10/2011,23/10/2026,Male,37.2,86.0,16.0,121/81,96.0,18.1,,,"abdominal pain, vomiting",No,No,No,No,No,Yes,No,No,Hapana,No,No,No,,PUD
+Patient 0279,MNH-100279,0700-000-279,31/12/1988,05/09/2026,Female,37.1,132.0,15.0,127/96,97.0,18.8,,67.0,"kuharisha, neck swelling, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,E05.0,
+Patient 0046,MNH-100046,0700-000-046,03/06/2026,20/09/2026,Female,37.1,104.0,43.0,,97.0,16.0,,77.0,yellowish eyes,Yes,No,No,No,No,No,No,No,Hapana,Yes,No,No,Q44.2,
+Patient 0223,MNH-100223,0700-000-223,17/01/1982,31/08/2026,Female,37.6,68.0,11.0,127/82,95.0,28.7,,197.0,"breast lump, weight loss",No,No,No,No,Yes,No,No,No,Hapana,No,No,No,C50.9,
+Patient 0276,MNH-100276,0700-000-276,21/12/2022,16/07/2026,Male,,117.0,,,,16.3,12.0,107.0,vomiting,No,No,No,No,No,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0335,MNH-100335,0700-000-335,04/04/1984,12/06/2026,Male,40.4,111.0,12.0,125/72,99.0,,,0.0,"homa, headache",No,No,Yes,No,No,No,Yes,No,Hapana,No,No,No,B54,
+Patient 0407,MNH-100407,0700-000-407,19/04/1995,31/08/2026,Female,36.6,78.0,14.0,146/79,95.0,25.9,,145.0,"cough, breast lump, weight loss",No,No,Yes,No,Yes,No,Yes,No,Hapana,No,No,No,C50.9,
+Patient 0179,MNH-100179,0700-000-179,27/06/1998,07/07/2026,Female,36.1,97.0,17.0,98/67,98.0,23.6,,4.0,,No,No,Yes,No,No,No,No,No,Ndiyo,No,No,No,,ectopic pregnancy
+Patient 0193,MNH-100193,0700-000-193,18/07/2024,19/06/2026,Male,36.5,92.0,30.0,80/51,99.0,14.8,11.6,,"homa, yellowish eyes",Yes,No,Yes,No,No,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0208,MNH-100208,0700-000-208,25/12/1998,26/08/2026,Female,36.7,94.0,20.0,108/46,,14.9,,1.0,difficulty swallowing,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,O00.1,
+Patient 0419,MNH-100419,0700-000-419,09/03/1988,31/08/2026,Male,37.1,86.0,15.0,112/75,100.0,29.8,,,"vomiting, blood in urine",No,No,No,No,No,No,No,No,Hapana,No,No,No,N20.0,
+Patient 0085,MNH-100085,0700-000-085,27/12/2009,30/07/2026,Male,38.4,113.0,20.0,98/77,98.0,19.2,,1.0,homa,No,No,No,No,No,No,No,No,Hapana,No,No,No,G03.9,
+Patient 0219,MNH-100219,0700-000-219,30/08/1992,03/09/2026,Male,38.1,112.0,18.0,121/76,,,,1.0,"homa, abdominal pain",No,No,No,No,No,No,No,No,Hapana,No,No,No,,acute appendicitis
+Patient 0021,MNH-100021,0700-000-021,07/06/1970,27/10/2026,Female,,90.0,15.0,127/90,96.0,20.7,,102.0,"abdominal pain, difficulty swallowing, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,C73,
+Patient 0186,MNH-100186,0700-000-186,24/01/2022,22/09/2026,Male,37.1,80.0,21.0,94/56,99.0,15.0,12.2,63.0,"headache, kuharisha",No,No,No,No,No,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0414,MNH-100414,0700-000-414,28/05/1982,17/10/2026,Female,98.2F,150.0,22.0,109/82,99.0,25.7,,1.0,abdominal pain,No,No,No,No,No,No,Yes,Yes,Hapana,No,No,No,K56.6,
+Patient 0272,MNH-100272,0700-000-272,15/06/1975,11/06/2026,Male,36.1,100.0,15.0,110/83,93.0,18.0,,81.0,"abdominal pain, weight loss",Yes,No,No,No,No,No,Yes,No,Hapana,Yes,No,No,C25.0,
+Patient 0153,MNH-100153,0700-000-153,29/04/1985,23/06/2026,Female,37.4,65.0,16.0,138/70,96.0,,,86.0,homa,No,No,No,No,No,No,No,No,Hapana,Yes,No,No,,thyroid carcinoma
+Patient 0436,MNH-100436,0700-000-436,07/03/2008,24/07/2026,Male,37.2,77.0,,114/66,,27.8,,197.0,abdominal pain,No,No,No,No,No,No,No,Yes,Hapana,No,No,No,K27.9,Unspecified illness
+Patient 0265,MNH-100265,0700-000-265,16/02/2023,28/08/2026,Male,37.3,151.0,31.0,,96.0,15.1,13.4,1.0,abdominal pain,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,A09,
+Patient 0416,MNH-100416,0700-000-416,14/02/2004,13/09/2026,Female,36.0,76.0,14.0,162/80,,25.8,,19.0,abdominal pain,No,No,No,Yes,No,No,No,Yes,Ndiyo,No,No,No,O14.1,
+Patient 0007,MNH-100007,0700-000-007,06/09/1984,13/09/2026,Female,37.3,99.0,12.0,117/73,99.0,26.4,,43.0,"homa, abdominal pain, yellowish eyes",Yes,No,No,No,No,Yes,No,No,Hapana,No,No,No,,choledocholithiasis
+Patient 0201,MNH-100201,0700-000-201,16/11/2025,14/10/2026,Male,,134.0,33.0,,97.0,14.4,10.3,61.0,headache,No,No,No,No,No,No,No,No,Hapana,No,No,No,E43,
+Patient 0366,MNH-100366,0700-000-366,22/11/1963,21/06/2026,Female,37.2,110.0,31.0,109/77,83.0,,,55.0,,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,,CCF
+Patient 0332,MNH-100332,0700-000-332,20/08/1984,26/06/2026,Female,36.6,95.0,14.0,145/71,97.0,30.6,,85.0,difficulty swallowing,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,Unspecified illness
+Patient 0178,MNH-100178,0700-000-178,30/08/2010,17/07/2026,Female,,129.0,23.0,122/61,97.0,31.7,,0.0,,No,No,No,No,No,No,No,No,Ndiyo,No,No,No,,ectopic pregnancy
+Patient 0218,MNH-100218,0700-000-218,14/04/1954,26/06/2026,Male,36.5,93.0,15.0,121/75,97.0,30.9,,157.0,"abdominal pain, blood in urine, weight loss",No,No,Yes,No,No,No,No,No,Hapana,Yes,No,Yes,C67.9,
+Patient 0184,MNH-100184,0700-000-184,26/08/1999,16/09/2026,Female,38.8,73.0,16.0,125/91,98.0,,,1.0,"abdominal pain, cough",No,No,Yes,No,No,No,No,No,Hapana,No,No,No,N73.9,
+Patient 0232,MNH-100232,0700-000-232,27/08/1976,01/08/2026,Female,37.0,71.0,14.0,150/72,96.0,,,32.0,"kuharisha, neck swelling, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,,toxic goitre
+Patient 0101,MNH-100101,0700-000-101,23/09/1958,14/10/2026,Male,37.6,67.0,16.0,139/78,98.0,14.1,,45.0,"abdominal pain, yellowish eyes, vomiting, weight loss",Yes,No,No,No,No,No,Yes,Yes,Hapana,Yes,No,No,,Unspecified illness
+Patient 0344,MNH-100344,0700-000-344,23/03/1967,13/07/2026,Female,36.8,69.0,14.0,107/87,97.0,26.4,,,"yellowish eyes, weight loss",Yes,Yes,No,No,No,No,No,Yes,Hapana,No,No,No,,Obstructive jaundice ?Ca head of pancreas
+Patient 0034,MNH-100034,0700-000-034,06/08/1982,22/07/2026,Female,36.5,80.0,13.0,103/86,95.0,,,111.0,"abdominal pain, cough, neck swelling, weight loss",No,No,No,Yes,No,No,Yes,No,Hapana,No,No,No,C73,Unspecified illness
+Patient 0182,MNH-100182,0700-000-182,20/06/1997,15/07/2026,Female,36.6,83.0,11.0,130/74,97.0,23.1,,310.0,cough,No,No,Yes,Yes,Yes,No,No,Yes,Hapana,Yes,No,No,,breast cancer
+Patient 0123,MNH-100123,0700-000-123,28/07/1973,06/07/2026,Female,36.3,79.0,14.0,138/90,97.0,26.9,,202.0,cough,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,K27.9,
+Patient 0322,MNH-100322,0700-000-322,05/10/2012,05/10/2026,Female,37.4,98.0,21.0,104/61,97.0,27.3,19.8,234.0,"abdominal pain, breast lump",No,No,Yes,No,No,No,No,No,Hapana,No,Yes,No,D24,
+Patient 0328,MNH-100328,0700-000-328,29/04/2003,02/10/2026,Female,36.6,76.0,17.0,114/76,97.0,,,15.0,"abdominal pain, cough, breast lump",No,No,No,No,Yes,No,No,No,Hapana,No,No,No,,fibroadenoma
+Patient 0312,MNH-100312,0700-000-312,21/03/1967,15/07/2026,Male,37.0,59.0,16.0,126/73,,29.0,,30.0,homa,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,C67.9,
+Patient 0405,MNH-100405,0700-000-405,17/01/1990,27/08/2026,Female,37.1,89.0,15.0,156/109,99.0,22.8,,2.0,"cough, headache",No,No,No,Yes,No,No,No,No,Ndiyo,No,No,No,,pre eclampsia
+Patient 0409,MNH-100409,0700-000-409,20/03/2023,10/10/2026,Female,37.9,113.0,16.0,110/70,98.0,14.8,14.6,2.0,"abdominal pain, vomiting, cough, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,No,No,A09,
+Patient 0081,MNH-100081,0700-000-081,19/01/1990,11/08/2026,Male,39.1,97.0,14.0,131/79,96.0,20.3,,1.0,"headache, neck swelling",No,No,No,No,No,No,No,No,Hapana,,Yes,No,,meningitis
+Patient 0050,MNH-100050,0700-000-050,07/10/1972,14/10/2026,Female,37.2,81.0,18.0,109/73,98.0,34.2,,10.0,abdominal pain,Yes,Yes,No,No,Yes,No,Yes,No,Hapana,,No,No,K27.9,
+Patient 0058,MNH-100058,0700-000-058,09/02/2025,09/07/2026,Male,36.6,152.0,26.0,72/56,,14.8,15.2,6.0,"homa, abdominal pain, vomiting, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,No,No,A09,
+Patient 0320,MNH-100320,0700-000-320,24/03/2026,04/07/2026,Female,36.5,131.0,43.0,87/36,100.0,13.3,,36.0,yellowish eyes,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0425,MNH-100425,0700-000-425,11/06/2012,11/06/2026,Female,36.6,79.0,20.0,99/83,100.0,19.7,20.3,,,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,,fibroadenoma
+Patient 0407,MNH-100407,0700-000-407,07/06/1956,03/09/2026,Male,36.7,75.0,12.0,137/78,97.0,22.2,,697.0,neck swelling,No,No,No,No,No,No,No,No,Hapana,No,No,No,C61,
+Patient 0293,MNH-100293,0700-000-293,04/06/2011,03/06/2026,Female,37.2,85.0,20.0,118/82,96.0,24.6,,1.0,"abdominal pain, cough",No,No,Yes,No,No,No,No,No,Ndiyo,No,No,No,,ectopic pregnancy
+Patient 0424,MNH-100424,0700-000-424,09/06/1960,27/06/2026,Male,36.1,70.0,11.0,109/70,96.0,22.7,,80.0,weight loss,No,No,No,No,No,No,No,No,Hapana,No,No,,,portal hypertension cirrhosis
+Patient 0382,MNH-100382,0700-000-382,30/11/1995,26/08/2026,Female,37.9,96.0,18.0,109/77,94.0,,,1.0,,No,No,No,No,No,No,No,Yes,Hapana,Yes,No,No,N73.9,
+Patient 0006,MNH-100006,0700-000-006,14/05/1957,06/08/2026,Male,36.9,77.0,20.0,134/87,97.0,21.1,,208.0,abdominal pain,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,prostate cancer
+Patient 0052,MNH-100052,0700-000-052,14/09/1979,29/06/2026,Female,36.6,96.0,17.0,149/72,96.0,26.6,,156.0,weight loss,No,No,No,No,Yes,No,Yes,Yes,Hapana,No,No,No,C50.9,
+Patient 0379,MNH-100379,0700-000-379,17/08/2011,16/08/2026,Female,,98.0,16.0,101/62,97.0,27.1,,9.0,,No,No,No,No,No,No,Yes,Yes,Hapana,No,No,No,K27.9,
+Patient 0036,MNH-100036,0700-000-036,05/03/1957,25/10/2026,Male,36.6,89.0,17.0,121/85,99.0,26.1,,81.0,,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,N40,
+Patient 0430,MNH-100430,0700-000-430,13/02/1971,26/10/2026,Male,36.1,86.0,19.0,,95.0,39.6,,53.0,"abdominal pain, kuharisha, weight loss",No,No,Yes,No,No,No,No,No,Hapana,Yes,No,No,,colorectal carcinoma
+Patient 0363,MNH-100363,0700-000-363,02/02/1965,17/06/2026,Male,38.9,123.0,23.0,128/63,89.0,24.1,,3.0,homa,No,No,No,No,No,No,No,No,Hapana,No,No,No,,pneumonia
+Patient 0420,MNH-100420,0700-000-420,02/01/2007,21/09/2026,Female,36.6,95.0,17.0,149/119,96.0,31.2,,,headache,No,No,No,Yes,No,No,No,No,Ndiyo,No,No,No,O14.1,
+Patient 0158,MNH-100158,0700-000-158,12/10/1978,07/08/2026,Male,37.5,79.0,10.0,134/79,,13.8,,,"abdominal pain, yellowish eyes, weight loss",No,No,Yes,No,Yes,No,Yes,Yes,Hapana,Yes,No,No,K76.6,Unspecified illness
+Patient 0065,MNH-100065,0700-000-065,26/06/1956,09/08/2026,Female,37.2,107.0,13.0,151/58,99.0,25.1,,4.0,"abdominal pain, vomiting",No,No,No,No,No,No,No,No,Hapana,No,No,No,K56.6,
+Patient 0226,MNH-100226,0700-000-226,16/07/1981,30/07/2026,Female,36.5,73.0,15.0,135/80,99.0,23.2,,77.0,neck swelling,No,No,No,No,No,No,No,No,Hapana,Yes,No,No,C73,
+Patient 0426,MNH-100426,0700-000-426,13/09/1962,04/10/2026,Male,99.1F,119.0,9.0,98/66,98.0,20.8,,1.0,"vomiting, difficulty swallowing",No,No,No,No,No,No,No,No,Hapana,No,No,No,,intestinal obstruction
+Patient 0161,MNH-100161,0700-000-161,28/09/2022,05/07/2026,Female,36.8,116.0,36.0,93/53,97.0,15.5,10.3,46.0,neck swelling,No,No,No,No,No,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0390,MNH-100390,0700-000-390,12/06/1971,27/08/2026,Female,37.5,113.0,14.0,126/81,99.0,28.2,,22.0,yellowish eyes,No,No,Yes,No,No,No,Yes,No,Hapana,No,No,No,K80.5,
+Patient 0168,MNH-100168,0700-000-168,09/10/1988,21/09/2026,Male,38.3,86.0,19.0,,97.0,21.9,,0.0,"abdominal pain, yellowish eyes, vomiting, cough, weight loss",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,K35.8,
+Patient 0361,MNH-100361,0700-000-361,04/12/1968,02/08/2026,Male,37.6,74.0,16.0,154/69,95.0,27.0,,44.0,"abdominal pain, blood in urine, weight loss",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,bladder cancer
+Patient 0100,MNH-100100,0700-000-100,19/01/1975,05/09/2026,Female,37.7,,16.0,140/62,98.0,23.0,,1.0,,No,No,No,No,No,Yes,No,No,Hapana,No,No,No,,acute cholecystitis
+Patient 0210,MNH-100210,0700-000-210,25/04/1974,18/06/2026,Male,37.0,83.0,17.0,132/68,97.0,27.0,,223.0,"abdominal pain, cough, neck swelling",No,No,Yes,No,No,Yes,No,No,Hapana,No,No,No,,thyroid carcinoma
+Patient 0143,MNH-100143,0700-000-143,10/09/2022,17/09/2026,Male,36.5,125.0,31.0,87/50,96.0,14.8,14.5,4.0,"vomiting, headache",No,No,No,No,No,No,No,No,Hapana,No,No,No,,acute gastroenteritis dehydration
+Patient 0102,MNH-100102,0700-000-102,04/10/1984,16/07/2026,Female,36.8,74.0,15.0,116/79,98.0,26.9,,84.0,yellowish eyes,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,K76.6,
+Patient 0391,MNH-100391,0700-000-391,21/11/1992,13/06/2026,Male,36.8,69.0,19.0,141/66,97.0,24.4,,93.0,"difficulty swallowing, neck swelling, weight loss",No,No,No,No,Yes,No,No,No,Hapana,No,No,No,C73,
+Patient 0352,MNH-100352,0700-000-352,07/01/2011,15/07/2026,Female,37.2,74.0,21.0,110/81,97.0,18.3,,1.0,"homa, blood in urine",No,No,No,No,No,No,No,No,Hapana,No,No,No,,urolithiasis
+Patient 0061,MNH-100061,0700-000-061,10/03/1986,23/07/2026,Male,36.8,103.0,16.0,98/83,96.0,26.0,,46.0,"abdominal pain, difficulty swallowing",No,No,No,Yes,No,Yes,No,Yes,Hapana,No,No,No,K76.6,
+Patient 0405,MNH-100405,0700-000-405,05/10/2023,05/09/2026,Female,38.0,143.0,,89/45,88.0,15.0,15.3,1.0,"homa, vomiting, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,No,No,J18.9,
+Patient 0426,MNH-100426,0700-000-426,18/08/1951,17/08/2026,Female,36.7,104.0,13.0,101/86,96.0,25.9,,3.0,vomiting,No,No,No,No,No,No,No,No,Hapana,No,No,,K56.6,
+Patient 0116,MNH-100116,0700-000-116,04/02/1986,03/10/2026,Female,38.7,105.0,13.0,126/61,97.0,28.7,,32.0,"homa, yellowish eyes",No,No,Yes,No,No,No,No,No,Hapana,No,No,No,K80.5,
+Patient 0187,MNH-100187,0700-000-187,06/10/1970,04/08/2026,Male,36.7,61.0,12.0,151/72,100.0,28.9,,197.0,"headache, difficulty swallowing, neck swelling",No,No,No,No,No,No,No,No,Hapana,No,No,No,C73,
+Patient 0236,MNH-100236,0700-000-236,01/01/1975,12/10/2026,Female,37.1,76.0,13.0,136/62,96.0,22.9,,257.0,breast lump,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,C50.9,
+Patient 0288,MNH-100288,0700-000-288,29/09/1959,07/06/2026,Male,36.3,91.0,14.0,144/74,98.0,,,90.0,vomiting,No,No,Yes,No,No,No,Yes,No,Hapana,Yes,No,No,C67.9,
+Patient 0194,MNH-100194,0700-000-194,26/05/2022,19/07/2026,Male,37.8,144.0,29.0,88/56,96.0,18.0,15.0,3.0,"vomiting, cough, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,No,No,,acute gastroenteritis dehydration
+Patient 0065,MNH-100065,0700-000-065,27/11/2009,30/06/2026,Female,36.2,98.0,14.0,99/78,97.0,22.3,,0.0,"abdominal pain, vomiting",No,No,No,No,No,No,No,No,Ndiyo,No,No,No,O00.1,
+Patient 0408,MNH-100408,0700-000-408,09/05/1977,28/07/2026,Female,36.5,,16.0,123/64,96.0,27.2,,2.0,"abdominal pain, yellowish eyes, vomiting, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,No,No,,urolithiasis
+Patient 0303,MNH-100303,0700-000-303,15/03/1965,20/10/2026,Female,36.3,66.0,16.0,127/77,96.0,30.3,,132.0,"abdominal pain, weight loss",No,No,Yes,No,No,No,Yes,No,Hapana,Yes,No,No,K76.6,
+Patient 0017,MNH-100017,0700-000-017,21/06/1970,21/06/2026,Female,98.8F,80.0,16.0,119/68,95.0,14.0,,68.0,"yellowish eyes, weight loss",Yes,Yes,No,No,Yes,No,Yes,No,Hapana,No,No,No,C25.0,
+Patient 0357,MNH-100357,0700-000-357,13/10/1976,25/06/2026,Male,37.3,92.0,11.0,110/81,96.0,21.6,,3.0,"abdominal pain, blood in urine, neck swelling",No,No,No,No,No,No,No,No,Hapana,No,No,No,N20.0,
+Patient 0321,MNH-100321,0700-000-321,21/07/1992,01/08/2026,Female,36.0,104.0,17.0,90/67,96.0,21.1,,1.0,"abdominal pain, difficulty swallowing",No,No,,No,No,No,No,No,Ndiyo,No,No,No,O00.1,
+Patient 0080,MNH-100080,0700-000-080,10/07/1988,06/10/2026,Male,37.3,107.0,14.0,98/81,98.0,25.9,,,vomiting,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,K35.8,
+Patient 0269,MNH-100269,0700-000-269,12/07/1985,02/06/2026,Female,38.7,86.0,22.0,131/95,88.0,14.7,,1.0,homa,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,J18.9,
+Patient 0220,MNH-100220,0700-000-220,24/08/1955,02/10/2026,Female,36.4,135.0,11.0,129/56,97.0,13.2,,7.0,"abdominal pain, vomiting, cough",No,No,No,No,No,No,No,No,Hapana,No,No,No,K56.6,
+Patient 0012,MNH-100012,0700-000-012,01/11/1974,25/09/2026,Male,39.4,87.0,17.0,134/89,97.0,29.8,,3.0,"abdominal pain, vomiting, breast lump",No,No,No,No,No,Yes,No,No,Hapana,No,No,No,K81.0,
+Patient 0407,MNH-100407,0700-000-407,12/12/1954,29/07/2026,Female,36.7,89.0,12.0,147/78,97.0,27.5,,145.0,"abdominal pain, kuharisha, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,C18.9,
+Patient 0315,MNH-100315,0700-000-315,22/02/1992,07/06/2026,Male,36.3,89.0,9.0,128/78,96.0,29.8,,8.0,"abdominal pain, vomiting, neck swelling",No,No,No,Yes,Yes,No,Yes,No,Hapana,No,No,No,N20.0,
+Patient 0136,MNH-100136,0700-000-136,10/08/2021,10/08/2026,Male,39.8,138.0,22.0,101/66,97.0,15.8,19.6,4.0,"homa, headache",No,No,No,No,No,No,No,No,Hapana,No,No,No,G03.9,
+Patient 0007,MNH-100007,0700-000-007,04/07/1987,14/09/2026,Male,36.2,49.0,17.0,118/71,95.0,26.7,,,"vomiting, breast lump",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,K27.9,
+Patient 0040,MNH-100040,0700-000-040,19/11/1983,02/10/2026,Female,97.0F,86.0,12.0,113/64,,15.1,,122.0,weight loss,No,No,No,No,No,No,Yes,Yes,Hapana,Yes,No,No,C15.9,
+Patient 0332,MNH-100332,0700-000-332,27/04/1990,24/06/2026,Female,37.9,83.0,19.0,113/72,97.0,,,,"abdominal pain, vomiting",No,No,No,No,No,No,No,No,Hapana,No,No,No,K81.0,
+Patient 0065,MNH-100065,0700-000-065,23/12/1997,11/09/2026,Female,37.4,65.0,12.0,139/116,99.0,17.8,,18.0,,No,No,No,Yes,No,No,No,No,Ndiyo,No,No,No,O14.1,
+Patient 0225,MNH-100225,0700-000-225,13/05/1962,23/08/2026,Male,36.1,90.0,18.0,126/80,97.0,25.2,,98.0,"yellowish eyes, breast lump, weight loss",Yes,Yes,Yes,Yes,Yes,No,Yes,Yes,Hapana,Yes,No,No,,Obstructive jaundice ?Ca head of pancreas
+Patient 0394,MNH-100394,0700-000-394,27/07/1962,04/10/2026,Male,98.6F,94.0,20.0,134/66,97.0,29.4,,21.0,"homa, blood in urine",No,No,Yes,No,No,No,No,No,Hapana,No,No,No,N20.0,
+Patient 0407,MNH-100407,0700-000-407,30/09/2024,15/09/2026,Male,38.3,136.0,45.0,91/57,85.0,16.8,14.1,10.0,homa,No,No,No,No,No,No,No,No,Hapana,No,No,No,J18.9,
+Patient 0117,MNH-100117,0700-000-117,30/09/1966,22/09/2026,Male,36.9,81.0,17.0,137/90,98.0,22.3,,160.0,"abdominal pain, vomiting, headache",No,No,Yes,No,No,No,No,Yes,Hapana,No,No,No,,PUD
+Patient 0029,MNH-100029,0700-000-029,08/12/2009,07/10/2026,Female,36.6,,18.0,,,19.1,,3.0,abdominal pain,No,No,Yes,No,No,No,No,No,Ndiyo,No,No,No,O00.1,
+Patient 0217,MNH-100217,0700-000-217,16/12/2009,12/09/2026,Female,37.0,73.0,18.0,105/75,97.0,15.5,,0.0,kuharisha,No,No,No,No,,No,No,No,Hapana,No,No,No,A09,
+Patient 0369,MNH-100369,0700-000-369,05/09/1966,30/07/2026,Male,36.9,95.0,18.0,158/80,,34.7,,1.0,"homa, abdominal pain",No,No,No,No,No,No,No,Yes,Hapana,No,No,No,,urolithiasis
+Patient 0274,MNH-100274,0700-000-274,14/11/1967,15/10/2026,Male,37.7,90.0,16.0,112/80,99.0,,,232.0,,No,No,No,No,No,No,Yes,No,Hapana,No,No,Yes,,BPH
+Patient 0029,MNH-100029,0700-000-029,21/05/1998,23/08/2026,Female,35.8,91.0,17.0,111/79,97.0,22.3,,198.0,"kuharisha, breast lump",No,No,No,No,Yes,No,No,No,Hapana,No,No,No,D24,
+Patient 0285,MNH-100285,0700-000-285,01/03/2022,02/10/2026,Male,37.7,123.0,31.0,,98.0,,13.3,0.0,"homa, abdominal pain, vomiting",No,No,No,No,No,Yes,No,No,Hapana,No,No,No,A09,
+Patient 0151,MNH-100151,0700-000-151,27/02/2026,16/06/2026,Male,36.8,139.0,44.0,78/49,,17.0,,39.0,"yellowish eyes, vomiting, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0099,MNH-100099,0700-000-099,03/01/1961,27/06/2026,Female,,75.0,14.0,116/77,,17.9,,298.0,abdominal pain,No,No,No,No,No,No,No,No,Hapana,No,No,No,K27.9,
+Patient 0188,MNH-100188,0700-000-188,20/04/1998,22/08/2026,Male,nanF,80.0,18.0,135/63,97.0,27.6,,30.0,cough,No,No,No,No,No,No,No,No,Hapana,No,No,No,N35.9,
+Patient 0383,MNH-100383,0700-000-383,17/10/1999,21/09/2026,Male,37.3,71.0,19.0,127/81,99.0,15.7,,67.0,,No,No,Yes,Yes,No,No,Yes,No,Hapana,Yes,No,No,K76.6,
+Patient 0424,MNH-100424,0700-000-424,23/12/1995,21/10/2026,Female,37.5,116.0,13.0,146/80,97.0,23.5,,,"neck swelling, weight loss",No,No,No,No,No,Yes,Yes,No,Hapana,No,No,No,,toxic goitre
+Patient 0061,MNH-100061,0700-000-061,30/08/2006,14/06/2026,Female,38.0,83.0,13.0,114/67,99.0,21.6,,,"homa, abdominal pain",No,No,No,No,No,No,No,No,Hapana,No,No,No,N73.9,
+Patient 0246,MNH-100246,0700-000-246,02/04/2022,08/10/2026,Female,37.7,144.0,46.0,85/47,86.0,,13.6,2.0,"homa, weight loss",No,No,No,No,Yes,,No,No,Hapana,No,No,No,J18.9,
+Patient 0334,MNH-100334,0700-000-334,05/04/1970,03/08/2026,Female,38.3,84.0,17.0,137/76,95.0,26.8,,1.0,headache,No,No,Yes,No,,No,Yes,No,Hapana,No,No,No,,meningitis
+Patient 0113,MNH-100113,0700-000-113,15/06/1980,21/10/2026,Male,37.0,126.0,19.0,83/68,96.0,,,8.0,cough,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,I50.0,
+Patient 0119,MNH-100119,0700-000-119,04/05/2026,30/07/2026,Female,36.3,,36.0,83/46,97.0,15.8,,43.0,homa,No,Yes,No,No,No,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0106,MNH-100106,0700-000-106,13/04/2000,16/10/2026,Female,37.1,70.0,13.0,127/43,96.0,24.3,,4.0,,Yes,No,No,No,No,No,No,No,Ndiyo,No,No,No,O00.1,
+Patient 0092,MNH-100092,0700-000-092,02/09/2023,01/07/2026,Female,37.0,102.0,35.0,,97.0,17.2,9.4,20.0,headache,No,No,No,No,Yes,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0389,MNH-100389,0700-000-389,08/06/1972,22/07/2026,Male,37.3,77.0,13.0,122/84,95.0,34.9,,68.0,"yellowish eyes, vomiting",No,No,No,Yes,No,No,No,No,Hapana,Yes,No,No,K76.6,
+Patient 0095,MNH-100095,0700-000-095,11/01/1950,19/10/2026,Male,37.0,72.0,20.0,149/86,99.0,23.6,,29.0,weight loss,Yes,Yes,No,No,No,No,Yes,Yes,Hapana,Yes,No,No,C25.0,
+Patient 0099,MNH-100099,0700-000-099,15/01/2003,26/10/2026,Male,36.1,87.0,17.0,134/90,96.0,16.3,,1.0,"abdominal pain, vomiting",No,No,No,Yes,No,No,Yes,No,Hapana,No,No,No,N20.0,
+Patient 0055,MNH-100055,0700-000-055,18/04/2002,15/06/2026,Female,99.9F,65.0,16.0,116/78,95.0,34.5,,25.0,"homa, difficulty swallowing",No,No,No,No,No,No,No,No,Hapana,No,No,No,N73.9,
+Patient 0054,MNH-100054,0700-000-054,28/04/1968,22/06/2026,Male,36.9,65.0,14.0,101/84,97.0,,,229.0,kuharisha,No,No,Yes,Yes,No,No,Yes,Yes,Hapana,No,No,No,C18.9,
+Patient 0341,MNH-100341,0700-000-341,01/02/1998,01/06/2026,Female,36.9,105.0,18.0,140/80,98.0,28.2,,26.0,"abdominal pain, vomiting, blood in urine",No,No,No,No,No,No,No,No,Hapana,No,No,No,N20.0,
+Patient 0126,MNH-100126,0700-000-126,16/04/1984,19/10/2026,Male,37.0,90.0,12.0,160/58,88.0,26.9,,29.0,,No,No,Yes,Yes,No,No,No,No,Hapana,No,No,No,,CCF
+Patient 0352,MNH-100352,0700-000-352,11/05/2003,19/07/2026,Female,37.5,80.0,15.0,110/70,100.0,22.3,,20.0,"homa, abdominal pain, headache",No,No,No,No,No,No,No,No,Hapana,No,No,No,,PID
+Patient 0257,MNH-100257,0700-000-257,12/05/1952,19/08/2026,Male,36.5,101.0,13.0,113/79,99.0,19.5,,340.0,weight loss,No,No,No,No,No,No,No,Yes,Hapana,No,No,No,N40,
+Patient 0376,MNH-100376,0700-000-376,10/04/1967,27/10/2026,Male,35.9,80.0,19.0,153/104,,18.5,,60.0,kuharisha,Yes,Yes,No,No,Yes,No,Yes,No,Hapana,No,No,No,C25.0,
+Patient 0243,MNH-100243,0700-000-243,23/12/2016,04/10/2026,Female,38.2,115.0,38.0,104/56,96.0,10.0,16.7,6.0,yellowish eyes,Yes,No,No,No,No,No,No,No,Hapana,No,No,No,,pneumonia
+Patient 0335,MNH-100335,0700-000-335,11/02/2008,10/07/2026,Female,98.2F,85.0,10.0,176/89,98.0,33.2,,4.0,abdominal pain,No,No,No,,No,No,No,No,Ndiyo,No,No,No,O14.1,
+Patient 0355,MNH-100355,0700-000-355,27/07/1941,27/07/2026,Female,36.8,88.0,19.0,133/81,97.0,39.5,,131.0,,No,No,Yes,No,Yes,No,No,No,Hapana,No,No,No,C50.9,
+Patient 0026,MNH-100026,0700-000-026,17/08/1953,03/10/2026,Male,36.7,,13.0,137/87,96.0,24.2,,100.0,"homa, abdominal pain, yellowish eyes, blood in urine",Yes,No,No,No,No,No,Yes,No,Hapana,No,No,No,,bladder cancer
+Patient 0246,MNH-100246,0700-000-246,21/06/1970,14/08/2026,Female,38.4,90.0,23.0,144/74,91.0,33.9,,2.0,,No,No,No,Yes,No,No,No,Yes,Hapana,No,No,No,,pneumonia
+Patient 0199,MNH-100199,0700-000-199,13/05/1961,26/06/2026,Female,36.7,77.0,12.0,147/88,98.0,,,115.0,blood in urine,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,breast cancer
+Patient 0126,MNH-100126,0700-000-126,24/10/1957,20/10/2026,Female,37.7,94.0,16.0,140/97,99.0,,,44.0,"abdominal pain, weight loss",Yes,No,No,No,No,No,No,No,Hapana,Yes,No,No,C25.0,
+Patient 0198,MNH-100198,0700-000-198,15/02/1973,27/08/2026,Male,36.8,104.0,15.0,138/69,97.0,23.1,,4.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,K56.6,
+Patient 0181,MNH-100181,0700-000-181,06/10/1948,25/09/2026,Male,36.7,72.0,15.0,129/65,,19.9,,119.0,"vomiting, weight loss",No,No,No,No,Yes,No,No,No,Hapana,No,No,No,,gastric malignancy
+Patient 0215,MNH-100215,0700-000-215,17/06/1978,22/10/2026,Female,37.2,121.0,14.0,88/72,97.0,23.0,,32.0,abdominal pain,No,No,No,No,No,No,No,No,Hapana,No,No,No,,toxic goitre
+Patient 0359,MNH-100359,0700-000-359,21/08/1982,31/08/2026,Male,37.2,96.0,15.0,112/91,98.0,25.0,,107.0,neck swelling,No,No,No,No,No,No,Yes,No,Hapana,Yes,No,No,,Unspecified illness
+Patient 0362,MNH-100362,0700-000-362,21/11/2008,16/09/2026,Male,36.7,95.0,20.0,106/55,98.0,16.7,,18.0,abdominal pain,No,No,No,No,No,No,No,Yes,Hapana,No,No,No,K27.9,
+Patient 0275,MNH-100275,0700-000-275,21/03/1974,07/10/2026,Female,37.2,89.0,14.0,127/57,98.0,17.3,,108.0,"difficulty swallowing, neck swelling, weight loss",No,No,No,No,No,No,No,No,Hapana,Yes,No,No,,thyroid carcinoma
+Patient 0311,MNH-100311,0700-000-311,18/11/1987,26/10/2026,Male,36.5,77.0,15.0,114/75,99.0,22.7,,2.0,"headache, blood in urine",No,No,No,No,No,,Yes,No,Hapana,No,No,No,N20.0,
+Patient 0421,MNH-100421,0700-000-421,09/01/2025,20/08/2026,Female,36.8,133.0,22.0,121/54,97.0,16.3,11.5,20.0,homa,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,,Kwashiorkor
+Patient 0279,MNH-100279,0700-000-279,27/01/1963,26/08/2026,Male,36.9,88.0,16.0,144/81,97.0,16.1,,54.0,,No,No,No,No,No,No,No,No,Hapana,Yes,No,No,,portal hypertension cirrhosis
+Patient 0162,MNH-100162,0700-000-162,03/03/1973,09/09/2026,Female,36.6,78.0,12.0,79/62,98.0,20.4,,68.0,weight loss,No,No,Yes,No,Yes,No,Yes,No,Hapana,No,No,No,C16.9,
+Patient 0036,MNH-100036,0700-000-036,22/08/2003,26/10/2026,Female,36.9,60.0,,112/91,98.0,24.4,,19.0,"breast lump, neck swelling",No,No,No,No,Yes,No,No,No,Hapana,No,No,No,,fibroadenoma
+Patient 0242,MNH-100242,0700-000-242,29/03/2026,07/08/2026,Female,37.2,123.0,46.0,76/48,97.0,15.6,,18.0,yellowish eyes,No,No,No,No,No,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0101,MNH-100101,0700-000-101,13/12/2001,04/10/2026,Female,36.9,106.0,20.0,68/40,,31.1,,1.0,,No,No,No,No,No,No,No,No,Ndiyo,No,No,No,O00.1,
+Patient 0260,MNH-100260,0700-000-260,24/06/1966,12/07/2026,Female,36.4,57.0,16.0,125/92,97.0,,,,yellowish eyes,Yes,Yes,No,No,Yes,No,Yes,Yes,Hapana,No,No,No,C25.0,
+Patient 0011,MNH-100011,0700-000-011,03/07/2026,25/09/2026,Male,nanF,180.0,,85/61,,14.9,,1.0,"vomiting, headache, kuharisha",No,Yes,No,No,No,No,No,No,Hapana,No,No,No,,meningitis
+Patient 0372,MNH-100372,0700-000-372,01/10/1954,17/06/2026,Female,36.2,125.0,23.0,159/81,92.0,27.3,,19.0,cough,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,,CCF
+Patient 0414,MNH-100414,0700-000-414,27/04/1962,12/10/2026,Female,36.7,94.0,23.0,121/91,,36.1,,11.0,blood in urine,Yes,No,Yes,Yes,No,No,No,Yes,Hapana,No,No,No,,CCF
+Patient 0063,MNH-100063,0700-000-063,14/05/2001,22/07/2026,Female,97.0F,79.0,17.0,104/80,98.0,27.8,,1.0,homa,No,No,No,No,No,No,No,No,Hapana,No,No,No,,intestinal obstruction
+Patient 0359,MNH-100359,0700-000-359,27/11/1975,03/09/2026,Female,36.4,93.0,23.0,119/73,97.0,29.6,,213.0,breast lump,No,No,No,No,No,No,No,No,Hapana,No,No,No,C67.9,
+Patient 0178,MNH-100178,0700-000-178,04/09/1978,22/06/2026,Female,36.7,122.0,17.0,153/72,97.0,20.8,,135.0,"abdominal pain, neck swelling, weight loss",No,No,No,No,No,No,No,Yes,Hapana,No,No,No,E05.0,
+Patient 0018,MNH-100018,0700-000-018,09/01/1964,24/07/2026,Male,37.0,89.0,16.0,151/82,97.0,23.1,,146.0,weight loss,No,No,Yes,No,No,No,No,No,Hapana,Yes,No,No,C61,
+Patient 0399,MNH-100399,0700-000-399,15/07/1995,15/06/2026,Female,37.1,,13.0,147/90,97.0,14.4,,158.0,"headache, blood in urine, neck swelling, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,,toxic goitre
+Patient 0413,MNH-100413,0700-000-413,19/11/1967,19/08/2026,Male,38.9,98.0,18.0,123/60,97.0,31.3,,26.0,yellowish eyes,Yes,No,No,No,No,No,No,No,Hapana,No,No,No,,choledocholithiasis
+Patient 0018,MNH-100018,0700-000-018,16/01/1979,27/10/2026,Male,37.3,123.0,16.0,110/85,,10.1,,106.0,"neck swelling, weight loss",No,No,No,No,No,,No,Yes,Hapana,No,No,No,E05.0,
+Patient 0260,MNH-100260,0700-000-260,17/11/1971,04/07/2026,Male,36.2,119.0,21.0,169/77,95.0,27.7,,,,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,,CCF
+Patient 0361,MNH-100361,0700-000-361,18/09/2016,11/07/2026,Female,100.9F,121.0,17.0,94/71,97.0,16.2,17.8,1.0,"abdominal pain, yellowish eyes",No,No,No,No,No,No,No,No,Hapana,No,No,No,K35.8,
+Patient 0346,MNH-100346,0700-000-346,11/06/1968,25/09/2026,Male,36.8,96.0,13.0,136/91,98.0,,,114.0,"homa, abdominal pain",No,No,No,No,No,No,Yes,Yes,Hapana,Yes,No,No,,oesophageal carcinoma
+Patient 0182,MNH-100182,0700-000-182,29/06/1941,29/06/2026,Female,36.5,83.0,17.0,115/76,97.0,10.0,,58.0,"abdominal pain, cough, headache",No,No,No,No,No,No,No,No,Hapana,No,No,No,,portal hypertension cirrhosis
+Patient 0377,MNH-100377,0700-000-377,09/08/2008,26/06/2026,Male,37.9,97.0,20.0,103/76,,,,1.0,"vomiting, headache",No,No,No,No,No,No,No,No,Hapana,No,Yes,No,G03.9,Unspecified illness
+Patient 0364,MNH-100364,0700-000-364,27/11/2002,03/07/2026,Female,36.1,120.0,13.0,91/76,100.0,17.9,,1.0,abdominal pain,Yes,No,Yes,No,No,No,No,No,Ndiyo,No,No,No,,ectopic pregnancy
+Patient 0049,MNH-100049,0700-000-049,13/05/2003,26/08/2026,Female,37.1,110.0,15.0,115/56,96.0,21.5,,1.0,abdominal pain,No,No,Yes,No,No,No,No,No,Ndiyo,No,No,No,,ectopic pregnancy
+Patient 0004,MNH-100004,0700-000-004,27/05/2001,15/08/2026,Female,100.0F,,17.0,136/78,100.0,19.7,,83.0,"yellowish eyes, neck swelling",No,No,No,No,No,No,No,No,Hapana,No,No,No,,toxic goitre
+Patient 0044,MNH-100044,0700-000-044,09/03/1985,20/08/2026,Male,36.6,86.0,10.0,148/89,100.0,30.0,,216.0,,No,No,No,No,No,No,No,Yes,Hapana,No,No,No,,urethral stricture
+Patient 0160,MNH-100160,0700-000-160,05/11/1992,05/06/2026,Female,37.2,103.0,15.0,111/59,97.0,14.0,,211.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,E05.0,
+Patient 0048,MNH-100048,0700-000-048,06/12/1942,09/09/2026,Male,37.0,66.0,20.0,119/92,96.0,28.3,,677.0,yellowish eyes,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,C61,
+Patient 0034,MNH-100034,0700-000-034,11/06/1948,18/07/2026,Male,36.2,82.0,11.0,135/69,97.0,29.1,,317.0,,No,No,No,No,No,No,No,No,Hapana,No,No,Yes,C61,
+Patient 0113,MNH-100113,0700-000-113,19/10/1991,23/09/2026,Female,98.1F,79.0,,138/69,95.0,30.9,,107.0,breast lump,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,,fibroadenoma
+Patient 0286,MNH-100286,0700-000-286,15/09/1987,03/10/2026,Male,36.9,59.0,15.0,115/74,99.0,24.2,,268.0,,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,N35.9,
+Patient 0230,MNH-100230,0700-000-230,30/05/1959,17/06/2026,Male,36.5,79.0,17.0,134/95,98.0,31.1,,,,No,No,,No,No,No,No,No,Hapana,No,No,Yes,,BPH
+Patient 0120,MNH-100120,0700-000-120,15/04/2006,15/07/2026,Female,36.9,123.0,10.0,90/59,96.0,,,0.0,"abdominal pain, headache, difficulty swallowing",No,No,No,No,No,No,No,No,Ndiyo,No,No,No,,ectopic pregnancy
+Patient 0417,MNH-100417,0700-000-417,27/01/2000,02/09/2026,Male,36.2,78.0,15.0,97/75,,20.8,,135.0,,No,No,No,No,No,No,Yes,No,Hapana,Yes,No,No,K76.6,
+Patient 0308,MNH-100308,0700-000-308,20/11/2004,27/06/2026,Female,36.6,65.0,14.0,157/96,98.0,27.7,,25.0,"headache, kuharisha",No,No,No,Yes,No,No,No,No,Ndiyo,No,No,,,pre eclampsia
+Patient 0278,MNH-100278,0700-000-278,15/02/1985,02/08/2026,Male,38.2,51.0,19.0,134/82,94.0,27.2,,3.0,"abdominal pain, kuharisha, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,A09,
+Patient 0414,MNH-100414,0700-000-414,02/06/1957,23/07/2026,Male,38.0,86.0,12.0,137/76,95.0,30.2,,3.0,abdominal pain,No,No,No,No,Yes,Yes,No,No,Hapana,No,No,No,,choledocholithiasis
+Patient 0344,MNH-100344,0700-000-344,24/06/2003,01/09/2026,Female,36.8,108.0,18.0,100/45,,27.5,,5.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,,ectopic pregnancy
+Patient 0055,MNH-100055,0700-000-055,21/12/1993,20/09/2026,Male,36.6,86.0,13.0,86/71,98.0,22.9,,1.0,abdominal pain,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,acute appendicitis
+Patient 0016,MNH-100016,0700-000-016,03/06/2026,13/09/2026,Male,36.7,83.0,42.0,85/49,95.0,15.6,,37.0,homa,Yes,No,No,Yes,No,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0379,MNH-100379,0700-000-379,15/09/1985,18/07/2026,Male,39.1,92.0,20.0,106/63,87.0,28.1,,11.0,"homa, cough",No,No,No,No,No,No,No,No,Hapana,No,No,No,,pneumonia
+Patient 0179,MNH-100179,0700-000-179,15/07/1971,27/08/2026,Male,38.2,102.0,12.0,118/93,96.0,23.4,,2.0,,No,No,No,No,No,No,No,Yes,Hapana,No,No,No,,acute cholecystitis
+Patient 0026,MNH-100026,0700-000-026,30/07/1983,29/09/2026,Female,36.7,96.0,10.0,140/70,99.0,28.1,,172.0,weight loss,No,No,Yes,No,Yes,No,No,No,Hapana,Yes,No,No,,Unspecified illness
+Patient 0209,MNH-100209,0700-000-209,11/09/1989,18/09/2026,Female,37.2,92.0,,115/78,100.0,38.1,,8.0,"homa, abdominal pain",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,PUD
+Patient 0167,MNH-100167,0700-000-167,24/02/1978,27/09/2026,Male,36.8,82.0,17.0,131/94,95.0,21.1,,32.0,"yellowish eyes, cough, weight loss",No,No,Yes,Yes,No,No,No,No,Hapana,No,No,No,C25.0,
+Patient 0189,MNH-100189,0700-000-189,04/01/1954,18/08/2026,Male,36.4,65.0,13.0,136/66,96.0,30.7,,351.0,"cough, headache, weight loss",No,No,No,No,No,No,Yes,No,Hapana,No,No,Yes,C61,
+Patient 0188,MNH-100188,0700-000-188,18/10/1955,27/08/2026,Male,37.0,86.0,27.0,139/97,94.0,20.5,,60.0,"difficulty swallowing, neck swelling",No,No,No,No,No,No,No,No,Hapana,No,No,Yes,C61,
+Patient 0137,MNH-100137,0700-000-137,30/06/1988,09/08/2026,Male,97.9F,67.0,17.0,133/82,99.0,29.9,,,,No,No,No,No,,No,Yes,Yes,Hapana,No,No,No,,urethral stricture
+Patient 0214,MNH-100214,0700-000-214,06/08/1961,31/08/2026,Female,36.4,81.0,14.0,139/75,,16.1,,42.0,weight loss,No,No,No,No,No,No,No,Yes,Hapana,No,No,No,,gastric malignancy
+Patient 0215,MNH-100215,0700-000-215,30/06/1990,14/07/2026,Female,37.2,103.0,15.0,110/52,96.0,26.2,,0.0,"abdominal pain, vomiting, cough",No,No,No,No,No,No,No,No,Hapana,No,No,No,O00.1,
+Patient 0428,MNH-100428,0700-000-428,10/10/1959,08/08/2026,Female,,63.0,15.0,130/74,98.0,22.9,,35.0,abdominal pain,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,,PUD
+Patient 0304,MNH-100304,0700-000-304,16/07/1998,05/07/2026,Male,36.7,97.0,16.0,110/85,97.0,22.0,,4.0,"homa, abdominal pain, blood in urine",No,No,No,No,No,No,Yes,Yes,Hapana,No,No,No,,urolithiasis
+Patient 0340,MNH-100340,0700-000-340,06/02/1973,15/08/2026,Female,36.3,80.0,13.0,137/86,98.0,17.7,,97.0,"difficulty swallowing, weight loss",No,No,No,No,No,No,Yes,Yes,Hapana,Yes,No,No,C15.9,
+Patient 0003,MNH-100003,0700-000-003,25/11/1985,13/09/2026,Female,37.1,102.0,21.0,126/78,93.0,24.2,,1.0,"homa, cough",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,pneumonia
+Patient 0135,MNH-100135,0700-000-135,04/12/2004,26/09/2026,Female,36.4,80.0,17.0,144/119,94.0,19.7,,2.0,cough,No,No,No,Yes,No,No,No,No,Ndiyo,No,No,No,O14.1,
+Patient 0431,MNH-100431,0700-000-431,08/05/1992,13/09/2026,Female,38.6,81.0,20.0,107/77,97.0,26.6,,3.0,abdominal pain,No,No,No,Yes,No,No,No,No,Hapana,Yes,No,No,N73.9,
+Patient 0118,MNH-100118,0700-000-118,17/06/1994,27/06/2026,Male,38.8,109.0,13.0,113/85,96.0,31.0,,1.0,homa,No,No,No,No,No,No,No,No,Hapana,No,No,No,B54,
+Patient 0223,MNH-100223,0700-000-223,13/08/1992,30/06/2026,Male,37.1,99.0,22.0,149/82,96.0,25.6,,6.0,abdominal pain,No,No,Yes,No,No,No,Yes,Yes,Hapana,No,No,No,,urolithiasis
+Patient 0378,MNH-100378,0700-000-378,21/03/1957,27/07/2026,Male,37.3,87.0,10.0,137/73,97.0,32.9,,59.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,C67.9,
+Patient 0280,MNH-100280,0700-000-280,08/06/2026,24/10/2026,Male,37.4,137.0,38.0,92/47,99.0,13.6,,68.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0386,MNH-100386,0700-000-386,29/01/2014,05/06/2026,Female,38.5,115.0,13.0,92/77,97.0,22.4,24.9,3.0,"abdominal pain, neck swelling",No,No,No,No,No,No,No,No,Hapana,Yes,No,No,,acute appendicitis
+Patient 0072,MNH-100072,0700-000-072,01/05/2026,09/09/2026,Female,36.4,133.0,36.0,,,15.2,,,"yellowish eyes, blood in urine",Yes,Yes,No,No,Yes,No,No,No,Hapana,No,No,No,,biliary atresia
+Patient 0224,MNH-100224,0700-000-224,07/10/1944,15/07/2026,Male,36.4,67.0,19.0,139/83,95.0,20.1,,469.0,"vomiting, headache, difficulty swallowing, blood in urine",No,No,Yes,No,No,No,Yes,No,Hapana,No,No,No,C61,
+Patient 0279,MNH-100279,0700-000-279,18/02/1963,19/08/2026,Male,37.0,80.0,15.0,93/72,96.0,24.6,,295.0,"abdominal pain, blood in urine",No,No,No,Yes,No,No,Yes,Yes,Hapana,No,No,Yes,,bladder cancer
+Patient 0151,MNH-100151,0700-000-151,21/12/1962,14/06/2026,Female,36.0,79.0,20.0,134/71,,,,173.0,"blood in urine, neck swelling",No,No,No,No,No,No,No,No,Hapana,No,No,No,C67.9,
+Patient 0252,MNH-100252,0700-000-252,30/05/1949,05/10/2026,Female,98.2F,75.0,21.0,121/86,98.0,20.4,,57.0,"abdominal pain, yellowish eyes, weight loss",No,Yes,Yes,No,No,No,No,No,Hapana,No,No,No,,Obstructive jaundice ?Ca head of pancreas
+Patient 0436,MNH-100436,0700-000-436,03/09/1982,09/10/2026,Male,39.0,105.0,18.0,134/80,97.0,27.1,,1.0,"abdominal pain, vomiting",No,No,No,No,No,Yes,No,No,Hapana,No,No,No,K81.0,
+Patient 0323,MNH-100323,0700-000-323,18/04/1998,12/08/2026,Female,37.3,105.0,10.0,179/113,97.0,27.4,,2.0,neck swelling,No,No,No,Yes,No,No,No,No,Ndiyo,No,No,No,O14.1,
+Patient 0138,MNH-100138,0700-000-138,23/06/1978,25/09/2026,Female,38.1,114.0,29.0,139/87,94.0,11.8,,2.0,"homa, cough",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,pneumonia
+Patient 0028,MNH-100028,0700-000-028,03/12/1994,11/08/2026,Male,39.3,103.0,12.0,99/83,95.0,17.1,,1.0,headache,No,No,No,No,No,No,No,No,Hapana,No,Yes,No,G03.9,
+Patient 0080,MNH-100080,0700-000-080,29/04/1983,18/09/2026,Male,38.1,82.0,15.0,102/59,89.0,,,3.0,"homa, cough",No,No,No,No,No,No,No,No,Hapana,Yes,No,No,J18.9,
+Patient 0119,MNH-100119,0700-000-119,04/08/2023,09/07/2026,Male,37.2,93.0,32.0,106/59,94.0,16.5,10.7,80.0,,No,No,Yes,No,Yes,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0386,MNH-100386,0700-000-386,09/08/2021,18/07/2026,Male,37.6,135.0,57.0,69/46,93.0,17.1,13.8,8.0,abdominal pain,No,No,No,No,No,No,No,No,Hapana,No,No,No,J18.9,
+Patient 0118,MNH-100118,0700-000-118,17/06/1964,24/06/2026,Male,36.6,118.0,14.0,150/57,98.0,25.5,,232.0,,No,No,No,No,No,No,No,No,Hapana,Yes,No,Yes,C61,
+Patient 0356,MNH-100356,0700-000-356,26/11/1971,08/08/2026,Male,36.0,94.0,12.0,137/63,94.0,27.3,,78.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,C18.9,
+Patient 0120,MNH-100120,0700-000-120,22/04/1974,15/09/2026,Female,36.8,76.0,17.0,124/62,97.0,13.6,,227.0,,No,No,No,No,No,Yes,Yes,Yes,Hapana,No,No,No,,thyroid carcinoma
+Patient 0293,MNH-100293,0700-000-293,25/08/1994,26/09/2026,Female,38.0,73.0,13.0,124/71,96.0,27.9,,2.0,abdominal pain,No,Yes,No,No,No,No,Yes,No,Hapana,No,No,No,N73.9,
+Patient 0231,MNH-100231,0700-000-231,01/10/1980,05/10/2026,Male,36.7,,17.0,146/56,98.0,26.1,,2.0,"abdominal pain, vomiting",No,No,No,No,,No,Yes,No,Hapana,Yes,No,No,K56.6,
+Patient 0420,MNH-100420,0700-000-420,24/05/1974,29/06/2026,Male,36.1,91.0,15.0,134/85,100.0,,,184.0,"homa, weight loss",No,No,No,No,No,No,Yes,Yes,Hapana,Yes,No,No,C15.9,
+Patient 0248,MNH-100248,0700-000-248,14/04/1999,10/09/2026,Female,39.6,79.0,19.0,103/88,98.0,,,2.0,"abdominal pain, vomiting",No,No,No,No,No,No,No,No,Hapana,No,No,No,,acute cholecystitis
+Patient 0406,MNH-100406,0700-000-406,21/08/1978,11/07/2026,Male,36.9,99.0,11.0,126/74,96.0,21.7,,225.0,,Yes,No,No,No,No,No,No,No,Hapana,No,No,No,N35.9,
+Patient 0422,MNH-100422,0700-000-422,22/10/2004,26/07/2026,Male,37.5,49.0,14.0,102/74,97.0,30.5,,45.0,yellowish eyes,No,No,Yes,Yes,No,No,Yes,No,Hapana,No,No,No,,urethral stricture
+Patient 0328,MNH-100328,0700-000-328,30/09/1943,26/07/2026,Male,35.9,52.0,,146/88,96.0,10.2,,149.0,,No,No,No,No,No,No,No,No,Hapana,No,No,Yes,N40,
+Patient 0275,MNH-100275,0700-000-275,18/03/1996,26/08/2026,Female,36.6,144.0,14.0,83/48,96.0,31.8,,1.0,vomiting,No,No,No,No,No,No,No,No,Ndiyo,No,No,No,O00.1,
+Patient 0377,MNH-100377,0700-000-377,24/06/2026,28/08/2026,Female,37.1,145.0,43.0,84/49,97.0,14.6,,61.0,"yellowish eyes, cough",Yes,No,No,No,No,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0437,MNH-100437,0700-000-437,03/10/1969,24/08/2026,Female,36.8,76.0,15.0,122/76,97.0,28.3,,72.0,weight loss,No,Yes,No,No,No,No,No,No,Hapana,No,No,No,C50.9,
+Patient 0108,MNH-100108,0700-000-108,24/04/1965,10/06/2026,Male,38.5,,20.0,142/78,96.0,22.1,,4.0,homa,No,No,No,No,No,No,No,No,Hapana,No,No,No,,meningitis
+Patient 0246,MNH-100246,0700-000-246,15/01/1958,19/10/2026,Female,36.8,70.0,,120/63,94.0,18.6,,347.0,"difficulty swallowing, neck swelling",No,No,No,No,No,No,Yes,Yes,Hapana,Yes,No,No,,thyroid carcinoma
+Patient 0062,MNH-100062,0700-000-062,15/02/1964,06/10/2026,Female,36.2,72.0,18.0,129/80,98.0,20.3,,,headache,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,C16.9,
+Patient 0046,MNH-100046,0700-000-046,15/02/1969,29/07/2026,Male,36.7,106.0,,125/76,98.0,37.9,,198.0,"abdominal pain, kuharisha, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,C18.9,
+Patient 0294,MNH-100294,0700-000-294,28/03/1972,25/08/2026,Male,36.3,83.0,18.0,130/64,95.0,32.8,,682.0,"blood in urine, neck swelling",No,No,No,No,No,No,No,No,Hapana,No,No,No,,BPH
+Patient 0020,MNH-100020,0700-000-020,23/05/1996,25/06/2026,Male,37.3,92.0,15.0,135/88,98.0,30.0,,2.0,"vomiting, cough",No,No,No,No,No,No,No,No,Hapana,No,No,No,,acute cholecystitis
+Patient 0313,MNH-100313,0700-000-313,11/09/2024,04/09/2026,Female,37.7,104.0,26.0,98/64,96.0,13.6,13.0,1.0,,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,,acute gastroenteritis dehydration
+Patient 0360,MNH-100360,0700-000-360,28/01/1998,10/10/2026,Female,98.4F,104.0,,153/73,99.0,,,12.0,"homa, abdominal pain, headache",No,No,No,Yes,No,Yes,No,No,Hapana,No,No,No,K81.0,
+Patient 0073,MNH-100073,0700-000-073,01/06/1985,18/10/2026,Male,36.5,75.0,23.0,105/83,95.0,31.4,,30.0,"abdominal pain, vomiting, headache",No,No,No,No,No,No,No,Yes,Hapana,No,No,No,K27.9,
+Patient 0298,MNH-100298,0700-000-298,13/10/2021,13/10/2026,Female,101.7F,116.0,17.0,123/64,,17.8,13.2,6.0,"homa, headache",No,No,No,No,No,No,No,No,Hapana,No,No,No,B54,
+Patient 0173,MNH-100173,0700-000-173,06/08/2004,09/06/2026,Male,,92.0,13.0,99/67,96.0,,,0.0,"homa, headache",No,No,No,No,No,No,No,Yes,Hapana,Yes,No,No,,meningitis
+Patient 0392,MNH-100392,0700-000-392,03/05/1995,08/06/2026,Male,38.7,111.0,15.0,139/88,96.0,28.6,,5.0,"homa, yellowish eyes",No,No,No,No,No,No,No,No,Hapana,No,No,No,K80.5,
+Patient 0399,MNH-100399,0700-000-399,03/05/1981,19/09/2026,Female,97.0F,110.0,15.0,81/66,96.0,36.2,,1.0,"vomiting, neck swelling, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,K56.6,
+Patient 0253,MNH-100253,0700-000-253,01/11/2000,30/06/2026,Female,36.3,64.0,17.0,173/115,98.0,17.9,,4.0,"vomiting, headache, blood in urine",No,No,No,Yes,No,No,No,No,Ndiyo,No,No,No,,pre eclampsia
+Patient 0246,MNH-100246,0700-000-246,28/04/1984,29/06/2026,Female,38.3,93.0,15.0,141/91,96.0,,,1.0,"homa, vomiting",No,No,Yes,No,No,No,No,No,Hapana,Yes,No,No,,acute appendicitis
+Patient 0311,MNH-100311,0700-000-311,24/11/1987,04/09/2026,Female,37.0,75.0,8.0,103/54,94.0,30.8,,1.0,"abdominal pain, weight loss",No,No,No,No,No,No,No,No,Ndiyo,No,No,No,,ectopic pregnancy
+Patient 0253,MNH-100253,0700-000-253,15/01/1976,09/06/2026,Male,37.6,65.0,14.0,168/81,97.0,23.3,,54.0,"abdominal pain, vomiting, cough, weight loss",No,No,Yes,No,No,No,No,No,Hapana,Yes,No,No,C16.9,
+Patient 0327,MNH-100327,0700-000-327,18/01/1993,27/09/2026,Female,38.5,93.0,14.0,113/86,95.0,20.7,,14.0,"homa, abdominal pain, kuharisha",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,PID
+Patient 0085,MNH-100085,0700-000-085,11/04/1980,27/06/2026,Female,36.3,78.0,13.0,115/81,96.0,24.0,,141.0,"cough, weight loss",No,No,No,Yes,No,No,Yes,No,Hapana,No,No,No,,portal hypertension cirrhosis
+Patient 0343,MNH-100343,0700-000-343,19/12/2021,31/08/2026,Male,36.5,124.0,30.0,84/60,96.0,18.1,10.7,15.0,"homa, cough, kuharisha, neck swelling",No,No,No,No,No,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0230,MNH-100230,0700-000-230,17/10/2025,03/09/2026,Female,37.2,124.0,36.0,79/36,98.0,12.8,10.4,28.0,neck swelling,No,No,Yes,Yes,No,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0330,MNH-100330,0700-000-330,07/12/2023,29/06/2026,Female,37.3,111.0,24.0,,98.0,13.5,11.1,110.0,kuharisha,No,No,No,No,No,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0229,MNH-100229,0700-000-229,22/03/2025,31/07/2026,Female,36.6,110.0,25.0,88/61,99.0,16.6,9.5,25.0,"cough, kuharisha",No,No,No,Yes,No,Yes,No,No,Hapana,Yes,No,No,E43,
+Patient 0134,MNH-100134,0700-000-134,12/11/1994,18/06/2026,Male,99.7F,113.0,14.0,106/91,95.0,18.1,,1.0,abdominal pain,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,K35.8,
+Patient 0039,MNH-100039,0700-000-039,15/08/1963,26/10/2026,Male,36.6,70.0,16.0,123/64,97.0,30.5,,198.0,"blood in urine, weight loss",No,Yes,No,No,No,No,No,No,Hapana,No,No,Yes,,prostate cancer
+Patient 0230,MNH-100230,0700-000-230,03/02/1991,15/08/2026,Female,,78.0,13.0,100/85,,27.4,,327.0,"breast lump, weight loss",No,No,Yes,No,Yes,No,No,No,Hapana,No,No,No,C50.9,
+Patient 0431,MNH-100431,0700-000-431,09/06/1995,23/06/2026,Male,37.1,,17.0,105/76,98.0,23.6,,8.0,abdominal pain,No,No,No,No,No,No,No,Yes,Hapana,No,No,No,K27.9,
+Patient 0015,MNH-100015,0700-000-015,07/11/1969,01/10/2026,Female,36.5,71.0,17.0,138/82,99.0,,,102.0,abdominal pain,No,No,Yes,No,Yes,No,Yes,Yes,Hapana,No,No,,C16.9,
+Patient 0250,MNH-100250,0700-000-250,27/09/1991,19/09/2026,Female,37.5,125.0,8.0,102/66,98.0,27.8,,5.0,"homa, abdominal pain, vomiting, kuharisha",No,No,No,No,No,No,No,No,Ndiyo,No,No,No,,ectopic pregnancy
+Patient 0196,MNH-100196,0700-000-196,10/10/1960,03/07/2026,Male,36.4,97.0,18.0,125/70,,17.9,,324.0,neck swelling,No,No,No,No,No,No,Yes,Yes,Hapana,Yes,No,No,,thyroid carcinoma
+Patient 0002,MNH-100002,0700-000-002,03/07/1978,21/07/2026,Female,98.8F,75.0,14.0,149/88,96.0,14.5,,246.0,"difficulty swallowing, breast lump, weight loss",No,No,No,No,No,No,Yes,Yes,Hapana,Yes,No,No,C50.9,
+Patient 0238,MNH-100238,0700-000-238,13/06/1975,12/06/2026,Male,36.5,103.0,24.0,168/95,89.0,,,177.0,,No,No,No,Yes,No,No,No,No,Hapana,No,No,No,I50.0,
+Patient 0339,MNH-100339,0700-000-339,15/06/2002,23/08/2026,Female,39.4,66.0,11.0,137/92,99.0,17.2,,13.0,abdominal pain,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,PID
+Patient 0325,MNH-100325,0700-000-325,25/02/1988,22/08/2026,Female,,92.0,15.0,116/72,98.0,18.4,,1.0,"homa, abdominal pain, vomiting",No,No,No,No,No,No,No,No,Hapana,No,No,No,K81.0,
+Patient 0429,MNH-100429,0700-000-429,11/04/2022,08/06/2026,Male,39.4,122.0,34.0,93/62,85.0,16.2,13.5,3.0,"homa, cough, blood in urine",No,No,No,No,No,No,No,No,Hapana,No,No,No,,pneumonia
+Patient 0232,MNH-100232,0700-000-232,08/03/2024,29/06/2026,Female,37.4,167.0,31.0,,97.0,15.7,14.4,6.0,"homa, abdominal pain, vomiting, cough, kuharisha, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,,acute gastroenteritis dehydration
+Patient 0258,MNH-100258,0700-000-258,10/09/2002,08/08/2026,Female,36.3,74.0,12.0,122/78,97.0,22.1,,,"vomiting, breast lump",No,No,No,No,Yes,No,No,No,Hapana,,No,No,,fibroadenoma
+Patient 0423,MNH-100423,0700-000-423,01/03/1962,11/06/2026,Female,99.9F,119.0,15.0,142/94,100.0,24.9,,60.0,"homa, kuharisha, blood in urine",No,No,No,No,No,No,No,No,Hapana,No,No,No,,toxic goitre
+Patient 0140,MNH-100140,0700-000-140,21/06/1983,20/09/2026,Female,36.0,94.0,22.0,180/79,82.0,22.6,,123.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,I50.0,
+Patient 0350,MNH-100350,0700-000-350,08/05/1972,24/09/2026,Male,36.2,84.0,13.0,149/74,97.0,21.7,,73.0,weight loss,No,No,No,No,Yes,No,No,Yes,Hapana,No,Yes,No,C16.9,
+Patient 0082,MNH-100082,0700-000-082,01/02/1997,15/09/2026,Female,36.4,53.0,19.0,128/98,97.0,26.3,,1.0,"homa, vomiting",No,No,No,No,No,No,No,No,Hapana,No,No,No,,urolithiasis
+Patient 0158,MNH-100158,0700-000-158,02/04/1968,02/10/2026,Male,36.7,92.0,12.0,92/77,95.0,16.6,,47.0,,No,No,No,No,No,No,Yes,No,Hapana,No,No,,C15.9,
+Patient 0295,MNH-100295,0700-000-295,19/12/1974,29/09/2026,Male,36.5,138.0,14.0,,98.0,23.2,,1.0,"homa, vomiting, kuharisha, difficulty swallowing",No,No,No,No,No,Yes,No,No,Hapana,No,No,No,K56.6,
+Patient 0254,MNH-100254,0700-000-254,09/07/1971,30/07/2026,Female,37.6,65.0,15.0,132/82,93.0,26.2,,4.0,"yellowish eyes, cough, headache",No,Yes,No,No,No,No,Yes,No,Hapana,Yes,No,No,K80.5,
+Patient 0085,MNH-100085,0700-000-085,24/07/1995,07/08/2026,Female,36.2,100.0,16.0,164/108,96.0,31.2,,13.0,,No,No,No,Yes,No,No,No,No,Ndiyo,No,No,No,O14.1,
+Patient 0289,MNH-100289,0700-000-289,08/09/1954,15/07/2026,Female,98.1F,61.0,28.0,138/76,,24.5,,23.0,,No,No,Yes,Yes,No,No,No,No,Hapana,No,No,No,,CCF
+Patient 0253,MNH-100253,0700-000-253,20/03/1951,26/06/2026,Female,36.1,80.0,15.0,115/78,97.0,18.8,,118.0,yellowish eyes,Yes,No,Yes,No,Yes,No,No,No,Hapana,Yes,No,No,C25.0,
+Patient 0404,MNH-100404,0700-000-404,05/07/1973,12/07/2026,Male,37.0,65.0,12.0,112/75,96.0,27.1,,48.0,"cough, blood in urine, weight loss",No,No,Yes,No,No,No,Yes,Yes,Hapana,Yes,No,No,C67.9,
+Patient 0264,MNH-100264,0700-000-264,30/08/1969,17/09/2026,Male,36.3,66.0,,146/81,96.0,15.8,,155.0,"abdominal pain, yellowish eyes, weight loss",Yes,Yes,No,No,Yes,No,Yes,Yes,Hapana,No,No,No,C25.0,
+Patient 0388,MNH-100388,0700-000-388,05/03/2026,25/07/2026,Male,36.1,129.0,52.0,88/41,99.0,15.5,,21.0,"homa, yellowish eyes, kuharisha, neck swelling",Yes,No,No,No,No,No,No,No,Hapana,No,No,No,,biliary atresia
+Patient 0422,MNH-100422,0700-000-422,23/02/1968,28/10/2026,Female,36.3,56.0,15.0,117/69,97.0,28.3,,98.0,,No,No,No,No,No,No,Yes,No,Hapana,Yes,No,,,thyroid carcinoma
+Patient 0038,MNH-100038,0700-000-038,18/02/1990,26/08/2026,Male,37.1,95.0,13.0,150/80,97.0,22.9,,119.0,"kuharisha, neck swelling, weight loss",No,No,No,No,No,No,No,No,Hapana,No,No,No,E05.0,
+Patient 0031,MNH-100031,0700-000-031,08/02/1989,08/09/2026,Male,36.0,95.0,13.0,90/75,98.0,24.0,,166.0,"vomiting, weight loss",No,No,Yes,No,Yes,No,Yes,No,Hapana,Yes,No,No,,gastric malignancy
+Patient 0220,MNH-100220,0700-000-220,03/07/1953,19/08/2026,Female,37.3,139.0,32.0,192/84,99.0,25.4,,19.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,,CCF
+Patient 0219,MNH-100219,0700-000-219,26/06/1938,28/09/2026,Female,39.2,101.0,21.0,127/78,88.0,17.7,,12.0,"homa, cough",No,No,No,No,No,No,No,No,Hapana,No,No,No,,pneumonia
+Patient 0243,MNH-100243,0700-000-243,02/12/1956,24/07/2026,Male,37.0,83.0,18.0,116/87,,27.3,,75.0,cough,No,No,No,No,No,No,No,No,Hapana,Yes,No,No,,colorectal carcinoma
+Patient 0326,MNH-100326,0700-000-326,11/07/1980,31/08/2026,Female,36.1,96.0,17.0,134/79,,15.7,,90.0,"blood in urine, weight loss",No,No,No,No,No,No,No,Yes,Hapana,No,No,No,C67.9,
+Patient 0138,MNH-100138,0700-000-138,20/11/1950,04/09/2026,Male,36.5,84.0,15.0,120/81,99.0,19.6,,201.0,"abdominal pain, weight loss",No,No,No,No,Yes,No,No,No,Hapana,No,No,No,C16.9,
+Patient 0077,MNH-100077,0700-000-077,01/01/1967,08/10/2026,Male,37.6,69.0,17.0,146/81,96.0,30.6,,768.0,cough,No,No,No,No,No,No,No,No,Hapana,No,No,Yes,,BPH
+Patient 0298,MNH-100298,0700-000-298,14/09/1977,10/09/2026,Female,36.6,134.0,12.0,114/48,98.0,30.8,,2.0,"homa, abdominal pain, vomiting",No,No,No,No,No,No,Yes,No,Hapana,Yes,No,No,K56.6,
+Patient 0170,MNH-100170,0700-000-170,14/06/2014,29/08/2026,Female,37.6,90.0,18.0,139/68,97.0,12.5,19.9,3.0,"homa, vomiting",No,No,No,No,No,No,No,No,Hapana,No,No,No,K35.8,
+Patient 0408,MNH-100408,0700-000-408,15/06/1993,23/08/2026,Female,38.0,102.0,17.0,149/72,98.0,22.3,,32.0,"abdominal pain, yellowish eyes, vomiting, weight loss",Yes,No,No,No,No,No,Yes,No,Hapana,No,No,No,K80.5,
+Patient 0027,MNH-100027,0700-000-027,04/05/2026,09/06/2026,Male,36.8,124.0,33.0,69/43,97.0,13.4,,19.0,"abdominal pain, yellowish eyes, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0311,MNH-100311,0700-000-311,05/06/1978,29/07/2026,Male,36.5,93.0,17.0,97/75,97.0,,,1.0,"homa, abdominal pain, blood in urine",No,No,No,No,Yes,No,No,No,Hapana,No,No,No,,urolithiasis
+Patient 0318,MNH-100318,0700-000-318,22/03/1976,17/07/2026,Female,36.2,74.0,16.0,137/60,94.0,34.2,,127.0,breast lump,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,,breast cancer
+Patient 0118,MNH-100118,0700-000-118,03/12/1987,02/09/2026,Female,36.8,84.0,16.0,123/84,98.0,15.7,,201.0,weight loss,No,No,No,Yes,No,No,Yes,Yes,Hapana,No,No,No,C50.9,
+Patient 0038,MNH-100038,0700-000-038,22/07/1961,18/07/2026,Male,37.3,63.0,15.0,104/72,95.0,26.4,,67.0,,No,No,No,No,No,No,No,No,Hapana,No,No,Yes,C61,
+Patient 0139,MNH-100139,0700-000-139,10/08/1956,28/08/2026,Female,39.7,96.0,25.0,166/82,98.0,17.8,,1.0,"homa, yellowish eyes, headache, kuharisha",No,No,Yes,No,No,No,No,No,Hapana,No,No,No,,malaria
+Patient 0173,MNH-100173,0700-000-173,20/12/1972,14/08/2026,Female,38.0,93.0,11.0,119/76,96.0,18.0,,15.0,"abdominal pain, vomiting",No,No,No,No,No,No,No,Yes,Hapana,No,No,No,K81.0,
+Patient 0429,MNH-100429,0700-000-429,04/09/1976,22/07/2026,Male,36.0,84.0,14.0,124/85,96.0,,,44.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,,urethral stricture
+Patient 0383,MNH-100383,0700-000-383,22/07/2022,16/08/2026,Male,36.5,117.0,27.0,,97.0,16.6,9.5,,"homa, breast lump",No,No,Yes,No,No,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0101,MNH-100101,0700-000-101,17/11/1981,16/07/2026,Male,39.1,108.0,12.0,112/55,87.0,27.3,,1.0,homa,No,No,No,No,No,No,No,No,Hapana,No,No,No,J18.9,
+Patient 0207,MNH-100207,0700-000-207,31/01/1997,03/07/2026,Male,,98.0,17.0,129/102,98.0,19.9,,4.0,"abdominal pain, vomiting",No,No,No,No,No,No,No,No,Hapana,No,No,No,K56.6,Unspecified illness
+Patient 0263,MNH-100263,0700-000-263,12/09/1986,21/08/2026,Female,38.2,87.0,15.0,119/84,97.0,32.1,,21.0,"homa, abdominal pain, yellowish eyes, weight loss",No,No,Yes,Yes,No,No,No,No,Hapana,Yes,No,No,K80.5,
+Patient 0400,MNH-100400,0700-000-400,21/02/2002,27/10/2026,Male,36.3,93.0,13.0,68/53,97.0,19.3,,79.0,"vomiting, neck swelling",No,No,No,No,No,No,No,No,Hapana,No,No,No,,Unspecified illness
+Patient 0059,MNH-100059,0700-000-059,21/08/1958,31/08/2026,Male,97.7F,85.0,16.0,120/75,94.0,16.0,,95.0,abdominal pain,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,C61,
+Patient 0336,MNH-100336,0700-000-336,04/08/1987,01/09/2026,Male,36.5,71.0,11.0,110/70,,26.0,,48.0,,No,No,Yes,No,No,No,No,No,Hapana,No,No,No,,urethral stricture
+Patient 0406,MNH-100406,0700-000-406,07/04/1992,31/08/2026,Female,36.6,143.0,17.0,121/58,99.0,24.3,,1.0,"abdominal pain, vomiting, blood in urine",No,No,No,No,No,No,No,No,Hapana,No,No,No,K56.6,
+Patient 0401,MNH-100401,0700-000-401,21/08/2026,11/10/2026,Male,37.1,126.0,47.0,61/45,97.0,17.5,,45.0,"homa, yellowish eyes",Yes,No,No,No,No,No,No,No,Hapana,Yes,No,No,,biliary atresia
+Patient 0121,MNH-100121,0700-000-121,03/09/1961,28/07/2026,Male,37.2,74.0,19.0,90/75,97.0,24.0,,79.0,"homa, kuharisha, weight loss",No,No,Yes,No,No,No,No,Yes,Hapana,Yes,No,Yes,C61,
+Patient 0055,MNH-100055,0700-000-055,09/07/1969,03/08/2026,Male,36.5,77.0,14.0,123/72,98.0,13.3,,97.0,difficulty swallowing,No,No,Yes,No,No,No,Yes,Yes,Hapana,No,No,No,C15.9,
+Patient 0260,MNH-100260,0700-000-260,08/07/2026,24/08/2026,Male,97.0F,128.0,31.0,78/48,99.0,17.1,,27.0,"homa, yellowish eyes, headache",Yes,No,No,No,No,No,No,No,Hapana,No,No,No,,biliary atresia
+Patient 0032,MNH-100032,0700-000-032,16/03/1989,23/08/2026,Female,37.7,72.0,18.0,101/72,96.0,19.7,,72.0,,No,Yes,Yes,Yes,No,No,Yes,No,Hapana,No,No,No,K76.6,
+Patient 0057,MNH-100057,0700-000-057,15/10/1981,26/10/2026,Female,37.3,95.0,15.0,123/91,96.0,19.1,,153.0,kuharisha,No,No,No,No,No,No,No,No,Hapana,No,No,No,,toxic goitre
+Patient 0030,MNH-100030,0700-000-030,29/10/2000,27/06/2026,Female,99.1F,68.0,19.0,101/83,98.0,30.2,,9.0,,Yes,No,No,No,No,,No,No,Hapana,No,No,No,K27.9,
+Patient 0092,MNH-100092,0700-000-092,22/11/1967,04/08/2026,Male,36.3,71.0,12.0,104/78,99.0,26.1,,235.0,weight loss,No,No,No,No,No,No,Yes,No,Hapana,Yes,No,No,C67.9,
+Patient 0381,MNH-100381,0700-000-381,06/09/2004,02/07/2026,Male,38.8,107.0,16.0,88/73,,21.1,,4.0,"homa, vomiting, headache",No,No,No,No,No,No,No,No,Hapana,No,Yes,No,,meningitis
+Patient 0295,MNH-100295,0700-000-295,05/10/2021,05/10/2026,Male,38.8,129.0,34.0,105/66,95.0,19.1,14.4,2.0,"homa, vomiting, cough",No,No,No,No,No,No,No,No,Hapana,No,No,No,J18.9,
+Patient 0278,MNH-100278,0700-000-278,31/05/1966,23/08/2026,Male,99.0F,71.0,19.0,142/102,100.0,25.6,,66.0,weight loss,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,N40,
+Patient 0432,MNH-100432,0700-000-432,02/06/2020,13/06/2026,Male,40.4,141.0,,101/57,98.0,16.5,16.6,1.0,,No,Yes,No,No,No,No,No,No,Hapana,No,No,No,B54,
+Patient 0217,MNH-100217,0700-000-217,26/03/1982,28/06/2026,Female,36.5,80.0,17.0,123/75,,29.0,,116.0,weight loss,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,,breast cancer
+Patient 0017,MNH-100017,0700-000-017,19/09/1958,10/10/2026,Female,36.0,56.0,21.0,125/63,97.0,21.8,,94.0,"abdominal pain, weight loss",No,No,No,No,No,No,No,Yes,Hapana,Yes,No,No,C67.9,
+Patient 0071,MNH-100071,0700-000-071,10/08/1973,06/08/2026,Male,,102.0,26.0,121/74,80.0,27.5,,,,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,J18.9,
+Patient 0114,MNH-100114,0700-000-114,13/09/1984,20/10/2026,Female,39.7,99.0,20.0,146/73,86.0,20.1,,2.0,cough,No,No,No,No,No,No,No,No,Hapana,No,No,No,,pneumonia
+Patient 0295,MNH-100295,0700-000-295,20/04/2000,14/06/2026,Female,36.7,58.0,12.0,146/112,97.0,27.0,,12.0,headache,No,No,No,No,No,No,No,No,Ndiyo,No,No,No,O14.1,Unspecified illness
+Patient 0156,MNH-100156,0700-000-156,06/05/2009,10/07/2026,Male,36.1,103.0,23.0,96/76,98.0,15.5,,135.0,"abdominal pain, cough, weight loss",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,urethral stricture
+Patient 0139,MNH-100139,0700-000-139,28/12/2000,22/08/2026,Male,103.3F,132.0,16.0,131/72,97.0,16.1,,7.0,"homa, vomiting, headache",No,No,No,No,No,No,No,No,Hapana,No,Yes,No,G03.9,
+Patient 0049,MNH-100049,0700-000-049,19/01/1975,02/06/2026,Male,,86.0,15.0,116/87,96.0,23.2,,158.0,kuharisha,No,Yes,Yes,No,No,No,No,No,Hapana,No,No,No,C18.9,
+Patient 0312,MNH-100312,0700-000-312,19/11/2008,29/07/2026,Male,97.7F,82.0,15.0,112/80,96.0,18.7,,24.0,,No,No,No,No,No,No,No,Yes,Hapana,No,No,No,,urethral stricture
+Patient 0010,MNH-100010,0700-000-010,29/07/2025,12/08/2026,Male,100.8F,102.0,31.0,78/47,96.0,,13.9,2.0,"cough, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,No,No,,acute gastroenteritis dehydration
+Patient 0202,MNH-100202,0700-000-202,29/12/2006,06/07/2026,Female,37.0,119.0,14.0,119/70,97.0,30.7,,3.0,"abdominal pain, yellowish eyes",No,No,No,,No,No,Yes,No,Ndiyo,No,No,No,O00.1,
+Patient 0326,MNH-100326,0700-000-326,17/04/1951,28/06/2026,Male,36.5,94.0,14.0,,97.0,20.3,,155.0,,No,No,No,No,No,No,Yes,Yes,Hapana,No,No,No,C15.9,
+Patient 0222,MNH-100222,0700-000-222,19/09/1981,18/10/2026,Male,97.9F,59.0,16.0,139/98,97.0,34.3,,155.0,"homa, blood in urine",No,No,No,Yes,No,No,No,No,Hapana,No,No,No,C67.9,
+Patient 0301,MNH-100301,0700-000-301,16/05/1960,24/10/2026,Male,36.1,71.0,15.0,,95.0,15.7,,31.0,"blood in urine, weight loss",No,No,No,No,No,No,No,Yes,Hapana,No,No,No,C67.9,
+Patient 0346,MNH-100346,0700-000-346,16/01/1963,15/08/2026,Female,38.6,98.0,24.0,150/104,92.0,26.5,,1.0,"vomiting, cough",No,No,No,No,No,No,No,No,Hapana,No,No,No,,pneumonia
+Patient 0098,MNH-100098,0700-000-098,23/08/2001,13/10/2026,Male,99.1F,90.0,17.0,126/59,97.0,20.8,,0.0,"homa, vomiting",No,No,No,No,No,No,No,No,Hapana,No,No,No,B54,
+Patient 0040,MNH-100040,0700-000-040,10/04/2026,12/08/2026,Female,37.4,140.0,25.0,90/49,94.0,16.2,,90.0,"homa, yellowish eyes",Yes,No,No,No,No,No,No,No,Hapana,No,No,No,,biliary atresia
+Patient 0024,MNH-100024,0700-000-024,28/12/2001,23/10/2026,Male,,83.0,18.0,124/81,98.0,25.2,,33.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,,urethral stricture
+Patient 0254,MNH-100254,0700-000-254,21/07/1934,07/06/2026,Male,37.2,86.0,15.0,174/62,97.0,19.3,,163.0,headache,No,No,No,Yes,No,No,Yes,No,Hapana,Yes,No,Yes,C61,
+Patient 0115,MNH-100115,0700-000-115,11/07/1975,30/08/2026,Male,38.8,124.0,13.0,,,23.9,,1.0,,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,acute cholecystitis
+Patient 0086,MNH-100086,0700-000-086,04/03/1993,07/06/2026,Male,nanF,70.0,19.0,107/73,97.0,19.1,,48.0,"yellowish eyes, kuharisha",No,No,No,No,No,No,No,No,Hapana,No,No,No,,portal hypertension cirrhosis
+Patient 0322,MNH-100322,0700-000-322,31/12/2011,17/08/2026,Female,37.0,96.0,18.0,,98.0,20.2,18.5,1.0,abdominal pain,No,No,No,No,No,No,No,No,Hapana,,No,No,,intestinal obstruction
+Patient 0354,MNH-100354,0700-000-354,30/07/2026,11/10/2026,Male,36.8,137.0,35.0,76/49,,17.5,,49.0,yellowish eyes,No,Yes,Yes,No,No,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0418,MNH-100418,0700-000-418,19/09/2026,03/10/2026,Male,36.5,133.0,45.0,78/49,98.0,16.5,,25.0,homa,No,No,No,No,No,No,No,No,Hapana,Yes,No,No,Q44.2,
+Patient 0214,MNH-100214,0700-000-214,03/07/1964,03/07/2026,Male,37.5,109.0,12.0,102/82,98.0,26.7,,1.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,N20.0,
+Patient 0229,MNH-100229,0700-000-229,29/07/1999,06/09/2026,Male,,55.0,10.0,130/79,97.0,25.6,,326.0,abdominal pain,No,No,No,No,No,No,No,No,Hapana,No,No,No,K27.9,
+Patient 0434,MNH-100434,0700-000-434,15/12/1965,26/06/2026,Male,36.6,98.0,18.0,119/83,95.0,25.0,,4.0,"homa, abdominal pain",No,No,No,No,Yes,No,No,No,Hapana,No,No,No,K56.6,
+Patient 0221,MNH-100221,0700-000-221,26/04/2026,08/07/2026,Male,36.2,147.0,35.0,88/60,97.0,,,32.0,yellowish eyes,Yes,No,No,No,No,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0080,MNH-100080,0700-000-080,28/04/1993,04/08/2026,Female,37.6,101.0,19.0,122/71,95.0,25.4,,1.0,"homa, abdominal pain",No,No,No,No,No,No,No,No,Hapana,No,No,No,K35.8,
+Patient 0112,MNH-100112,0700-000-112,20/10/1947,19/10/2026,Female,36.6,66.0,17.0,139/65,98.0,21.9,,74.0,"yellowish eyes, weight loss",Yes,No,Yes,No,No,No,Yes,Yes,Hapana,No,No,No,C25.0,
+Patient 0422,MNH-100422,0700-000-422,30/08/1987,09/09/2026,Male,36.8,125.0,15.0,150/80,99.0,25.7,,1.0,"homa, vomiting, blood in urine",No,No,No,No,No,No,No,No,Hapana,No,No,No,,urolithiasis
+Patient 0018,MNH-100018,0700-000-018,14/10/1953,05/08/2026,Male,36.6,80.0,14.0,130/63,98.0,26.7,,85.0,,Yes,No,Yes,No,No,No,No,No,Hapana,Yes,No,No,C67.9,
+Patient 0351,MNH-100351,0700-000-351,08/01/2000,01/07/2026,Female,37.7,76.0,14.0,121/94,96.0,35.7,,34.0,"breast lump, weight loss",No,No,No,No,Yes,No,No,No,Hapana,No,No,No,D24,
+Patient 0284,MNH-100284,0700-000-284,10/04/1964,25/09/2026,Male,36.2,85.0,22.0,,98.0,26.0,,78.0,"homa, weight loss",No,No,No,Yes,No,No,No,No,Hapana,No,No,Yes,,prostate cancer
+Patient 0211,MNH-100211,0700-000-211,11/10/1981,28/08/2026,Male,37.0,63.0,16.0,123/74,95.0,20.1,,112.0,,No,No,,No,No,No,No,No,Hapana,No,No,No,C15.9,
+Patient 0365,MNH-100365,0700-000-365,03/09/2001,15/08/2026,Female,36.5,64.0,18.0,113/71,99.0,22.9,,89.0,"abdominal pain, cough, weight loss",No,No,No,No,No,No,No,No,Hapana,Yes,No,No,,PUD
+Patient 0357,MNH-100357,0700-000-357,19/06/1978,07/09/2026,Female,36.5,89.0,10.0,94/79,96.0,24.0,,96.0,"homa, vomiting, neck swelling",No,No,Yes,No,No,No,No,No,Hapana,No,No,No,C73,
+Patient 0193,MNH-100193,0700-000-193,01/01/1990,28/06/2026,Female,37.6,62.0,13.0,106/76,95.0,23.8,,4.0,"homa, abdominal pain",No,No,No,No,No,No,Yes,Yes,Hapana,No,No,No,N73.9,
+Patient 0264,MNH-100264,0700-000-264,08/01/1970,16/10/2026,Male,102.4F,100.0,18.0,122/100,,23.3,,3.0,"homa, vomiting",No,No,Yes,No,No,No,No,No,Hapana,No,Yes,No,G03.9,
+Patient 0335,MNH-100335,0700-000-335,10/08/2009,15/07/2026,Male,,95.0,14.0,96/73,98.0,19.0,,2.0,"abdominal pain, vomiting",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,acute appendicitis
+Patient 0287,MNH-100287,0700-000-287,19/08/1983,11/08/2026,Male,98.2F,88.0,22.0,173/72,92.0,14.1,,12.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,,CCF
+Patient 0213,MNH-100213,0700-000-213,29/12/1995,26/08/2026,Female,38.2,155.0,21.0,,97.0,16.1,,2.0,abdominal pain,No,Yes,No,No,No,No,Yes,No,Hapana,No,No,No,K35.8,
+Patient 0401,MNH-100401,0700-000-401,20/12/2005,27/06/2026,Male,39.1,79.0,17.0,119/87,98.0,23.1,,1.0,"abdominal pain, headache",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,acute appendicitis
+Patient 0387,MNH-100387,0700-000-387,30/06/1991,22/06/2026,Female,38.7,74.0,12.0,120/89,97.0,28.6,,,,No,No,No,No,No,No,No,No,Hapana,No,No,No,,PID
+Patient 0028,MNH-100028,0700-000-028,13/02/1957,11/08/2026,Female,38.8,93.0,16.0,136/64,,30.8,,20.0,"yellowish eyes, headache",Yes,No,No,No,No,No,No,No,Hapana,No,No,No,K80.5,
+Patient 0240,MNH-100240,0700-000-240,25/02/1983,03/06/2026,Male,36.7,82.0,15.0,119/103,98.0,28.5,,178.0,yellowish eyes,No,No,Yes,Yes,No,No,Yes,No,Hapana,Yes,No,No,K76.6,Unspecified illness
+Patient 0366,MNH-100366,0700-000-366,06/10/1999,30/08/2026,Female,36.3,73.0,13.0,117/78,,32.1,,,"vomiting, difficulty swallowing, neck swelling",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,,thyroid carcinoma
+Patient 0037,MNH-100037,0700-000-037,13/08/1991,05/08/2026,Female,36.6,61.0,18.0,152/99,99.0,25.4,,7.0,difficulty swallowing,No,No,No,No,No,No,No,No,Ndiyo,No,No,No,,pre eclampsia
+Patient 0167,MNH-100167,0700-000-167,18/12/1977,06/07/2026,Male,36.9,73.0,13.0,131/69,97.0,18.6,,204.0,"cough, difficulty swallowing",No,No,Yes,No,No,No,Yes,No,Hapana,Yes,No,No,C15.9,
+Patient 0223,MNH-100223,0700-000-223,09/02/1959,23/09/2026,Female,36.4,86.0,18.0,127/73,96.0,28.0,,323.0,breast lump,No,No,Yes,No,Yes,No,No,No,Hapana,No,No,No,C50.9,
+Patient 0142,MNH-100142,0700-000-142,11/05/1973,19/07/2026,Female,36.9,66.0,19.0,,,33.6,,405.0,breast lump,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,,breast cancer
+Patient 0305,MNH-100305,0700-000-305,22/08/1975,01/09/2026,Female,36.7,77.0,14.0,140/85,97.0,27.2,,1.0,,No,No,Yes,,No,No,Yes,No,Hapana,No,No,No,N20.0,
+Patient 0436,MNH-100436,0700-000-436,22/08/2025,02/07/2026,Female,36.5,132.0,40.0,74/45,97.0,18.9,11.6,18.0,"homa, kuharisha",No,No,Yes,No,No,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0159,MNH-100159,0700-000-159,16/07/1998,19/07/2026,Female,37.1,79.0,14.0,173/104,96.0,38.8,,6.0,headache,No,No,No,No,No,No,No,No,Ndiyo,No,No,No,,pre eclampsia
+Patient 0342,MNH-100342,0700-000-342,19/08/2007,02/09/2026,Female,37.3,87.0,15.0,68/44,98.0,26.0,,1.0,abdominal pain,No,No,Yes,No,No,No,Yes,No,Ndiyo,No,No,No,O00.1,
+Patient 0051,MNH-100051,0700-000-051,28/11/2000,16/09/2026,Female,37.2,,16.0,152/74,96.0,25.0,,301.0,"headache, neck swelling",No,No,No,Yes,No,No,Yes,No,Hapana,No,No,No,,toxic goitre
+Patient 0213,MNH-100213,0700-000-213,24/09/1994,05/09/2026,Female,37.3,112.0,20.0,80/65,98.0,32.0,,0.0,,No,No,No,No,No,No,Yes,No,Ndiyo,No,No,No,O00.1,
+Patient 0002,MNH-100002,0700-000-002,14/07/1994,12/08/2026,Female,40.0,88.0,18.0,121/78,100.0,31.2,,1.0,weight loss,No,No,No,No,No,No,No,No,Hapana,No,No,No,,malaria
+Patient 0185,MNH-100185,0700-000-185,10/11/1994,08/07/2026,Male,101.3F,99.0,22.0,139/63,98.0,25.8,,,abdominal pain,No,No,Yes,No,No,Yes,No,No,Hapana,No,No,No,,choledocholithiasis
+Patient 0006,MNH-100006,0700-000-006,27/01/1981,28/10/2026,Male,39.1,83.0,12.0,109/85,96.0,19.6,,3.0,"homa, vomiting, blood in urine",No,No,No,No,No,No,No,No,Hapana,,No,No,,acute gastroenteritis dehydration
+Patient 0385,MNH-100385,0700-000-385,11/01/1981,15/10/2026,Female,37.2,77.0,,132/66,97.0,20.9,,,breast lump,No,No,No,No,Yes,No,No,Yes,Hapana,No,No,No,,breast cancer
+Patient 0425,MNH-100425,0700-000-425,26/06/2001,25/09/2026,Female,36.8,68.0,17.0,93/76,94.0,12.7,,15.0,breast lump,No,No,No,No,Yes,No,No,Yes,Hapana,No,No,No,D24,
+Patient 0038,MNH-100038,0700-000-038,15/03/1956,14/07/2026,Male,36.6,70.0,22.0,146/78,,30.2,,672.0,,No,No,No,No,No,No,No,Yes,Hapana,No,No,No,,BPH
+Patient 0359,MNH-100359,0700-000-359,29/05/2022,03/10/2026,Male,38.5,130.0,31.0,97/59,98.0,15.9,11.0,2.0,"homa, cough, headache",No,No,No,,No,No,No,No,Hapana,No,No,,G03.9,
+Patient 0310,MNH-100310,0700-000-310,12/01/1973,26/08/2026,Male,36.8,88.0,18.0,,96.0,24.3,,31.0,vomiting,No,No,No,No,No,No,No,Yes,Hapana,No,No,No,C18.9,
+Patient 0132,MNH-100132,0700-000-132,06/04/1963,09/07/2026,Male,36.8,95.0,18.0,137/80,96.0,26.1,,185.0,,No,No,No,No,No,No,No,No,Hapana,No,No,Yes,N40,
+Patient 0346,MNH-100346,0700-000-346,26/07/1966,26/09/2026,Male,36.5,61.0,17.0,144/72,94.0,28.9,,9.0,abdominal pain,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,K27.9,
+Patient 0422,MNH-100422,0700-000-422,08/07/1976,23/06/2026,Male,36.1,100.0,18.0,157/85,96.0,24.0,,84.0,,No,No,Yes,No,No,No,No,No,Hapana,Yes,No,No,,urethral stricture
+Patient 0350,MNH-100350,0700-000-350,29/11/1989,26/08/2026,Female,36.8,71.0,14.0,150/86,95.0,24.8,,80.0,"headache, neck swelling",No,No,No,No,Yes,No,Yes,No,Hapana,,No,No,C73,
+Patient 0304,MNH-100304,0700-000-304,04/02/1989,30/06/2026,Female,37.1,82.0,19.0,107/76,97.0,17.3,,5.0,"abdominal pain, vomiting",No,No,No,Yes,No,No,No,No,Hapana,No,No,No,K56.6,
+Patient 0141,MNH-100141,0700-000-141,03/01/1969,12/06/2026,Male,36.9,86.0,15.0,116/71,97.0,25.4,,171.0,headache,No,No,No,No,No,No,No,No,Hapana,No,No,Yes,C61,
+Patient 0266,MNH-100266,0700-000-266,21/07/1975,04/08/2026,Male,35.9,80.0,18.0,137/80,96.0,16.8,,34.0,"yellowish eyes, difficulty swallowing, weight loss",Yes,No,No,No,No,No,Yes,No,Hapana,No,No,No,C15.9,
+Patient 0349,MNH-100349,0700-000-349,27/12/1968,07/08/2026,Female,38.2,79.0,19.0,91/76,98.0,36.0,,4.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,K80.5,
+Patient 0313,MNH-100313,0700-000-313,14/05/2023,16/08/2026,Male,39.6,119.0,41.0,86/61,92.0,16.1,15.3,1.0,"homa, yellowish eyes, cough, headache",No,No,Yes,No,No,No,No,No,Hapana,No,No,No,,pneumonia
+Patient 0098,MNH-100098,0700-000-098,26/07/1997,01/06/2026,Female,36.4,100.0,16.0,98/64,,21.8,,1.0,abdominal pain,No,No,No,No,No,No,No,No,Ndiyo,No,Yes,No,O00.1,
+Patient 0180,MNH-100180,0700-000-180,14/08/1971,30/06/2026,Female,35.5,87.0,16.0,94/79,97.0,22.5,,170.0,difficulty swallowing,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,C50.9,
+Patient 0159,MNH-100159,0700-000-159,17/06/1995,13/06/2026,Male,37.0,83.0,21.0,110/66,98.0,29.4,,3.0,"homa, abdominal pain, yellowish eyes, headache",No,No,No,No,No,No,No,No,Hapana,No,No,,N20.0,
+Patient 0304,MNH-100304,0700-000-304,28/10/1978,25/09/2026,Male,36.3,78.0,19.0,133/83,96.0,28.2,,68.0,,No,No,No,No,No,No,No,No,Hapana,No,No,No,N35.9,
+Patient 0183,MNH-100183,0700-000-183,29/10/2019,08/06/2026,Male,38.0,151.0,18.0,94/69,,14.4,13.6,,"homa, yellowish eyes, headache",No,No,Yes,No,No,No,No,No,Hapana,No,No,No,B54,
+Patient 0184,MNH-100184,0700-000-184,18/02/1963,09/10/2026,Male,36.1,54.0,14.0,116/72,97.0,15.2,,58.0,"abdominal pain, yellowish eyes",No,Yes,Yes,No,Yes,No,Yes,No,Hapana,No,Yes,No,C25.0,
+Patient 0237,MNH-100237,0700-000-237,22/02/1976,02/07/2026,Male,37.2,86.0,20.0,,98.0,27.3,,338.0,,No,No,No,No,No,No,Yes,Yes,Hapana,No,No,No,K76.6,
+Patient 0254,MNH-100254,0700-000-254,14/04/1965,18/07/2026,Female,36.4,95.0,,145/73,98.0,,,118.0,breast lump,No,No,No,No,Yes,No,No,No,Hapana,No,No,No,,breast cancer
+Patient 0049,MNH-100049,0700-000-049,17/05/1970,21/07/2026,Male,37.2,66.0,18.0,120/70,96.0,18.4,,39.0,weight loss,No,No,No,No,Yes,No,No,Yes,Hapana,No,No,No,,gastric malignancy
+Patient 0406,MNH-100406,0700-000-406,18/04/1963,16/08/2026,Male,37.7,100.0,31.0,145/76,,,,13.0,"homa, cough",No,No,No,No,No,No,Yes,No,Hapana,No,No,No,J18.9,
+Patient 0178,MNH-100178,0700-000-178,20/01/1947,25/07/2026,Male,37.1,109.0,18.0,109/86,87.0,30.6,,24.0,headache,No,No,No,Yes,No,No,Yes,Yes,Hapana,No,No,No,I50.0,
+Patient 0077,MNH-100077,0700-000-077,08/01/1971,29/08/2026,Female,38.6,108.0,17.0,115/78,98.0,21.9,,4.0,"homa, abdominal pain, vomiting",No,No,No,No,No,Yes,Yes,No,Hapana,No,No,No,K81.0,
+Patient 0000,MNH-100000,0700-000-000,09/07/2026,27/07/2026,Female,36.7,134.0,30.0,92/49,97.0,15.9,,55.0,yellowish eyes,Yes,No,No,,No,No,No,No,Hapana,No,No,No,Q44.2,
+Patient 0190,MNH-100190,0700-000-190,14/07/2001,17/09/2026,Female,36.8,71.0,16.0,135/91,96.0,25.6,,1.0,homa,No,No,No,No,No,No,No,No,Hapana,No,No,No,N73.9,
+Patient 0326,MNH-100326,0700-000-326,31/10/1995,27/10/2026,Male,36.2,79.0,17.0,156/83,,31.9,,38.0,blood in urine,No,No,No,No,No,No,No,Yes,Hapana,No,No,No,N35.9,
+Patient 0130,MNH-100130,0700-000-130,12/12/1936,23/06/2026,Male,36.8,113.0,13.0,82/67,99.0,23.7,,1.0,"abdominal pain, vomiting",Yes,No,No,No,No,No,No,No,Hapana,No,No,No,,intestinal obstruction
+Patient 0373,MNH-100373,0700-000-373,11/02/1972,18/06/2026,Male,37.2,65.0,13.0,124/71,96.0,22.3,,457.0,homa,No,No,No,No,No,No,No,No,Hapana,No,No,No,N40,
+Patient 0087,MNH-100087,0700-000-087,12/05/2024,13/07/2026,Male,36.8,131.0,32.0,87/65,95.0,15.7,11.8,53.0,,No,No,No,No,No,No,No,No,Hapana,Yes,No,No,E43,
+Patient 0060,MNH-100060,0700-000-060,09/12/1965,01/07/2026,Female,97.2F,69.0,13.0,116/62,,15.5,,46.0,"abdominal pain, vomiting",Yes,Yes,No,No,No,No,Yes,Yes,Hapana,Yes,No,No,,Obstructive jaundice ?Ca head of pancreas
+Patient 0171,MNH-100171,0700-000-171,15/12/1979,18/09/2026,Female,36.4,112.0,18.0,128/65,98.0,,,135.0,neck swelling,No,No,No,No,No,No,Yes,No,Hapana,No,No,No,E05.0,
+Patient 0308,MNH-100308,0700-000-308,04/03/1996,17/09/2026,Female,39.4,124.0,17.0,114/87,96.0,30.8,,5.0,"abdominal pain, vomiting",No,No,No,No,No,No,No,No,Hapana,No,No,No,K81.0,
+Patient 0131,MNH-100131,0700-000-131,02/06/2024,25/08/2026,Female,36.3,117.0,24.0,90/49,99.0,12.8,11.7,62.0,,No,No,Yes,Yes,No,No,No,No,Hapana,Yes,No,No,,Kwashiorkor

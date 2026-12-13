@@ -36,6 +36,9 @@ python -m pytest -q tests
 | `examples/` | Sample model payload and a sample doctor-authored patient record |
 | `service/` | Production web API (FastAPI): auth, roles, validation, records, audit, monitoring |
 | `monitoring.py` | Training reference profile and PSI drift report |
+| `import_records.py`, `import_config.example.json` | Import + anonymise real hospital exports for retraining |
+| `general_qa.py` | Optional OpenAI assistant for general (non-patient-specific) health questions |
+| `docs/RETRAINING.md` | Step-by-step guide to retraining on real records |
 | `clinical_triage_model.card.json` | Model card: hash, version, data hash, metrics, intended use |
 | `Dockerfile`, `docker-compose.yml`, `.github/workflows/ci.yml` | Container and CI |
 
@@ -224,6 +227,7 @@ docker compose up -d --build
 | `POST /v1/patients/{id}/differentials` | doctor | runs the model on the stored record |
 | `POST /v1/patients/{id}/ask` | own patient, doctor | patient medication Q&A, answered only from the doctor's record; flags emergencies |
 | `GET /v1/model` | doctor, admin | model card: version, hash, metrics, intended use |
+| `POST /v1/general/ask` | doctor, patient | general health question via OpenAI (if enabled; no patient data sent) |
 | `GET /admin/audit` | admin | who did what to which patient, when, from where |
 | `GET /admin/monitoring/drift` | admin | PSI drift of live inputs vs training data, confidence and prediction mix |
 | `GET /health`, `/ready` | ops | liveness / readiness |
@@ -245,6 +249,43 @@ What makes it production-grade:
   size limit, docs hidden in production, non-root Docker image with health check, SQLite on a volume.
 * **CI:** GitHub Actions runs the test suite (pipeline, model, API, security cases), checks the model
   hash, builds the Docker image and checks that it starts.
+
+## Retraining on real records
+
+`import_records.py` turns a hospital export (CSV/Excel/JSON) into the training schema: it removes
+identifiers, pseudonymises the patient number, maps ICD-10 codes or written diagnoses to the 29
+conditions, normalises units and yes/no values (English and Swahili), and writes an import report.
+`train_model.py` then keeps each patient's visits on one side of the train/test split and can add
+synthetic cases to small real datasets (only if that measurably helps). Full walkthrough:
+**[docs/RETRAINING.md](docs/RETRAINING.md)**. Try it on the fake sample export:
+
+```bash
+export AHEALTH_PSEUDONYM_SALT=demo-salt-change-me-0123
+python import_records.py examples/hospital_export_sample.csv --config import_config.example.json \
+       --out data/real_cases.csv --report reports/import_report.json
+python train_model.py --data data/real_cases.csv --out models/demo.pkl --reports reports/demo \
+       --augment-with data/clinical_cases.csv
+```
+
+## General health questions (OpenAI, optional)
+
+Patients' questions about their own medicines are always answered from the doctor's record. Questions
+that are not about their record ("What is malaria?", "How can I prevent diabetes?") can be passed to
+the OpenAI API (`general_qa.py`):
+
+```bash
+export AHEALTH_OPENAI_API_KEY=sk-...        # or OPENAI_API_KEY
+export AHEALTH_OPENAI_MODEL=<a chat model your OpenAI account can use>
+```
+
+* Only the question text is sent, scrubbed of names, phone numbers, e-mails, dates and ID numbers.
+  No record, prescription, diagnosis or model output ever leaves the server; requests set `store: false`.
+* The assistant is instructed to give general education only, never to change medicines or diagnose,
+  and to send danger signs to hospital. Answers are labelled as AI-generated general information.
+* Endpoints: automatically inside `POST /v1/patients/{id}/ask`, and `POST /v1/general/ask` for doctors and
+  patients. Limited to 10 questions per user per minute. Off unless both variables are set.
+* Before enabling it for patients, check that sending health questions to OpenAI is allowed under your
+  data-protection rules and OpenAI's terms for your account (a data-processing agreement is recommended).
 
 ## Before real clinical use (your steps)
 

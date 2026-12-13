@@ -9,7 +9,7 @@
       "f1_weighted": 0.8882634287498385,
       "top3": 0.9825374157968414,
       "recall_macro_sd": 0.01777668693870603,
-      "seconds": 27.35985231399536
+      "seconds": 28.753236770629883
     },
     {
       "model": "random_forest",
@@ -19,7 +19,7 @@
       "f1_weighted": 0.8858981279395849,
       "top3": 0.9859083606572779,
       "recall_macro_sd": 0.00986894608667678,
-      "seconds": 5.528093338012695
+      "seconds": 5.462069749832153
     },
     {
       "model": "logistic_regression",
@@ -29,7 +29,7 @@
       "f1_weighted": 0.8823201318063669,
       "top3": 0.981312770694952,
       "recall_macro_sd": 0.016080851580504863,
-      "seconds": 11.120104312896729
+      "seconds": 11.919334173202515
     }
   ],
   "metrics": {
@@ -189,6 +189,10 @@
       "mean_top1_confidence": 0.8976431055315112,
       "top1_accuracy": 0.8739290085679314
     }
+  },
+  "augmentation": {
+    "source": null,
+    "ratio": 0.0
   },
   "top_features": []
 }
