@@ -31,7 +31,8 @@ from fastapi.responses import JSONResponse
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 
 from monitoring import drift_report
-from patient_assistant import answer as patient_answer
+from general_qa import GeneralQA
+from patient_assistant import answer_with_source
 from predict import predict_with_bundle
 
 from .config import Settings
@@ -76,7 +77,7 @@ class ModelService:
 
 
 # ------------------------------------------------------------------ app factory
-def create_app(settings: Settings | None = None) -> FastAPI:
+def create_app(settings: Settings | None = None, general_qa: GeneralQA | None = None) -> FastAPI:
     settings = settings or Settings()
     secret = settings.effective_secret()
 
@@ -84,6 +85,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     async def lifespan(app: FastAPI):
         app.state.db = Database(settings.db_path)
         app.state.model = ModelService(settings.model_path, settings.verify_model_hash)
+        app.state.general = general_qa or GeneralQA()
         if settings.bootstrap_admin_user and not app.state.db.admin_exists():
             problems = password_problems(settings.bootstrap_admin_password)
             if problems:
@@ -93,7 +95,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                                      full_name="Bootstrap admin")
             _jlog(event="bootstrap_admin_created", username=settings.bootstrap_admin_user)
         _jlog(event="startup", env=settings.env, model_version=app.state.model.version,
-              model_sha256=app.state.model.sha256[:12])
+              model_sha256=app.state.model.sha256[:12], general_ai=app.state.general.enabled)
         yield
 
     docs = not settings.is_production or os.getenv("AHEALTH_ENABLE_DOCS") == "1"
@@ -351,13 +353,38 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         row = database.get_patient(patient_id)
         if not row:
             raise HTTPException(404, "patient not found")
-        reply = patient_answer(body.question, row["record"])
-        emergency = reply.startswith("This may be an emergency")
-        # question text is logged (it is part of the care record); answer is reproducible from record version
-        audit(request, "patient_question", "emergency" if emergency else "ok", user, patient_id,
-              {"question": body.question, "record_version": row["version"]})
-        return {"answer": reply, "emergency": emergency, "record_version": row["version"],
+        rec = row["record"]
+        reply, source = answer_with_source(body.question, rec)
+        resp = {"answer": reply, "emergency": source == "emergency", "record_version": row["version"],
                 "source": "Answered only from the instructions your doctor recorded."}
+        if source == "general":
+            resp.update(general_answer(request, user, body.question, names=[rec.get("name")]))
+        # question text is logged (it is part of the care record); a record answer is reproducible from the version
+        audit(request, "patient_question", "emergency" if source == "emergency" else "ok", user, patient_id,
+              {"question": body.question, "record_version": row["version"], "answered_from": resp["source"]})
+        return resp
+
+    def general_answer(request: Request, user: dict, question: str, names=None) -> dict:
+        gq: GeneralQA = request.app.state.general
+        if not gq.enabled:
+            return {"source": "Not covered by your doctor's instructions."}
+        try:
+            r = gq.ask(question, user=user["username"], names=names)
+        except RuntimeError as e:
+            return {"answer": f"{e}. For questions about your own care, please ask your doctor or pharmacist.",
+                    "source": "general_ai_unavailable"}
+        return {"answer": r["answer"], "source": r["disclaimer"], "general_ai": True}
+
+    @app.post("/v1/general/ask", tags=["general"])
+    def general_ask(body: AskRequest, request: Request, user: dict = Depends(require("doctor", "patient"))):
+        """General health questions (not about a specific patient). Only the question text, scrubbed of
+        numbers, e-mails, dates and ids, is sent to the external AI service."""
+        if not request.app.state.general.enabled:
+            raise HTTPException(503, "general questions are not enabled on this server")
+        resp = general_answer(request, user, body.question)
+        audit(request, "general_question", "ok" if resp.get("general_ai") else "unavailable", user,
+              detail={"question_chars": len(body.question)})
+        return resp
 
     return app
 

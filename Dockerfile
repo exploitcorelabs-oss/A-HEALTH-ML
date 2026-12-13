@@ -5,7 +5,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 \
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install -r requirements.txt
-COPY generate_dataset.py predict.py patient_assistant.py monitoring.py ./
+COPY generate_dataset.py predict.py patient_assistant.py monitoring.py general_qa.py ./
 COPY service/ service/
 COPY clinical_triage_model.pkl clinical_triage_model.card.json ./
 RUN useradd --system --uid 10001 --home /app ahealth && mkdir -p /data && chown ahealth /data

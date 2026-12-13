@@ -40,7 +40,7 @@ from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import (accuracy_score, brier_score_loss, log_loss, make_scorer, classification_report, confusion_matrix,
                              precision_recall_fscore_support, top_k_accuracy_score)
-from sklearn.model_selection import StratifiedKFold, cross_validate, train_test_split
+from sklearn.model_selection import StratifiedGroupKFold, StratifiedKFold, cross_validate, train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
@@ -48,7 +48,10 @@ from monitoring import reference_profile
 from generate_dataset import (BINARY_FEATURES, CATEGORICAL_FEATURES, CONDITIONS,
                               NUMERIC_FEATURES, TARGET)
 
-MODEL_VERSION = "0.2.0"
+MODEL_VERSION = "0.3.0"
+# Set in main(): with few cases per condition, boosting's internal early-stopping split can leave a
+# class with a single case, so it is switched off (fixed number of iterations instead).
+SMALL_DATA = False
 RANGES = {  # plausible physiological bounds used for validation
     "age_years": (0, 110), "temperature_c": (33, 43), "pulse_rate": (30, 220),
     "respiratory_rate": (5, 90), "sbp": (50, 250), "dbp": (25, 150), "bmi": (8, 60),
@@ -68,7 +71,7 @@ def load_and_validate(path: Path) -> pd.DataFrame:
     if missing_cols:
         raise ValueError(f"Missing required columns: {missing_cols}")
 
-    n_dup = df.drop(columns=["case_id"], errors="ignore").duplicated().sum()
+    n_dup = df.drop(columns=["case_id", "patient_key"], errors="ignore").duplicated().sum()
     print(f"duplicate rows: {n_dup}")
     if df[TARGET].isna().any():
         raise ValueError("Target column has missing labels")
@@ -84,6 +87,8 @@ def load_and_validate(path: Path) -> pd.DataFrame:
             raise ValueError(f"{col} must be 0/1, found {df.loc[bad, col].unique()[:5]}")
 
     df[BINARY_FEATURES] = df[BINARY_FEATURES].astype(float)  # consistent dtype for fit/predict
+    for c in CATEGORICAL_FEATURES:  # a column that is empty in a real export must still be categorical
+        df[c] = df[c].astype(object).where(df[c].notna(), np.nan)
     miss = df[expected].isna().mean()
     miss = miss[miss > 0].sort_values(ascending=False)
     print("missingness (non-zero):", ", ".join(f"{k}={v:.1%}" for k, v in miss.items()))
@@ -120,8 +125,8 @@ def candidate_models(seed: int) -> dict:
             n_estimators=400, min_samples_leaf=2, max_features="sqrt",
             class_weight="balanced", n_jobs=-1, random_state=seed),
         "hist_gradient_boosting": HistGradientBoostingClassifier(
-            learning_rate=0.08, max_iter=300, max_leaf_nodes=15, l2_regularization=1.0,
-            class_weight="balanced", early_stopping=True, validation_fraction=0.1,
+            learning_rate=0.08, max_iter=150 if SMALL_DATA else 300, max_leaf_nodes=15, l2_regularization=1.0,
+            class_weight="balanced", early_stopping=not SMALL_DATA, validation_fraction=0.1,
             random_state=seed),
         "logistic_regression": LogisticRegression(max_iter=3000, class_weight="balanced"),
     }
@@ -131,17 +136,44 @@ def make_pipeline(model) -> Pipeline:
     return Pipeline([("preprocess", build_preprocessor()), ("model", model)])
 
 
+def split(X, y, groups, test_size: float, seed: int):
+    """Stratified split; with patient groups, all visits of one patient land on the same side."""
+    if groups is None:
+        return train_test_split(X, y, test_size=test_size, stratify=y, random_state=seed)
+    sgkf = StratifiedGroupKFold(n_splits=max(2, round(1 / test_size)), shuffle=True, random_state=seed)
+    tr, te = next(sgkf.split(X, y, groups))
+    return X.iloc[tr], X.iloc[te], y.iloc[tr], y.iloc[te]
+
+
+def add_synthetic(X_tr, y_tr, synth: pd.DataFrame | None, ratio: float, seed: int):
+    """Append synthetic rows (only classes present in the real data) to a TRAINING set."""
+    if synth is None or ratio <= 0:
+        return X_tr, y_tr
+    pool = synth[synth[TARGET].isin(set(y_tr))]
+    n = min(len(pool), int(round(len(X_tr) * ratio)))
+    parts = [g.sample(min(len(g), max(1, int(round(n * len(g) / len(pool))))), random_state=seed)
+             for _, g in pool.groupby(TARGET)]
+    pick = pd.concat(parts)
+    feats = list(X_tr.columns)
+    add = pick[feats].copy()
+    for c in feats:
+        add[c] = add[c].astype(object) if c in CATEGORICAL_FEATURES else add[c].astype(float)
+    return (pd.concat([X_tr, add], ignore_index=True),
+            pd.concat([y_tr, pick[TARGET]], ignore_index=True))
+
+
 # ------------------------------------------------------------------ 3. compare
-def compare_models(X, y, cv: int, seed: int) -> pd.DataFrame:
-    print(f"\n=== {cv}-fold stratified CV on training split ===")
-    skf = StratifiedKFold(n_splits=cv, shuffle=True, random_state=seed)
+def compare_models(X, y, cv: int, seed: int, groups=None) -> pd.DataFrame:
+    print(f"\n=== {cv}-fold stratified{' patient-grouped' if groups is not None else ''} CV on training split ===")
+    skf = (StratifiedGroupKFold(n_splits=cv, shuffle=True, random_state=seed) if groups is not None
+           else StratifiedKFold(n_splits=cv, shuffle=True, random_state=seed))
     scoring = {"recall_macro": "recall_macro", "precision_macro": "precision_macro",
                "f1_macro": "f1_macro", "f1_weighted": "f1_weighted",
                "top3": make_scorer(top_k_accuracy_score, k=3, response_method="predict_proba")}
     rows = []
     for name, model in candidate_models(seed).items():
         t0 = time.time()
-        res = cross_validate(make_pipeline(model), X, y, cv=skf, scoring=scoring, n_jobs=1)
+        res = cross_validate(make_pipeline(model), X, y, cv=skf, scoring=scoring, n_jobs=1, groups=groups)
         row = {"model": name, **{k: res[f"test_{k}"].mean() for k in scoring},
                "recall_macro_sd": res["test_recall_macro"].std(), "seconds": time.time() - t0}
         rows.append(row)
@@ -185,10 +217,10 @@ def build_model(name: str, seed: int, calibration: str):
                                   cv=StratifiedKFold(3, shuffle=True, random_state=seed))
 
 
-def choose_calibration(name: str, X, y, seed: int) -> tuple[str, pd.DataFrame]:
+def choose_calibration(name: str, X, y, seed: int, groups=None) -> tuple[str, pd.DataFrame]:
     """Pick none / sigmoid / isotonic by log loss on a validation split of the TRAINING data."""
     print("\n=== Probability calibration (validation split of training data) ===")
-    X_fit, X_val, y_fit, y_val = train_test_split(X, y, test_size=0.25, stratify=y, random_state=seed)
+    X_fit, X_val, y_fit, y_val = split(X, y, groups, 0.25, seed)
     rows = []
     for method in ("none", "sigmoid", "isotonic"):
         m = build_model(name, seed, method).fit(X_fit, y_fit)
@@ -330,36 +362,68 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--calibration", choices=["auto", "none", "sigmoid", "isotonic"], default="auto",
                     help="probability calibration; auto picks by validation log loss")
+    ap.add_argument("--augment-with", help="synthetic CSV to add to TRAINING rows when real data is small "
+                    "(kept only if it improves validation macro recall)")
+    ap.add_argument("--augment-ratio", type=float, default=0.5,
+                    help="synthetic rows as a fraction of real training rows (default 0.5)")
     args = ap.parse_args()
 
     out_dir = Path(args.reports)
     out_dir.mkdir(parents=True, exist_ok=True)
 
     df = load_and_validate(Path(args.data))
+    global SMALL_DATA
+    SMALL_DATA = int(df[TARGET].value_counts().min()) < 60
+    if SMALL_DATA:
+        print("small dataset: gradient-boosting early stopping disabled")
     features = NUMERIC_FEATURES + CATEGORICAL_FEATURES + BINARY_FEATURES
     X, y = df[features], df[TARGET]
-    X_train, X_test, y_train, y_test = train_test_split(
-        X, y, test_size=args.test_size, stratify=y, random_state=args.seed)
-    print(f"\ntrain={len(X_train):,}  test={len(X_test):,} (stratified, test set untouched until final evaluation)")
+    groups = df["patient_key"].astype(str) if "patient_key" in df.columns else None
+    X_train, X_test, y_train, y_test = split(X, y, groups, args.test_size, args.seed)
+    g_train = groups.loc[X_train.index] if groups is not None else None
+    print(f"\ntrain={len(X_train):,}  test={len(X_test):,} "
+          f"({'grouped by patient, ' if groups is not None else ''}stratified, test set untouched until final evaluation)")
 
-    comparison = compare_models(X_train, y_train, args.cv, args.seed)
+    comparison = compare_models(X_train, y_train, args.cv, args.seed, g_train)
     comparison.to_csv(out_dir / "model_comparison.csv", index=False)
     best_name = comparison.iloc[0]["model"]
     print(f"\nBest model by CV macro recall: {best_name}")
 
     if args.calibration == "auto":
-        calibration, calib_table = choose_calibration(best_name, X_train, y_train, args.seed)
+        calibration, calib_table = choose_calibration(best_name, X_train, y_train, args.seed, g_train)
         calib_table.to_csv(out_dir / "calibration_comparison.csv", index=False)
     else:
         calibration = args.calibration
     print(f"\nCalibration: {calibration}")
 
-    uncalibrated = make_pipeline(candidate_models(args.seed)[best_name]).fit(X_train, y_train)
-    best = build_model(best_name, args.seed, calibration).fit(X_train, y_train)
+    # Optional synthetic augmentation for small real datasets: kept only if it improves macro recall
+    # on a validation split of the real training data. Synthetic rows never enter any test/validation set.
+    synth = None
+    if args.augment_with:
+        synth = pd.read_csv(args.augment_with)
+        X_fit, X_val, y_fit, y_val = split(X_train, y_train, g_train, 0.25, args.seed)
+        scores = {}
+        for label, ratio in (("real_only", 0.0), ("real_plus_synthetic", args.augment_ratio)):
+            Xa, ya = add_synthetic(X_fit, y_fit, synth, ratio, args.seed)
+            m = build_model(best_name, args.seed, calibration).fit(Xa, ya)
+            scores[label] = precision_recall_fscore_support(y_val, m.predict(X_val), average="macro",
+                                                            zero_division=0)[1]
+            print(f"  augmentation check {label:<20} val macro recall={scores[label]:.3f}")
+        if scores["real_plus_synthetic"] <= scores["real_only"]:
+            print("  synthetic augmentation does not help -> training on real data only")
+            synth = None
+        else:
+            print(f"  using synthetic augmentation (ratio {args.augment_ratio})")
+
+    ratio = args.augment_ratio if synth is not None else 0.0
+    X_tr_aug, y_tr_aug = add_synthetic(X_train, y_train, synth, ratio, args.seed)
+    uncalibrated = make_pipeline(candidate_models(args.seed)[best_name]).fit(X_tr_aug, y_tr_aug)
+    best = build_model(best_name, args.seed, calibration).fit(X_tr_aug, y_tr_aug)
     results = evaluate(best, X_test, y_test, df.loc[X_train.index], out_dir)
     results["probability_quality_test"] = {"uncalibrated": prob_metrics(uncalibrated, X_test, y_test)}
     if calibration != "none":
         results["probability_quality_test"][calibration] = prob_metrics(best, X_test, y_test)
+    results["augmentation"] = {"source": args.augment_with if synth is not None else None, "ratio": ratio}
     print("=== Probability quality on test set ===")
     for k, v in results["probability_quality_test"].items():
         print(f"  {k:<12} log_loss={v['log_loss']:.3f} brier={v['brier']:.3f} ece={v['ece']:.3f} "
@@ -372,7 +436,8 @@ def main() -> None:
             print(f"  {n:<32} {v:.4f}")
 
     # Refit on all data for the exported artefact (settings fixed above)
-    final = build_model(best_name, args.seed, calibration).fit(X, y)
+    X_all, y_all = add_synthetic(X, y, synth, ratio, args.seed)
+    final = build_model(best_name, args.seed, calibration).fit(X_all, y_all)
     bundle = {
         "pipeline": final,
         "model_name": best_name,
@@ -386,6 +451,7 @@ def main() -> None:
         "test_metrics": results["metrics"],
         "trained_on": str(args.data),
         "n_train_rows": int(len(df)),
+        "n_synthetic_rows_added": int(len(X_all) - len(X)),
         "disclaimer": "Trained on SYNTHETIC data. Decision-support prototype only; not a medical device.",
         "reference_profile": reference_profile(X, NUMERIC_FEATURES, CATEGORICAL_FEATURES, BINARY_FEATURES),
         "trained_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),

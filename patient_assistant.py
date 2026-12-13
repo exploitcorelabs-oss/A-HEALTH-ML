@@ -133,7 +133,10 @@ def detect_intent(q: str) -> str:
     return "unknown"
 
 
-def answer(question: str, rec: dict) -> str:
+def answer_with_source(question: str, rec: dict) -> tuple[str, str]:
+    """Return (reply, source). source: "record" (from the doctor's record), "emergency",
+    or "general" (not about this patient's record: a general health question that the
+    service may pass to an external general-information assistant)."""
     q = question.strip()
     ql = q.lower()
     doctor = rec.get("doctor", {})
@@ -142,7 +145,7 @@ def answer(question: str, rec: dict) -> str:
     if any(t in ql for t in EMERGENCY_TERMS):
         signs = "; ".join(doctor.get("warning_signs", []))
         return ("This may be an emergency. Go to the nearest hospital or call emergency services now. "
-                + (f"Your doctor asked you to come back urgently if you have: {signs}." if signs else ""))
+                + (f"Your doctor asked you to come back urgently if you have: {signs}." if signs else "")), "emergency"
 
     drugs = find_drugs(q, rxs)
     intent = detect_intent(q)
@@ -150,32 +153,37 @@ def answer(question: str, rec: dict) -> str:
     if named_unknown and not drugs:
         return (f"'{named_unknown.group(3)}' is not one of the medicines your doctor prescribed. "
                 "Please check with your doctor or pharmacist before taking anything new, "
-                "as it may interact with your treatment.")
+                "as it may interact with your treatment."), "record"
 
     if intent == "diagnosis":
         dx = doctor.get("confirmed_diagnosis")
         return (f"Your doctor recorded: {dx}." if dx else
-                "Your doctor has not recorded a confirmed diagnosis yet. Please ask them at your next visit.")
+                "Your doctor has not recorded a confirmed diagnosis yet. Please ask them at your next visit."), "record"
     if intent == "advice" and not drugs:
-        return doctor.get("notes_for_patient") or FALLBACK
+        return doctor.get("notes_for_patient") or FALLBACK, "record"
     if intent == "follow_up":
-        return doctor.get("follow_up") or FALLBACK
+        return doctor.get("follow_up") or FALLBACK, "record"
     if intent == "warning":
         signs = doctor.get("warning_signs")
-        return ("Come back to the hospital straight away if you have: " + "; ".join(signs) + ".") if signs else FALLBACK
+        return ("Come back to the hospital straight away if you have: " + "; ".join(signs) + ".") if signs else FALLBACK, "record"
     if intent == "list" and not drugs or (intent in ("how", "unknown") and not drugs and re.search(r"medic|drug|tablet|pill", ql)):
         if not rxs:
-            return "Your doctor has not recorded any medicines for you."
+            return "Your doctor has not recorded any medicines for you.", "record"
         lines = [f"Your doctor prescribed {len(rxs)} medicine(s):"]
         lines += [f"  {i}. {_how_to_take(rx)}" for i, rx in enumerate(rxs, 1)]
-        return "\n".join(lines)
+        return "\n".join(lines), "record"
+
+    refers_to_meds = re.search(r"\b(medicines?|medications?|drugs?|tablets?|pills?|doses?|capsules?|injections?|"
+                               r"it|them|this|these|prescri\w*)\b", ql)
+    if not drugs and not refers_to_meds and intent in ("unknown", "purpose", "how", "food_alcohol", "side_effects"):
+        return FALLBACK, "general"
 
     if not drugs:
         if len(rxs) == 1:
             drugs = rxs
         else:
             names = ", ".join(rx["drug"] for rx in rxs)
-            return f"Which medicine do you mean? Your prescription has: {names}."
+            return f"Which medicine do you mean? Your prescription has: {names}.", "record"
 
     out = []
     for rx in drugs:
@@ -196,7 +204,11 @@ def answer(question: str, rec: dict) -> str:
             out.append(f"{rx['drug']}: {extra}" if extra else f"{rx['drug']}: {FALLBACK}")
         else:  # how / list / unknown with a named drug
             out.append(_how_to_take(rx))
-    return "\n".join(out)
+    return "\n".join(out), "record"
+
+
+def answer(question: str, rec: dict) -> str:
+    return answer_with_source(question, rec)[0]
 
 
 def chat(rec: dict) -> None:

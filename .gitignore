@@ -3,3 +3,9 @@ __pycache__/
 .venv/
 .pytest_cache/
 var/
+# real patient data must never be committed
+data/real_*.csv
+exports/
+*.xlsx
+reports/import_report.json
+models/

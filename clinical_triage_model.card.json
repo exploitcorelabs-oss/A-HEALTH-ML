@@ -1,10 +1,10 @@
 {
   "model_file": "clinical_triage_model.pkl",
-  "model_sha256": "e06863434e8ba3c4a169031594198389dce0607ea300402b3fa771570e252dce",
-  "model_version": "0.2.0",
+  "model_sha256": "519df09db67ceccc11b140d851283fc3ce6eebf26638340d2fa6862d8d57cbf8",
+  "model_version": "0.3.0",
   "model_name": "hist_gradient_boosting",
   "calibration": "none",
-  "trained_at": "2026-12-13T18:33:29+00:00",
+  "trained_at": "2026-12-13T19:00:34+00:00",
   "training_data": "data/clinical_cases.csv",
   "training_data_sha256": "28b789af4887ef7eac859c8e7900221caa55b2aec810979550f31e0a3629b98f",
   "n_rows": 4081,

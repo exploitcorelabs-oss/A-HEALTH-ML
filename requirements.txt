@@ -7,3 +7,4 @@ fastapi==0.168.0
 starlette==1.7.0
 pydantic==2.13.5
 uvicorn==0.54.0
+httpx==0.29.0
