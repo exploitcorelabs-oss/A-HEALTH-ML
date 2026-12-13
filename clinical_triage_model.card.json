@@ -1,0 +1,62 @@
+{
+  "model_file": "clinical_triage_model.pkl",
+  "model_sha256": "e06863434e8ba3c4a169031594198389dce0607ea300402b3fa771570e252dce",
+  "model_version": "0.2.0",
+  "model_name": "hist_gradient_boosting",
+  "calibration": "none",
+  "trained_at": "2026-12-13T18:33:29+00:00",
+  "training_data": "data/clinical_cases.csv",
+  "training_data_sha256": "28b789af4887ef7eac859c8e7900221caa55b2aec810979550f31e0a3629b98f",
+  "n_rows": 4081,
+  "classes": [
+    "acute_appendicitis",
+    "acute_cholecystitis",
+    "acute_gastroenteritis_dehydration",
+    "benign_prostatic_hyperplasia",
+    "biliary_atresia",
+    "bladder_cancer",
+    "breast_cancer",
+    "choledocholithiasis",
+    "colorectal_carcinoma",
+    "ectopic_pregnancy",
+    "fibroadenoma",
+    "gastric_malignancy",
+    "heart_failure",
+    "intestinal_obstruction",
+    "malaria",
+    "meningitis",
+    "obstructive_jaundice_ca_head_pancreas",
+    "oesophageal_carcinoma",
+    "pelvic_inflammatory_disease",
+    "peptic_ulcer_disease",
+    "pneumonia",
+    "portal_hypertension_cirrhosis",
+    "pre_eclampsia",
+    "prostate_cancer",
+    "severe_acute_malnutrition",
+    "thyroid_carcinoma",
+    "toxic_goitre",
+    "urethral_stricture",
+    "urolithiasis"
+  ],
+  "test_metrics": {
+    "accuracy": 0.8739290085679314,
+    "precision_macro": 0.8774206423447308,
+    "recall_macro": 0.8672212528270967,
+    "f1_macro": 0.8703791092352289,
+    "precision_weighted": 0.8771504704677187,
+    "recall_weighted": 0.8739290085679314,
+    "f1_weighted": 0.8739618350838674,
+    "top3_accuracy": 0.9767441860465116
+  },
+  "runtime": {
+    "python": "3.13.18",
+    "scikit_learn": "1.10.0"
+  },
+  "intended_use": "Clinical decision support for clinicians: ranked differential diagnoses from a structured history and examination. Not for use by patients, not a substitute for clinical judgement.",
+  "limitations": [
+    "Trained on synthetic data derived from teaching material; not validated on real patients.",
+    "Covers only the listed conditions; anything else is forced into the nearest class."
+  ],
+  "disclaimer": "Trained on SYNTHETIC data. Decision-support prototype only; not a medical device."
+}

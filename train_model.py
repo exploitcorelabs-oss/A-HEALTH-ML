@@ -22,11 +22,15 @@ Steps
 from __future__ import annotations
 
 import argparse
+import datetime as dt
+import hashlib
 import json
+import platform
 import time
 from pathlib import Path
 
 import joblib
+import sklearn
 import numpy as np
 import pandas as pd
 from sklearn.calibration import CalibratedClassifierCV
@@ -40,6 +44,7 @@ from sklearn.model_selection import StratifiedKFold, cross_validate, train_test_
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
+from monitoring import reference_profile
 from generate_dataset import (BINARY_FEATURES, CATEGORICAL_FEATURES, CONDITIONS,
                               NUMERIC_FEATURES, TARGET)
 
@@ -287,6 +292,33 @@ def feature_importance(pipe: Pipeline, top: int = 20) -> list[tuple[str, float]]
     return [(str(names[i]), float(imp[i])) for i in order]
 
 
+# ------------------------------------------------------------------ model card
+def write_model_card(model_path: Path, bundle: dict, results: dict, calibration: str) -> Path:
+    """Sidecar JSON describing the artefact; the service refuses a .pkl whose hash differs."""
+    card = {
+        "model_file": model_path.name,
+        "model_sha256": hashlib.sha256(model_path.read_bytes()).hexdigest(),
+        "model_version": bundle["model_version"],
+        "model_name": bundle["model_name"],
+        "calibration": calibration,
+        "trained_at": bundle["trained_at"],
+        "training_data": bundle["trained_on"],
+        "training_data_sha256": bundle["data_sha256"],
+        "n_rows": bundle["n_train_rows"],
+        "classes": bundle["classes"],
+        "test_metrics": results["metrics"],
+        "runtime": {"python": platform.python_version(), "scikit_learn": sklearn.__version__},
+        "intended_use": "Clinical decision support for clinicians: ranked differential diagnoses from a structured "
+                        "history and examination. Not for use by patients, not a substitute for clinical judgement.",
+        "limitations": ["Trained on synthetic data derived from teaching material; not validated on real patients.",
+                        "Covers only the listed conditions; anything else is forced into the nearest class."],
+        "disclaimer": bundle["disclaimer"],
+    }
+    path = model_path.with_suffix(".card.json")
+    path.write_text(json.dumps(card, indent=2, default=float))
+    return path
+
+
 # ------------------------------------------------------------------ main
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -355,8 +387,13 @@ def main() -> None:
         "trained_on": str(args.data),
         "n_train_rows": int(len(df)),
         "disclaimer": "Trained on SYNTHETIC data. Decision-support prototype only; not a medical device.",
+        "reference_profile": reference_profile(X, NUMERIC_FEATURES, CATEGORICAL_FEATURES, BINARY_FEATURES),
+        "trained_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "data_sha256": hashlib.sha256(Path(args.data).read_bytes()).hexdigest(),
+        "sklearn_version": sklearn.__version__,
     }
     joblib.dump(bundle, args.out, compress=3)
+    write_model_card(Path(args.out), bundle, results, calibration)
     summary = {"best_model": best_name, "cv_comparison": comparison.to_dict(orient="records"),
                **results, "top_features": importances}
     (out_dir / "metrics.json").write_text(json.dumps(summary, indent=2, default=float))
