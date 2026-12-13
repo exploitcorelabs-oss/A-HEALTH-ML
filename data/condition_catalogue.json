@@ -1,0 +1,282 @@
+{
+  "schema": {
+    "numeric": [
+      "age_years",
+      "temperature_c",
+      "pulse_rate",
+      "respiratory_rate",
+      "sbp",
+      "dbp",
+      "bmi",
+      "o2_sat",
+      "symptom_duration_weeks",
+      "muac_cm",
+      "dysphagia_grade"
+    ],
+    "categorical": [
+      "sex",
+      "pain_site",
+      "jaundice_pattern"
+    ],
+    "binary": [
+      "fever",
+      "weight_loss",
+      "fatigue",
+      "anorexia",
+      "headache",
+      "neck_stiffness",
+      "convulsions",
+      "altered_consciousness",
+      "visual_disturbance",
+      "abdominal_pain",
+      "migratory_pain",
+      "nausea",
+      "vomiting",
+      "jaundice",
+      "pale_stools",
+      "dark_urine",
+      "itchy_skin",
+      "early_satiety",
+      "abdominal_distension",
+      "dysphagia",
+      "regurgitation",
+      "heartburn",
+      "haematemesis",
+      "melaena",
+      "haematochezia",
+      "diarrhoea",
+      "constipation",
+      "pain_after_fatty_meal",
+      "dyspnoea",
+      "orthopnoea",
+      "palpitations",
+      "cough",
+      "chest_pain",
+      "haematuria",
+      "dysuria",
+      "frequency_nocturia",
+      "weak_stream",
+      "straining",
+      "incomplete_emptying",
+      "urinary_retention",
+      "flank_pain",
+      "breast_lump",
+      "nipple_retraction",
+      "breast_skin_changes",
+      "neck_swelling",
+      "hoarseness",
+      "heat_intolerance",
+      "bone_or_back_pain",
+      "pregnant",
+      "amenorrhoea",
+      "vaginal_bleeding",
+      "vaginal_discharge",
+      "dyspareunia",
+      "palpable_mass",
+      "murphys_sign",
+      "pallor",
+      "oedema",
+      "wasting",
+      "hepatomegaly",
+      "splenomegaly",
+      "ascites",
+      "guarding",
+      "rebound_tenderness",
+      "rlq_tenderness",
+      "lymphadenopathy",
+      "exophthalmos",
+      "crackles",
+      "sunken_eyes",
+      "reduced_skin_turgor",
+      "distended_abdominal_veins",
+      "enlarged_prostate_dre",
+      "alcohol_history",
+      "smoking",
+      "smoked_food_diet",
+      "schistosomiasis_exposure",
+      "multiple_sexual_partners",
+      "hiv_positive",
+      "family_history_cancer",
+      "hormonal_contraception",
+      "diabetes",
+      "hypertension_history",
+      "previous_catheterisation",
+      "nulliparous"
+    ],
+    "target": "diagnosis",
+    "categorical_levels": {
+      "sex": [
+        "F",
+        "M"
+      ],
+      "pain_site": [
+        "none",
+        "epigastric",
+        "ruq",
+        "rlq",
+        "lower_abdomen",
+        "generalised",
+        "flank",
+        "suprapubic",
+        "chest",
+        "breast",
+        "neck",
+        "head",
+        "back",
+        "pelvic"
+      ],
+      "jaundice_pattern": [
+        "none",
+        "progressive",
+        "intermittent"
+      ]
+    }
+  },
+  "conditions": {
+    "breast_cancer": {
+      "specialty": "surgery",
+      "pathway": "Breast clinic: FNAC/core biopsy, mammography/US, staging CXR; MRM or BCS + oncology",
+      "source": "Clinical Guide in Surgery: breast cancer case (39F, 11-month hard fixed lump, nipple retraction, ulceration) + ABCDEFG/ALONE risk factors"
+    },
+    "fibroadenoma": {
+      "specialty": "surgery",
+      "pathway": "Breast clinic: triple assessment (exam, US, FNAC); reassure or excise",
+      "source": "Clinical Guide in Surgery: breast cancer discussion - fibroadenoma as differential (benign, usually <30 yrs, mobile)"
+    },
+    "obstructive_jaundice_ca_head_pancreas": {
+      "specialty": "surgery",
+      "pathway": "Hepatobiliary: bilirubin (direct/total), ALP, PT/INR, abdominal US, MRCP/ERCP, CT staging",
+      "source": "Clinical Guide in Surgery: obstructive jaundice case (60F, progressive jaundice, itch, clay stools, epigastric mass, alcohol) + Ca head of pancreas discussion"
+    },
+    "choledocholithiasis": {
+      "specialty": "surgery",
+      "pathway": "Hepatobiliary: LFTs, US (dilated CBD), ERCP stone extraction, then cholecystectomy",
+      "source": "Clinical Guide in Surgery: obstructive jaundice discussion - Charcot's triad (intermittent jaundice, RUQ colic, fever); 4F risk factors"
+    },
+    "acute_cholecystitis": {
+      "specialty": "surgery",
+      "pathway": "Acute surgical: analgesia, IV fluids, antibiotics, NPO; US; cholecystectomy",
+      "source": "Clinical Guide in Surgery: acute cholecystitis case (38F, epigastric/RUQ pain to back & right shoulder, fatty meals, fever, bilious vomiting, Murphy's +)"
+    },
+    "biliary_atresia": {
+      "specialty": "paediatric_surgery",
+      "pathway": "Paediatric surgery: split bilirubin, US, HIDA scan; Kasai portoenterostomy before 8 weeks ideally",
+      "source": "Clinical Guide in Surgery: biliary atresia case (4-month infant, jaundice from 3 weeks, pale stools, yellow urine, hepatomegaly)"
+    },
+    "portal_hypertension_cirrhosis": {
+      "specialty": "internal_medicine",
+      "pathway": "Hepatology: LFTs, INR, US Doppler, OGD for varices; beta-blocker, diuretics, banding",
+      "source": "Clinical Guide in Surgery: colonic tumour case (distension, splenomegaly, shifting dullness, distended veins) + portal hypertension discussion (schistosomiasis, alcohol)"
+    },
+    "gastric_malignancy": {
+      "specialty": "surgery",
+      "pathway": "Upper GI: OGD + biopsy, CT staging, FBP; gastrectomy / chemotherapy",
+      "source": "Clinical Guide in Surgery: gastric malignancy case (51M, progressive abdominal swelling, early satiety, weight loss, smoked meat, alcohol) + risk factors"
+    },
+    "peptic_ulcer_disease": {
+      "specialty": "internal_medicine",
+      "pathway": "OPD: H. pylori stool antigen/OGD; triple therapy (omeprazole, amoxicillin, metronidazole x 14 days)",
+      "source": "Clinical Guide in Surgery: PUD section (hunger pain vs post-prandial pain, NSAIDs, smoking, H. pylori, bleeding/perforation; triple therapy)"
+    },
+    "oesophageal_carcinoma": {
+      "specialty": "surgery",
+      "pathway": "Upper GI: barium swallow, oesophagoscopy + biopsy, CT; stenting / oesophagectomy / chemoradiation",
+      "source": "Clinical Guide in Surgery: Ca oesophagus case (44M, painless progressive dysphagia grade 5, regurgitation, weight loss, alcohol + smoking 18 yrs)"
+    },
+    "colorectal_carcinoma": {
+      "specialty": "surgery",
+      "pathway": "Lower GI: DRE, colonoscopy + biopsy, CT, CEA; resection / colostomy + chemo",
+      "source": "Clinical Guide in Surgery: colonic tumour + anorectal malignancy cases (haematochezia, mucoid diarrhoea, altered bowel habit, anaemia, weight loss, red meat)"
+    },
+    "acute_appendicitis": {
+      "specialty": "surgery",
+      "pathway": "Acute surgical: Alvarado score, FBP (leucocytosis), US; appendicectomy",
+      "source": "Clinical Guide in Surgery: appendicitis section (Alvarado/MANTRELS: migratory pain, anorexia, nausea, RLQ tenderness, rebound, fever)"
+    },
+    "intestinal_obstruction": {
+      "specialty": "surgery",
+      "pathway": "Acute surgical: drip & suck, erect AXR (air-fluid levels), electrolytes; laparotomy if strangulated",
+      "source": "Clinical Guide in Surgery: intestinal obstruction section (absolute constipation, vomiting, distension, dehydration; hernia/volvulus/malignancy)"
+    },
+    "bladder_cancer": {
+      "specialty": "surgery",
+      "pathway": "Urology: urinalysis/cytology, US, cystoscopy + biopsy (EUA), TURBT",
+      "source": "Clinical Guide in Surgery: bladder cancer case (70M, painless total haematuria with tissue shreds, LUTS, schistosomiasis, stagnant water farming)"
+    },
+    "benign_prostatic_hyperplasia": {
+      "specialty": "surgery",
+      "pathway": "Urology: IPSS (FUNWISE), DRE, PSA, US PVR; alpha-blocker/5-ARI or TURP",
+      "source": "Clinical Guide in Surgery: BPH section (age >50, obstructive + irritative LUTS, IPSS, indications for surgery)"
+    },
+    "prostate_cancer": {
+      "specialty": "surgery",
+      "pathway": "Urology: PSA, DRE, TRUS biopsy, bone scan; hormonal therapy (goserelin/bicalutamide) or orchidectomy",
+      "source": "Clinical Guide in Surgery: prostate cancer section (same LUTS as BPH + back pain from metastasis, age, family history, race, fatty diet)"
+    },
+    "urethral_stricture": {
+      "specialty": "surgery",
+      "pathway": "Urology: RUG/MCUG, uroflowmetry; dilatation / urethrotomy / urethroplasty; SPC if retention",
+      "source": "Clinical Guide in Surgery: urethral stricture case (24M, LUTS after traumatic catheter removal; ask STI/urethral discharge, trauma)"
+    },
+    "urolithiasis": {
+      "specialty": "surgery",
+      "pathway": "Urology: urinalysis, KUB X-ray / CT KUB; analgesia, hydration, alpha-blocker, ESWL/ureteroscopy",
+      "source": "Clinical Guide in Surgery: urolithiasis section (on-and-off flank/ureteric colic; stasis, dehydration, immobilisation, catheterisation)"
+    },
+    "toxic_goitre": {
+      "specialty": "surgery",
+      "pathway": "Endocrine: TFTs (high T3/T4, low TSH), thyroid US; carbimazole + propranolol, RAI or thyroidectomy",
+      "source": "Clinical Guide in Surgery: toxic goitre section (palpitations, heat intolerance, weight loss with good appetite, diarrhoea, eye signs)"
+    },
+    "thyroid_carcinoma": {
+      "specialty": "surgery",
+      "pathway": "Endocrine surgery: neck US, FNAC, TFTs, thyroglobulin/calcitonin, laryngoscopy; thyroidectomy + RAI",
+      "source": "Clinical Guide in Surgery: thyroid case (47M, painless progressive neck swelling, dyspnoea, hoarseness, dysphagia, weight loss, euthyroid)"
+    },
+    "heart_failure": {
+      "specialty": "internal_medicine",
+      "pathway": "Medical ward: ECG, echo, CXR, RFTs; diuretics, ACE-inhibitor, beta-blocker, salt/fluid restriction",
+      "source": "Internal Medicine clerkship: CVS ROS (palpitations, dyspnoea, orthopnoea, PND, LL oedema) + CVS exam (JVP, crackles, hepatomegaly)"
+    },
+    "pneumonia": {
+      "specialty": "internal_medicine",
+      "pathway": "Medical/paeds ward: CXR, FBP, SpO2; antibiotics (amoxicillin / ceftriaxone), oxygen if SpO2 <90%",
+      "source": "Medicine & Paediatric clerkships: RS ROS (cough, rapid breathing, chest pain) + RS exam (recessions, crackles, bronchial breathing); left lower lobe pneumonia as acute-abdomen mimic (Surgery guide)"
+    },
+    "malaria": {
+      "specialty": "internal_medicine",
+      "pathway": "OPD/ward: mRDT or blood slide, FBP; artemether-lumefantrine (uncomplicated) or IV artesunate (severe)",
+      "source": "Medicine/ObsGyn/Paeds clerkships (ITN use, fever, SP prophylaxis in pregnancy) + Surgery guide (malaria as pre-hepatic haemolytic jaundice)"
+    },
+    "meningitis": {
+      "specialty": "internal_medicine",
+      "pathway": "Emergency: LP (CSF analysis), blood culture; IV ceftriaxone immediately, dexamethasone",
+      "source": "Medicine & Paediatric clerkships: CNS ROS (fever, headache, LOC, seizures) + meningeal signs (neck stiffness, Kernig's, Brudzinski's)"
+    },
+    "pre_eclampsia": {
+      "specialty": "obstetrics",
+      "pathway": "Labour ward: BP, urine protein, LFTs, platelets, FHR; antihypertensives (nifedipine/methyldopa), MgSO4, plan delivery",
+      "source": "Obs & Gyn clerkship: index pregnancy (BP, urine protein at ANC), CNS ROS (headache, visual problems, seizures), oedema/facial puffiness, FHR"
+    },
+    "ectopic_pregnancy": {
+      "specialty": "gynaecology",
+      "pathway": "Emergency gyn: urine/serum beta-hCG, TVUS; resuscitate, laparotomy/salpingectomy if ruptured",
+      "source": "Obs & Gyn clerkship: past obstetric hx (ectopic pregnancy), LNMP/amenorrhoea, abnormal bleeding, PID risk; acute lower abdominal pain"
+    },
+    "pelvic_inflammatory_disease": {
+      "specialty": "gynaecology",
+      "pathway": "Gyn OPD: speculum/bimanual exam, HVS, urinalysis, pregnancy test; ceftriaxone + doxycycline + metronidazole",
+      "source": "Obs & Gyn clerkship: gyn hx (vaginal discharge - colour/smell/itch, dyspareunia due to PID), sexual hx (multiple partners), fever"
+    },
+    "severe_acute_malnutrition": {
+      "specialty": "paediatrics",
+      "pathway": "Paeds ward: MUAC/WFH z-score, RBG, FBP; F-75 then F-100/RUTF, antibiotics, vitamin A, folic acid",
+      "source": "Paediatric clerkship: anthropometry (MUAC <11.5 cm at 6-59 mo), kwashiorkor (moon face, generalised oedema) vs marasmus ('old man' face, wasting), dietary hx"
+    },
+    "acute_gastroenteritis_dehydration": {
+      "specialty": "paediatrics",
+      "pathway": "Paeds: assess dehydration (WHO plan A/B/C); ORS + zinc, IV Ringer's lactate if severe",
+      "source": "Paediatric clerkship: dehydration status (consciousness, sunken eyes, drinking eagerly/unable, skin pinch >2 s), GIT ROS (diarrhoea, vomiting)"
+    }
+  }
+}

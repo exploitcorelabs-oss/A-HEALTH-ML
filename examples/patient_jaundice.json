@@ -1,0 +1,8 @@
+{
+  "age_years": 60, "sex": "F",
+  "temperature_c": 36.8, "pulse_rate": 84, "respiratory_rate": 18, "sbp": 124, "dbp": 78, "bmi": 19.5,
+  "symptom_duration_weeks": 16, "pain_site": "epigastric", "jaundice_pattern": "progressive",
+  "abdominal_pain": 1, "jaundice": 1, "itchy_skin": 1, "pale_stools": 1, "weight_loss": 1,
+  "anorexia": 1, "early_satiety": 1, "palpable_mass": 1, "wasting": 1, "pallor": 1,
+  "alcohol_history": 1
+}

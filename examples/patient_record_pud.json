@@ -1,0 +1,42 @@
+{
+  "patient_id": "DEMO-0001",
+  "name": "Demo Patient",
+  "age_years": 42,
+  "sex": "M",
+  "clinical": {
+    "temperature_c": 36.9, "pulse_rate": 82, "respiratory_rate": 16, "sbp": 128, "dbp": 82, "bmi": 23.4,
+    "symptom_duration_weeks": 10, "pain_site": "epigastric",
+    "abdominal_pain": 1, "heartburn": 1, "nausea": 1, "smoking": 1, "alcohol_history": 1
+  },
+  "doctor": {
+    "name": "Dr. Example",
+    "confirmed_diagnosis": "Peptic ulcer disease (H. pylori stool antigen positive)",
+    "confirmed_diagnosis_code": "peptic_ulcer_disease",
+    "follow_up": "Come back to the surgical clinic in 2 weeks, after you finish all the tablets.",
+    "warning_signs": ["vomiting blood", "black, sticky stools", "sudden severe abdominal pain", "fainting"],
+    "notes_for_patient": "Stop smoking and avoid alcohol and pain killers like diclofenac or aspirin."
+  },
+  "prescriptions": [
+    {
+      "drug": "Omeprazole", "strength": "20 mg", "dose": "1 capsule", "route": "by mouth",
+      "frequency": "twice a day", "timing": "30 minutes before breakfast and before supper",
+      "duration": "14 days", "purpose": "Reduces stomach acid so the ulcer can heal.",
+      "instructions": "Swallow whole; do not chew or crush.",
+      "missed_dose": "Take it when you remember, unless it is nearly time for the next dose. Never take two at once."
+    },
+    {
+      "drug": "Amoxicillin", "strength": "1000 mg", "dose": "1 g (2 x 500 mg capsules)", "route": "by mouth",
+      "frequency": "twice a day", "timing": "morning and evening, with food",
+      "duration": "14 days", "purpose": "Antibiotic to clear the H. pylori infection that caused the ulcer.",
+      "instructions": "Finish the full course even if the pain goes away.",
+      "side_effects": "May cause loose stools. Stop and come back at once if you get a rash or swelling of the face."
+    },
+    {
+      "drug": "Metronidazole", "aliases": ["flagyl"], "strength": "400 mg", "dose": "1 tablet", "route": "by mouth",
+      "frequency": "twice a day", "timing": "after meals",
+      "duration": "14 days", "purpose": "Second antibiotic against H. pylori.",
+      "instructions": "Do not drink any alcohol while taking it and for 2 days after the last tablet.",
+      "side_effects": "Metallic taste and mild nausea are common."
+    }
+  ]
+}

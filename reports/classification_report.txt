@@ -1,0 +1,35 @@
+                                       precision    recall  f1-score   support
+
+                   acute_appendicitis      1.000     1.000     1.000        38
+                  acute_cholecystitis      0.818     0.794     0.806        34
+    acute_gastroenteritis_dehydration      0.958     0.885     0.920        26
+         benign_prostatic_hyperplasia      0.677     0.700     0.689        30
+                      biliary_atresia      1.000     1.000     1.000        25
+                       bladder_cancer      0.923     0.706     0.800        17
+                        breast_cancer      0.889     0.941     0.914        34
+                  choledocholithiasis      0.758     0.758     0.758        33
+                 colorectal_carcinoma      0.861     0.939     0.899        33
+                    ectopic_pregnancy      1.000     0.971     0.986        35
+                         fibroadenoma      0.917     0.786     0.846        28
+                   gastric_malignancy      0.710     0.733     0.721        30
+                        heart_failure      0.929     0.929     0.929        28
+               intestinal_obstruction      0.900     0.931     0.915        29
+                              malaria      0.733     0.579     0.647        19
+                           meningitis      0.825     0.868     0.846        38
+obstructive_jaundice_ca_head_pancreas      0.947     0.783     0.857        23
+                oesophageal_carcinoma      0.784     0.829     0.806        35
+          pelvic_inflammatory_disease      0.968     1.000     0.984        30
+                 peptic_ulcer_disease      0.737     0.778     0.757        18
+                            pneumonia      0.892     0.971     0.930        34
+        portal_hypertension_cirrhosis      0.941     0.889     0.914        36
+                        pre_eclampsia      1.000     1.000     1.000        27
+                      prostate_cancer      0.679     0.731     0.704        26
+            severe_acute_malnutrition      1.000     1.000     1.000        17
+                    thyroid_carcinoma      0.690     0.833     0.755        24
+                         toxic_goitre      0.947     0.900     0.923        20
+                   urethral_stricture      0.963     1.000     0.981        26
+                         urolithiasis      1.000     0.917     0.957        24
+
+                             accuracy                          0.874       817
+                            macro avg      0.877     0.867     0.870       817
+                         weighted avg      0.877     0.874     0.874       817

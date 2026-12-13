@@ -1,0 +1,185 @@
+{
+  "best_model": "hist_gradient_boosting",
+  "cv_comparison": [
+    {
+      "model": "hist_gradient_boosting",
+      "recall_macro": 0.8819787013734173,
+      "precision_macro": 0.8880065382021604,
+      "f1_macro": 0.8825482089546994,
+      "f1_weighted": 0.8882634287498385,
+      "top3": 0.9825374157968414,
+      "recall_macro_sd": 0.01777668693870603,
+      "seconds": 30.396406412124634
+    },
+    {
+      "model": "random_forest",
+      "recall_macro": 0.8803014434169482,
+      "precision_macro": 0.8857159576125774,
+      "f1_macro": 0.8799559863086659,
+      "f1_weighted": 0.8858981279395849,
+      "top3": 0.9859083606572779,
+      "recall_macro_sd": 0.00986894608667678,
+      "seconds": 5.564392805099487
+    },
+    {
+      "model": "logistic_regression",
+      "recall_macro": 0.8789036003359406,
+      "precision_macro": 0.8803938616431667,
+      "f1_macro": 0.8775084363719456,
+      "f1_weighted": 0.8823201318063669,
+      "top3": 0.981312770694952,
+      "recall_macro_sd": 0.016080851580504863,
+      "seconds": 8.817071437835693
+    }
+  ],
+  "metrics": {
+    "accuracy": 0.8739290085679314,
+    "precision_macro": 0.8774206423447308,
+    "recall_macro": 0.8672212528270967,
+    "f1_macro": 0.8703791092352289,
+    "precision_weighted": 0.8771504704677187,
+    "recall_weighted": 0.8739290085679314,
+    "f1_weighted": 0.8739618350838674,
+    "top3_accuracy": 0.9767441860465116
+  },
+  "confused_pairs": [
+    {
+      "true": "malaria",
+      "predicted_as": "meningitis",
+      "count": 7,
+      "rate": 0.3684210526315789,
+      "shared_features": [
+        "fever",
+        "headache"
+      ]
+    },
+    {
+      "true": "prostate_cancer",
+      "predicted_as": "benign_prostatic_hyperplasia",
+      "count": 7,
+      "rate": 0.2692307692307692,
+      "shared_features": [
+        "frequency_nocturia",
+        "enlarged_prostate_dre",
+        "weak_stream"
+      ]
+    },
+    {
+      "true": "benign_prostatic_hyperplasia",
+      "predicted_as": "prostate_cancer",
+      "count": 6,
+      "rate": 0.2,
+      "shared_features": [
+        "frequency_nocturia",
+        "enlarged_prostate_dre",
+        "weak_stream"
+      ]
+    },
+    {
+      "true": "choledocholithiasis",
+      "predicted_as": "acute_cholecystitis",
+      "count": 6,
+      "rate": 0.18181818181818182,
+      "shared_features": [
+        "abdominal_pain"
+      ]
+    },
+    {
+      "true": "acute_cholecystitis",
+      "predicted_as": "choledocholithiasis",
+      "count": 6,
+      "rate": 0.17647058823529413,
+      "shared_features": [
+        "abdominal_pain"
+      ]
+    },
+    {
+      "true": "gastric_malignancy",
+      "predicted_as": "oesophageal_carcinoma",
+      "count": 4,
+      "rate": 0.13333333333333333,
+      "shared_features": [
+        "weight_loss",
+        "wasting"
+      ]
+    },
+    {
+      "true": "meningitis",
+      "predicted_as": "malaria",
+      "count": 4,
+      "rate": 0.10526315789473684,
+      "shared_features": [
+        "fever",
+        "headache"
+      ]
+    },
+    {
+      "true": "peptic_ulcer_disease",
+      "predicted_as": "gastric_malignancy",
+      "count": 3,
+      "rate": 0.16666666666666666,
+      "shared_features": []
+    },
+    {
+      "true": "obstructive_jaundice_ca_head_pancreas",
+      "predicted_as": "gastric_malignancy",
+      "count": 3,
+      "rate": 0.13043478260869565,
+      "shared_features": [
+        "anorexia",
+        "weight_loss"
+      ]
+    },
+    {
+      "true": "fibroadenoma",
+      "predicted_as": "breast_cancer",
+      "count": 3,
+      "rate": 0.10714285714285714,
+      "shared_features": [
+        "breast_lump",
+        "palpable_mass"
+      ]
+    },
+    {
+      "true": "oesophageal_carcinoma",
+      "predicted_as": "gastric_malignancy",
+      "count": 3,
+      "rate": 0.08571428571428572,
+      "shared_features": [
+        "weight_loss",
+        "wasting"
+      ]
+    },
+    {
+      "true": "bladder_cancer",
+      "predicted_as": "benign_prostatic_hyperplasia",
+      "count": 2,
+      "rate": 0.11764705882352941,
+      "shared_features": []
+    },
+    {
+      "true": "thyroid_carcinoma",
+      "predicted_as": "fibroadenoma",
+      "count": 2,
+      "rate": 0.08333333333333333,
+      "shared_features": []
+    },
+    {
+      "true": "acute_gastroenteritis_dehydration",
+      "predicted_as": "pneumonia",
+      "count": 2,
+      "rate": 0.07692307692307693,
+      "shared_features": []
+    },
+    {
+      "true": "choledocholithiasis",
+      "predicted_as": "peptic_ulcer_disease",
+      "count": 2,
+      "rate": 0.06060606060606061,
+      "shared_features": [
+        "abdominal_pain"
+      ]
+    }
+  ],
+  "top_features": []
+}
